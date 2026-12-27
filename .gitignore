@@ -1,0 +1,28 @@
+# ===== 构建产物（可重新生成，不入库） =====
+gd32/eb/workspace/
+gd32/eb/*/GD32F4XX/
+gd32/project/output/
+gd32/project/Objects/
+project/Objects/
+project/output/
+project/list/
+
+# ===== 编译中间文件 =====
+*.o
+*.d
+*.axf
+*.crf
+*.dep
+*.lst
+*.iex
+*.uvguix.*
+*.bak
+
+# ===== 压缩包/临时文件 =====
+*.7z
+*.zip
+page.html
+
+# ===== 系统杂项 =====
+Thumbs.db
+Desktop.ini

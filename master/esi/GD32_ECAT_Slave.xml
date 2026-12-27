@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- GD32 EtherCAT 从站 ESI 描述文件（IO 从站，无邮箱）
+     ⚠ 与固件过程映像(app_pimg.h)、SII(gen_sii.py) 三处必须一致；改动同步三处。
+     TwinCAT 导入本文件后可由 ESI 在线生成 SII（bringup.md 路径 b）。 -->
+<EtherCATInfo>
+  <Info>
+    <Name>GD32 ECAT Slave</Name>
+  </Info>
+  <Vendor>
+    <Id>#x00000064</Id>
+    <Name>GD32ECAT Project</Name>
+  </Vendor>
+  <Descriptions>
+    <Groups>
+      <Group SortOrder="1">
+        <Name>IO</Name>
+        <Type>IO</Type>
+      </Group>
+    </Groups>
+    <Devices>
+      <Device Physics="YY">
+        <Type ProductCode="#x00000001" RevisionNumber="#x00000001">GD32ECAT</Type>
+        <Info>
+          <Name>GD32 EtherCAT IO Slave</Name>
+        </Info>
+        <GroupType>IO</GroupType>
+        <Mailbox>
+          <CoE SdoUpload="1" SdoDownload="1" SegmentedSdo="0"/>
+        </Mailbox>
+        <Dc>
+          <Op>
+            <Sync0 CycleTime="1000000" ShiftTime="0"/>
+          </Op>
+        </Dc>
+        <Sm DefaultSize="4" StartAddress="#x1100" ControlByte="0x64" Enable="1">Outputs</Sm>
+        <Sm DefaultSize="4" StartAddress="#x1180" ControlByte="0x20" Enable="1">Inputs</Sm>
+        <RxPdo Fixed="1" Mandatory="1">
+          <Index>#x1600</Index>
+          <Name>BuzzerCmd</Name>
+          <Entry>
+            <Index>#x7000</Index>
+            <SubIndex>1</SubIndex>
+            <BitSize>1</BitSize>
+            <Name>BuzzerReq</Name>
+            <DataType>BOOL</DataType>
+          </Entry>
+          <Entry>
+            <Index>#x7000</Index>
+            <SubIndex>2</SubIndex>
+            <BitSize>7</BitSize>
+            <Name>Reserved</Name>
+            <DataType>BITARR7</DataType>
+          </Entry>
+          <Entry>
+            <Index>#x7000</Index>
+            <SubIndex>3</SubIndex>
+            <BitSize>8</BitSize>
+            <Name>Reserved2</Name>
+            <DataType>BITARR8</DataType>
+          </Entry>
+          <Entry>
+            <Index>#x7000</Index>
+            <SubIndex>4</SubIndex>
+            <BitSize>16</BitSize>
+            <Name>Reserved3</Name>
+            <DataType>UINT16</DataType>
+          </Entry>
+        </RxPdo>
+        <TxPdo Fixed="1" Mandatory="1">
+          <Index>#x1A00</Index>
+          <Name>DeviceStatus</Name>
+          <Entry>
+            <Index>#x6000</Index>
+            <SubIndex>1</SubIndex>
+            <BitSize>1</BitSize>
+            <Name>Key1</Name>
+            <DataType>BOOL</DataType>
+          </Entry>
+          <Entry>
+            <Index>#x6000</Index>
+            <SubIndex>2</SubIndex>
+            <BitSize>1</BitSize>
+            <Name>Key2</Name>
+            <DataType>BOOL</DataType>
+          </Entry>
+          <Entry>
+            <Index>#x6000</Index>
+            <SubIndex>3</SubIndex>
+            <BitSize>6</BitSize>
+            <Name>Reserved</Name>
+            <DataType>BITARR6</DataType>
+          </Entry>
+          <Entry>
+            <Index>#x6000</Index>
+            <SubIndex>4</SubIndex>
+            <BitSize>8</BitSize>
+            <Name>AppState</Name>
+            <DataType>USINT</DataType>
+          </Entry>
+          <Entry>
+            <Index>#x6000</Index>
+            <SubIndex>5</SubIndex>
+            <BitSize>8</BitSize>
+            <Name>Heartbeat</Name>
+            <DataType>USINT</DataType>
+          </Entry>
+          <Entry>
+            <Index>#x6000</Index>
+            <SubIndex>6</SubIndex>
+            <BitSize>8</BitSize>
+            <Name>ActiveErrors</Name>
+            <DataType>USINT</DataType>
+          </Entry>
+        </TxPdo>
+      </Device>
+    </Devices>
+  </Descriptions>
+</EtherCATInfo>

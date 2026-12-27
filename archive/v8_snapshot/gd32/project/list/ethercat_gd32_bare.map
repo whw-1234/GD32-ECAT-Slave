@@ -1,0 +1,2223 @@
+Component: ARM Compiler 5.06 update 5 (build 528) Tool: armlink [4d35e2]
+
+==============================================================================
+
+Section Cross References
+
+    startup_gd32f407_427.o(RESET) refers to startup_gd32f407_427.o(STACK) for __initial_sp
+    startup_gd32f407_427.o(RESET) refers to startup_gd32f407_427.o(.text) for Reset_Handler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(i.NMI_Handler) for NMI_Handler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(i.HardFault_Handler) for HardFault_Handler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(i.MemManage_Handler) for MemManage_Handler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(i.BusFault_Handler) for BusFault_Handler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(i.UsageFault_Handler) for UsageFault_Handler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(i.SVC_Handler) for SVC_Handler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(i.DebugMon_Handler) for DebugMon_Handler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(i.PendSV_Handler) for PendSV_Handler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(i.SysTick_Handler) for SysTick_Handler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(i.EXTI1_IRQHandler) for EXTI1_IRQHandler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(i.EXTI3_IRQHandler) for EXTI3_IRQHandler
+    startup_gd32f407_427.o(.text) refers to system_gd32f4xx.o(i.SystemInit) for SystemInit
+    startup_gd32f407_427.o(.text) refers to entry.o(.ARM.Collect$$$$00000000) for __main
+    system_gd32f4xx.o(i.SystemCoreClockUpdate) refers to system_gd32f4xx.o(.data) for SystemCoreClock
+    system_gd32f4xx.o(i.SystemInit) refers to system_gd32f4xx.o(i._soft_delay_) for _soft_delay_
+    system_gd32f4xx.o(i.SystemInit) refers to system_gd32f4xx.o(i.system_clock_config) for system_clock_config
+    system_gd32f4xx.o(i.SystemInit) refers to gd32f4xx_misc.o(i.nvic_vector_table_set) for nvic_vector_table_set
+    system_gd32f4xx.o(i.system_clock_config) refers to system_gd32f4xx.o(i.system_clock_168m_25m_hxtal) for system_clock_168m_25m_hxtal
+    bsp_clock.o(i.bsp_clock_init) refers to gd32f4xx_rcu.o(i.rcu_osci_on) for rcu_osci_on
+    bsp_clock.o(i.bsp_clock_init) refers to gd32f4xx_rcu.o(i.rcu_osci_stab_wait) for rcu_osci_stab_wait
+    bsp_clock.o(i.bsp_clock_init) refers to main.o(i.Error_Handler) for Error_Handler
+    bsp_clock.o(i.bsp_clock_init) refers to gd32f4xx_rcu.o(i.rcu_pll_config) for rcu_pll_config
+    bsp_clock.o(i.bsp_clock_init) refers to gd32f4xx_rcu.o(i.rcu_ahb_clock_config) for rcu_ahb_clock_config
+    bsp_clock.o(i.bsp_clock_init) refers to gd32f4xx_rcu.o(i.rcu_apb1_clock_config) for rcu_apb1_clock_config
+    bsp_clock.o(i.bsp_clock_init) refers to gd32f4xx_rcu.o(i.rcu_apb2_clock_config) for rcu_apb2_clock_config
+    bsp_clock.o(i.bsp_clock_init) refers to gd32f4xx_rcu.o(i.rcu_system_clock_source_config) for rcu_system_clock_source_config
+    bsp_clock.o(i.bsp_clock_init) refers to gd32f4xx_rcu.o(i.rcu_system_clock_source_get) for rcu_system_clock_source_get
+    bsp_uart.o(i.bsp_uart_init) refers to gd32f4xx_rcu.o(i.rcu_periph_clock_enable) for rcu_periph_clock_enable
+    bsp_uart.o(i.bsp_uart_init) refers to gd32f4xx_gpio.o(i.gpio_mode_set) for gpio_mode_set
+    bsp_uart.o(i.bsp_uart_init) refers to gd32f4xx_gpio.o(i.gpio_output_options_set) for gpio_output_options_set
+    bsp_uart.o(i.bsp_uart_init) refers to gd32f4xx_gpio.o(i.gpio_af_set) for gpio_af_set
+    bsp_uart.o(i.bsp_uart_init) refers to gd32f4xx_usart.o(i.usart_deinit) for usart_deinit
+    bsp_uart.o(i.bsp_uart_init) refers to gd32f4xx_usart.o(i.usart_baudrate_set) for usart_baudrate_set
+    bsp_uart.o(i.bsp_uart_init) refers to gd32f4xx_usart.o(i.usart_word_length_set) for usart_word_length_set
+    bsp_uart.o(i.bsp_uart_init) refers to gd32f4xx_usart.o(i.usart_stop_bit_set) for usart_stop_bit_set
+    bsp_uart.o(i.bsp_uart_init) refers to gd32f4xx_usart.o(i.usart_parity_config) for usart_parity_config
+    bsp_uart.o(i.bsp_uart_init) refers to gd32f4xx_usart.o(i.usart_transmit_config) for usart_transmit_config
+    bsp_uart.o(i.bsp_uart_init) refers to gd32f4xx_usart.o(i.usart_receive_config) for usart_receive_config
+    bsp_uart.o(i.bsp_uart_init) refers to gd32f4xx_usart.o(i.usart_enable) for usart_enable
+    bsp_uart.o(i.bsp_uart_write) refers to gd32f4xx_usart.o(i.usart_flag_get) for usart_flag_get
+    bsp_uart.o(i.bsp_uart_write) refers to gd32f4xx_usart.o(i.usart_data_transmit) for usart_data_transmit
+    bsp_gpio.o(i.bsp_gpio_init) refers to gd32f4xx_rcu.o(i.rcu_periph_clock_enable) for rcu_periph_clock_enable
+    bsp_gpio.o(i.bsp_gpio_init) refers to gd32f4xx_gpio.o(i.gpio_mode_set) for gpio_mode_set
+    bsp_gpio.o(i.bsp_gpio_init) refers to gd32f4xx_gpio.o(i.gpio_output_options_set) for gpio_output_options_set
+    bsp_gpio.o(i.bsp_gpio_init) refers to gd32f4xx_gpio.o(i.gpio_bit_reset) for gpio_bit_reset
+    bsp_port.o(i.port_beep_set) refers to gd32f4xx_gpio.o(i.gpio_bit_set) for gpio_bit_set
+    bsp_port.o(i.port_beep_set) refers to gd32f4xx_gpio.o(i.gpio_bit_reset) for gpio_bit_reset
+    bsp_port.o(i.port_key_pressed) refers to gd32f4xx_gpio.o(i.gpio_input_bit_get) for gpio_input_bit_get
+    bsp_port.o(i.port_param_read_slot) refers to bsp_flash.o(i.bsp_flash_param_read) for bsp_flash_param_read
+    bsp_port.o(i.port_param_write_slot) refers to bsp_flash.o(i.bsp_flash_param_read) for bsp_flash_param_read
+    bsp_port.o(i.port_param_write_slot) refers to bsp_flash.o(i.bsp_flash_param_erase_all) for bsp_flash_param_erase_all
+    bsp_port.o(i.port_param_write_slot) refers to bsp_flash.o(i.bsp_flash_param_write) for bsp_flash_param_write
+    bsp_port.o(i.port_param_write_slot) refers to bsp_port.o(.bss) for keep
+    bsp_flash.o(i.bsp_flash_param_erase_all) refers to gd32f4xx_fmc.o(i.fmc_unlock) for fmc_unlock
+    bsp_flash.o(i.bsp_flash_param_erase_all) refers to gd32f4xx_fmc.o(i.fmc_flag_clear) for fmc_flag_clear
+    bsp_flash.o(i.bsp_flash_param_erase_all) refers to gd32f4xx_fmc.o(i.fmc_sector_erase) for fmc_sector_erase
+    bsp_flash.o(i.bsp_flash_param_erase_all) refers to gd32f4xx_fmc.o(i.fmc_lock) for fmc_lock
+    bsp_flash.o(i.bsp_flash_param_read) refers to memcpya.o(.text) for __aeabi_memcpy
+    bsp_flash.o(i.bsp_flash_param_write) refers to gd32f4xx_fmc.o(i.fmc_unlock) for fmc_unlock
+    bsp_flash.o(i.bsp_flash_param_write) refers to gd32f4xx_fmc.o(i.fmc_word_program) for fmc_word_program
+    bsp_flash.o(i.bsp_flash_param_write) refers to gd32f4xx_fmc.o(i.fmc_flag_clear) for fmc_flag_clear
+    bsp_flash.o(i.bsp_flash_param_write) refers to gd32f4xx_fmc.o(i.fmc_lock) for fmc_lock
+    bsp_wdg.o(i.bsp_wdg_feed) refers to gd32f4xx_fwdgt.o(i.fwdgt_counter_reload) for fwdgt_counter_reload
+    bsp_wdg.o(i.bsp_wdg_init) refers to gd32f4xx_fwdgt.o(i.fwdgt_write_enable) for fwdgt_write_enable
+    bsp_wdg.o(i.bsp_wdg_init) refers to gd32f4xx_fwdgt.o(i.fwdgt_config) for fwdgt_config
+    bsp_wdg.o(i.bsp_wdg_init) refers to gd32f4xx_fwdgt.o(i.fwdgt_enable) for fwdgt_enable
+    bsp_oled.o(i.bsp_oled_init) refers to gd32f4xx_rcu.o(i.rcu_periph_clock_enable) for rcu_periph_clock_enable
+    bsp_oled.o(i.bsp_oled_init) refers to gd32f4xx_gpio.o(i.gpio_mode_set) for gpio_mode_set
+    bsp_oled.o(i.bsp_oled_init) refers to gd32f4xx_gpio.o(i.gpio_output_options_set) for gpio_output_options_set
+    bsp_oled.o(i.bsp_oled_init) refers to gd32f4xx_gpio.o(i.gpio_af_set) for gpio_af_set
+    bsp_oled.o(i.bsp_oled_init) refers to gd32f4xx_i2c.o(i.i2c_clock_config) for i2c_clock_config
+    bsp_oled.o(i.bsp_oled_init) refers to gd32f4xx_i2c.o(i.i2c_mode_addr_config) for i2c_mode_addr_config
+    bsp_oled.o(i.bsp_oled_init) refers to gd32f4xx_i2c.o(i.i2c_enable) for i2c_enable
+    bsp_oled.o(i.bsp_oled_init) refers to gd32f4xx_i2c.o(i.i2c_ack_config) for i2c_ack_config
+    bsp_oled.o(i.bsp_oled_init) refers to bsp_oled.o(i.oled_cmd) for oled_cmd
+    bsp_oled.o(i.bsp_oled_show) refers to printfa.o(i.__0snprintf) for __2snprintf
+    bsp_oled.o(i.bsp_oled_show) refers to bsp_oled.o(i.oled_line) for oled_line
+    bsp_oled.o(i.bsp_oled_show) refers to bsp_oled.o(.data) for al_names
+    bsp_oled.o(i.i2c_write) refers to gd32f4xx_i2c.o(i.i2c_flag_get) for i2c_flag_get
+    bsp_oled.o(i.i2c_write) refers to gd32f4xx_i2c.o(i.i2c_start_on_bus) for i2c_start_on_bus
+    bsp_oled.o(i.i2c_write) refers to gd32f4xx_i2c.o(i.i2c_master_addressing) for i2c_master_addressing
+    bsp_oled.o(i.i2c_write) refers to gd32f4xx_i2c.o(i.i2c_flag_clear) for i2c_flag_clear
+    bsp_oled.o(i.i2c_write) refers to gd32f4xx_i2c.o(i.i2c_data_transmit) for i2c_data_transmit
+    bsp_oled.o(i.i2c_write) refers to gd32f4xx_i2c.o(i.i2c_stop_on_bus) for i2c_stop_on_bus
+    bsp_oled.o(i.oled_cmd) refers to bsp_oled.o(i.i2c_write) for i2c_write
+    bsp_oled.o(i.oled_data) refers to bsp_oled.o(i.i2c_write) for i2c_write
+    bsp_oled.o(i.oled_data) refers to memcpya.o(.text) for __aeabi_memcpy
+    bsp_oled.o(i.oled_data) refers to bsp_oled.o(.bss) for tmp
+    bsp_oled.o(i.oled_line) refers to memseta.o(.text) for __aeabi_memclr4
+    bsp_oled.o(i.oled_line) refers to bsp_oled.o(i.oled_cmd) for oled_cmd
+    bsp_oled.o(i.oled_line) refers to bsp_oled.o(i.oled_data) for oled_data
+    bsp_oled.o(i.oled_line) refers to bsp_oled.o(.constdata) for s_font5x7
+    bsp_oled.o(.data) refers to bsp_oled.o(.conststring) for .conststring
+    bsp_blackbox.o(i.bsp_blackbox_count) refers to bsp_blackbox.o(.data) for s_count
+    bsp_blackbox.o(i.bsp_blackbox_init) refers to bsp_blackbox.o(.data) for s_count
+    bsp_blackbox.o(i.bsp_blackbox_read) refers to bsp_blackbox.o(.data) for s_count
+    bsp_blackbox.o(i.bsp_blackbox_write) refers to sys_glue.o(i.sys_time_ms) for sys_time_ms
+    bsp_blackbox.o(i.bsp_blackbox_write) refers to memcpya.o(.text) for __aeabi_memcpy
+    bsp_blackbox.o(i.bsp_blackbox_write) refers to gd32f4xx_fmc.o(i.fmc_unlock) for fmc_unlock
+    bsp_blackbox.o(i.bsp_blackbox_write) refers to gd32f4xx_fmc.o(i.fmc_flag_clear) for fmc_flag_clear
+    bsp_blackbox.o(i.bsp_blackbox_write) refers to gd32f4xx_fmc.o(i.fmc_sector_erase) for fmc_sector_erase
+    bsp_blackbox.o(i.bsp_blackbox_write) refers to gd32f4xx_fmc.o(i.fmc_word_program) for fmc_word_program
+    bsp_blackbox.o(i.bsp_blackbox_write) refers to gd32f4xx_fmc.o(i.fmc_lock) for fmc_lock
+    bsp_blackbox.o(i.bsp_blackbox_write) refers to app_log.o(i.app_log_write) for app_log_write
+    bsp_blackbox.o(i.bsp_blackbox_write) refers to bsp_blackbox.o(.constdata) for .constdata
+    bsp_blackbox.o(i.bsp_blackbox_write) refers to bsp_blackbox.o(.bss) for img
+    bsp_blackbox.o(i.bsp_blackbox_write) refers to bsp_blackbox.o(.data) for s_head
+    esc_hw.o(i.cs_high) refers to gd32f4xx_gpio.o(i.gpio_bit_set) for gpio_bit_set
+    esc_hw.o(i.cs_low) refers to gd32f4xx_gpio.o(i.gpio_bit_reset) for gpio_bit_reset
+    esc_hw.o(i.esc_cmd_addr) refers to esc_hw.o(i.spi_xfer) for spi_xfer
+    esc_hw.o(i.esc_hw_init) refers to gd32f4xx_rcu.o(i.rcu_periph_clock_enable) for rcu_periph_clock_enable
+    esc_hw.o(i.esc_hw_init) refers to gd32f4xx_gpio.o(i.gpio_mode_set) for gpio_mode_set
+    esc_hw.o(i.esc_hw_init) refers to gd32f4xx_gpio.o(i.gpio_output_options_set) for gpio_output_options_set
+    esc_hw.o(i.esc_hw_init) refers to gd32f4xx_gpio.o(i.gpio_af_set) for gpio_af_set
+    esc_hw.o(i.esc_hw_init) refers to esc_hw.o(i.cs_high) for cs_high
+    esc_hw.o(i.esc_hw_init) refers to gd32f4xx_spi.o(i.spi_i2s_deinit) for spi_i2s_deinit
+    esc_hw.o(i.esc_hw_init) refers to gd32f4xx_spi.o(i.spi_init) for spi_init
+    esc_hw.o(i.esc_hw_init) refers to gd32f4xx_spi.o(i.spi_enable) for spi_enable
+    esc_hw.o(i.esc_hw_init) refers to esc_hw.o(i.esc_hw_reset) for esc_hw_reset
+    esc_hw.o(i.esc_hw_init) refers to esc_hw.o(i.esc_read16) for esc_read16
+    esc_hw.o(i.esc_hw_init) refers to esc_hw.o(i.esc_read32) for esc_read32
+    esc_hw.o(i.esc_hw_init) refers to app_log.o(i.app_log_write) for app_log_write
+    esc_hw.o(i.esc_hw_init) refers to esc_hw.o(.data) for s_esc_ok
+    esc_hw.o(i.esc_hw_irq_init) refers to gd32f4xx_rcu.o(i.rcu_periph_clock_enable) for rcu_periph_clock_enable
+    esc_hw.o(i.esc_hw_irq_init) refers to gd32f4xx_gpio.o(i.gpio_mode_set) for gpio_mode_set
+    esc_hw.o(i.esc_hw_irq_init) refers to gd32f4xx_syscfg.o(i.syscfg_exti_line_config) for syscfg_exti_line_config
+    esc_hw.o(i.esc_hw_irq_init) refers to gd32f4xx_exti.o(i.exti_init) for exti_init
+    esc_hw.o(i.esc_hw_irq_init) refers to gd32f4xx_misc.o(i.nvic_irq_enable) for nvic_irq_enable
+    esc_hw.o(i.esc_hw_ready) refers to esc_hw.o(.data) for s_esc_ok
+    esc_hw.o(i.esc_hw_reset) refers to gd32f4xx_gpio.o(i.gpio_bit_reset) for gpio_bit_reset
+    esc_hw.o(i.esc_hw_reset) refers to gd32f4xx_gpio.o(i.gpio_bit_set) for gpio_bit_set
+    esc_hw.o(i.esc_read16) refers to esc_hw.o(i.cs_low) for cs_low
+    esc_hw.o(i.esc_read16) refers to esc_hw.o(i.esc_cmd_addr) for esc_cmd_addr
+    esc_hw.o(i.esc_read16) refers to esc_hw.o(i.spi_xfer) for spi_xfer
+    esc_hw.o(i.esc_read16) refers to esc_hw.o(i.cs_high) for cs_high
+    esc_hw.o(i.esc_read32) refers to esc_hw.o(i.cs_low) for cs_low
+    esc_hw.o(i.esc_read32) refers to esc_hw.o(i.esc_cmd_addr) for esc_cmd_addr
+    esc_hw.o(i.esc_read32) refers to esc_hw.o(i.spi_xfer) for spi_xfer
+    esc_hw.o(i.esc_read32) refers to esc_hw.o(i.cs_high) for cs_high
+    esc_hw.o(i.esc_read8) refers to esc_hw.o(i.cs_low) for cs_low
+    esc_hw.o(i.esc_read8) refers to esc_hw.o(i.esc_cmd_addr) for esc_cmd_addr
+    esc_hw.o(i.esc_read8) refers to esc_hw.o(i.spi_xfer) for spi_xfer
+    esc_hw.o(i.esc_read8) refers to esc_hw.o(i.cs_high) for cs_high
+    esc_hw.o(i.esc_read_block) refers to esc_hw.o(i.cs_low) for cs_low
+    esc_hw.o(i.esc_read_block) refers to esc_hw.o(i.esc_cmd_addr) for esc_cmd_addr
+    esc_hw.o(i.esc_read_block) refers to esc_hw.o(i.spi_xfer) for spi_xfer
+    esc_hw.o(i.esc_read_block) refers to esc_hw.o(i.cs_high) for cs_high
+    esc_hw.o(i.esc_write16) refers to esc_hw.o(i.cs_low) for cs_low
+    esc_hw.o(i.esc_write16) refers to esc_hw.o(i.esc_cmd_addr) for esc_cmd_addr
+    esc_hw.o(i.esc_write16) refers to esc_hw.o(i.spi_xfer) for spi_xfer
+    esc_hw.o(i.esc_write16) refers to esc_hw.o(i.cs_high) for cs_high
+    esc_hw.o(i.esc_write32) refers to esc_hw.o(i.cs_low) for cs_low
+    esc_hw.o(i.esc_write32) refers to esc_hw.o(i.esc_cmd_addr) for esc_cmd_addr
+    esc_hw.o(i.esc_write32) refers to esc_hw.o(i.spi_xfer) for spi_xfer
+    esc_hw.o(i.esc_write32) refers to esc_hw.o(i.cs_high) for cs_high
+    esc_hw.o(i.esc_write_block) refers to esc_hw.o(i.cs_low) for cs_low
+    esc_hw.o(i.esc_write_block) refers to esc_hw.o(i.esc_cmd_addr) for esc_cmd_addr
+    esc_hw.o(i.esc_write_block) refers to esc_hw.o(i.spi_xfer) for spi_xfer
+    esc_hw.o(i.esc_write_block) refers to esc_hw.o(i.cs_high) for cs_high
+    esc_hw.o(i.spi_xfer) refers to gd32f4xx_spi.o(i.spi_i2s_flag_get) for spi_i2s_flag_get
+    esc_hw.o(i.spi_xfer) refers to gd32f4xx_spi.o(i.spi_i2s_data_transmit) for spi_i2s_data_transmit
+    esc_hw.o(i.spi_xfer) refers to gd32f4xx_spi.o(i.spi_i2s_data_receive) for spi_i2s_data_receive
+    app_state.o(i.act_to_fault) refers to app_buzzer.o(i.app_buzzer_play) for app_buzzer_play
+    app_state.o(i.act_to_fault) refers to app_log.o(i.app_log_write) for app_log_write
+    app_state.o(i.act_to_run) refers to app_buzzer.o(i.app_buzzer_play) for app_buzzer_play
+    app_state.o(i.act_to_run) refers to app_log.o(i.app_log_write) for app_log_write
+    app_state.o(i.app_event_name) refers to app_state.o(.data) for names
+    app_state.o(i.app_state_dispatch) refers to app_state.o(i.app_state_name) for app_state_name
+    app_state.o(i.app_state_dispatch) refers to app_state.o(i.app_event_name) for app_event_name
+    app_state.o(i.app_state_dispatch) refers to app_log.o(i.app_log_write) for app_log_write
+    app_state.o(i.app_state_dispatch) refers to app_state.o(.constdata) for s_trans
+    app_state.o(i.app_state_dispatch) refers to app_state.o(.data) for s_state
+    app_state.o(i.app_state_get) refers to app_state.o(.data) for s_state
+    app_state.o(i.app_state_name) refers to app_state.o(.data) for names
+    app_state.o(.constdata) refers to app_state.o(i.act_to_run) for act_to_run
+    app_state.o(.constdata) refers to app_state.o(i.act_to_fault) for act_to_fault
+    app_state.o(.data) refers to app_state.o(.conststring) for .conststring
+    app_param.o(i.param_commit) refers to app_param.o(i.crc16) for crc16
+    app_param.o(i.param_commit) refers to bsp_port.o(i.port_param_write_slot) for port_param_write_slot
+    app_param.o(i.param_commit) refers to bsp_port.o(i.port_param_read_slot) for port_param_read_slot
+    app_param.o(i.param_commit) refers to app_log.o(i.app_log_write) for app_log_write
+    app_param.o(i.param_commit) refers to app_param.o(.bss) for blob
+    app_param.o(i.param_commit) refers to app_param.o(.data) for s_last_seq
+    app_param.o(i.param_corrupt_on_boot) refers to app_param.o(.data) for s_corrupt
+    app_param.o(i.param_factory_reset) refers to app_param.o(.constdata) for s_desc
+    app_param.o(i.param_factory_reset) refers to app_param.o(.data) for s_val
+    app_param.o(i.param_get) refers to app_param.o(.data) for s_val
+    app_param.o(i.param_init) refers to app_param.o(i.slot_valid) for slot_valid
+    app_param.o(i.param_init) refers to app_param.o(i.seq_newer) for seq_newer
+    app_param.o(i.param_init) refers to app_log.o(i.app_log_write) for app_log_write
+    app_param.o(i.param_init) refers to app_param.o(.data) for s_corrupt
+    app_param.o(i.param_init) refers to app_param.o(.constdata) for s_desc
+    app_param.o(i.param_name) refers to app_param.o(.constdata) for s_desc
+    app_param.o(i.param_set) refers to app_param.o(.constdata) for s_desc
+    app_param.o(i.param_set) refers to app_param.o(.data) for s_val
+    app_param.o(i.slot_valid) refers to bsp_port.o(i.port_param_read_slot) for port_param_read_slot
+    app_param.o(i.slot_valid) refers to app_param.o(i.crc16) for crc16
+    app_param.o(i.slot_valid) refers to app_param.o(.bss) for blob
+    app_param.o(.constdata) refers to app_param.o(.conststring) for .conststring
+    app_error.o(i.error_active) refers to app_error.o(.data) for s_active
+    app_error.o(i.error_active_mask) refers to app_error.o(.data) for s_active
+    app_error.o(i.error_clear) refers to app_log.o(i.app_log_write) for app_log_write
+    app_error.o(i.error_clear) refers to app_error.o(.data) for s_active
+    app_error.o(i.error_clear) refers to app_error.o(.constdata) for s_desc
+    app_error.o(i.error_clear_all) refers to app_error.o(i.error_first_fault) for error_first_fault
+    app_error.o(i.error_clear_all) refers to app_error.o(i.error_clear) for error_clear
+    app_error.o(i.error_clear_all) refers to app_state.o(i.app_state_dispatch) for app_state_dispatch
+    app_error.o(i.error_clear_all) refers to app_buzzer.o(i.app_buzzer_play) for app_buzzer_play
+    app_error.o(i.error_first_fault) refers to app_error.o(.data) for s_active
+    app_error.o(i.error_first_fault) refers to app_error.o(.constdata) for s_desc
+    app_error.o(i.error_init) refers to app_error.o(.data) for s_active
+    app_error.o(i.error_raise) refers to app_log.o(i.app_log_write) for app_log_write
+    app_error.o(i.error_raise) refers to app_state.o(i.app_state_dispatch) for app_state_dispatch
+    app_error.o(i.error_raise) refers to app_error.o(.data) for s_active
+    app_error.o(i.error_raise) refers to app_error.o(.constdata) for s_desc
+    app_error.o(i.error_set_blackbox_hook) refers to app_error.o(.data) for s_bb_hook
+    app_error.o(.constdata) refers to app_error.o(.conststring) for .conststring
+    app_pimg.o(i.pimg_apply_outputs) refers to app_log.o(i.app_log_write) for app_log_write
+    app_pimg.o(i.pimg_apply_outputs) refers to app_buzzer.o(i.app_buzzer_play) for app_buzzer_play
+    app_pimg.o(i.pimg_apply_outputs) refers to app_pimg.o(.data) for s_buzz_req_prev
+    app_pimg.o(i.pimg_collect_inputs) refers to sys_glue.o(i.port_crit_enter) for port_crit_enter
+    app_pimg.o(i.pimg_collect_inputs) refers to app_key.o(i.app_key_pressed_raw) for app_key_pressed_raw
+    app_pimg.o(i.pimg_collect_inputs) refers to app_state.o(i.app_state_get) for app_state_get
+    app_pimg.o(i.pimg_collect_inputs) refers to app_error.o(i.error_active_mask) for error_active_mask
+    app_pimg.o(i.pimg_collect_inputs) refers to sys_glue.o(i.port_crit_exit) for port_crit_exit
+    app_pimg.o(i.pimg_collect_inputs) refers to app_pimg.o(.data) for s_heartbeat
+    app_pimg.o(i.pimg_heartbeat_tick) refers to app_pimg.o(.data) for s_heartbeat
+    app_log.o(i.app_log_get_level) refers to app_log.o(.data) for s_level
+    app_log.o(i.app_log_init) refers to app_log.o(i.app_log_write) for app_log_write
+    app_log.o(i.app_log_set_level) refers to app_log.o(.data) for s_level
+    app_log.o(i.app_log_write) refers to sys_glue.o(i.port_time_ms) for port_time_ms
+    app_log.o(i.app_log_write) refers to printfa.o(i.__0snprintf) for __2snprintf
+    app_log.o(i.app_log_write) refers to printfa.o(i.__0vsnprintf) for vsnprintf
+    app_log.o(i.app_log_write) refers to sys_glue.o(i.port_log_out) for port_log_out
+    app_log.o(i.app_log_write) refers to app_log.o(.data) for s_level
+    app_log.o(i.app_log_write) refers to app_log.o(.constdata) for s_lv_ch
+    ecat_slv.o(i.act_to_init) refers to esc_hw.o(i.esc_write_block) for esc_write_block
+    ecat_slv.o(i.act_to_init) refers to app_log.o(i.app_log_write) for app_log_write
+    ecat_slv.o(i.act_to_init) refers to ecat_slv.o(.data) for s_sm2_len
+    ecat_slv.o(i.act_to_op) refers to app_log.o(i.app_log_write) for app_log_write
+    ecat_slv.o(i.act_to_preop) refers to app_log.o(i.app_log_write) for app_log_write
+    ecat_slv.o(i.act_to_safeop) refers to esc_hw.o(i.esc_write_block) for esc_write_block
+    ecat_slv.o(i.act_to_safeop) refers to app_log.o(i.app_log_write) for app_log_write
+    ecat_slv.o(i.act_to_safeop) refers to ecat_slv.o(.data) for s_sm2_len
+    ecat_slv.o(i.al_transition) refers to esc_hw.o(i.esc_write16) for esc_write16
+    ecat_slv.o(i.al_transition) refers to app_log.o(i.app_log_write) for app_log_write
+    ecat_slv.o(i.al_transition) refers to ecat_slv.o(.constdata) for s_trans
+    ecat_slv.o(i.al_transition) refers to ecat_slv.o(.data) for s_al_state
+    ecat_slv.o(i.ecat_slv_dc_init) refers to esc_hw.o(i.esc_write32) for esc_write32
+    ecat_slv.o(i.ecat_slv_dc_init) refers to esc_hw.o(i.esc_write16) for esc_write16
+    ecat_slv.o(i.ecat_slv_dc_init) refers to app_log.o(i.app_log_write) for app_log_write
+    ecat_slv.o(i.ecat_slv_init) refers to esc_hw.o(i.esc_read32) for esc_read32
+    ecat_slv.o(i.ecat_slv_init) refers to esc_hw.o(i.esc_read16) for esc_read16
+    ecat_slv.o(i.ecat_slv_init) refers to esc_hw.o(i.esc_write16) for esc_write16
+    ecat_slv.o(i.ecat_slv_init) refers to ecat_mb.o(i.ecat_mb_init) for ecat_mb_init
+    ecat_slv.o(i.ecat_slv_init) refers to app_log.o(i.app_log_write) for app_log_write
+    ecat_slv.o(i.ecat_slv_init) refers to ecat_slv.o(.data) for s_sm2_addr
+    ecat_slv.o(i.ecat_slv_service) refers to esc_hw.o(i.esc_read32) for esc_read32
+    ecat_slv.o(i.ecat_slv_service) refers to esc_hw.o(i.esc_read16) for esc_read16
+    ecat_slv.o(i.ecat_slv_service) refers to ecat_slv.o(i.al_transition) for al_transition
+    ecat_slv.o(i.ecat_slv_service) refers to ecat_mb.o(i.ecat_mb_receive) for ecat_mb_receive
+    ecat_slv.o(i.ecat_slv_service) refers to app_log.o(i.app_log_write) for app_log_write
+    ecat_slv.o(i.ecat_slv_service) refers to ecat_slv.o(.data) for s_wd_ok
+    ecat_slv.o(i.ecat_slv_wd_ok) refers to ecat_slv.o(.data) for s_wd_ok
+    ecat_slv.o(i.port_ecat_al_state) refers to ecat_slv.o(.data) for s_wd_ok
+    ecat_slv.o(i.port_ecat_get_outputs) refers to esc_hw.o(i.esc_read_block) for esc_read_block
+    ecat_slv.o(i.port_ecat_get_outputs) refers to ecat_slv.o(.data) for s_sm2_len
+    ecat_slv.o(i.port_ecat_set_inputs) refers to esc_hw.o(i.esc_write_block) for esc_write_block
+    ecat_slv.o(i.port_ecat_set_inputs) refers to ecat_slv.o(.data) for s_sm3_len
+    ecat_slv.o(i.port_ecat_wd_expired) refers to ecat_slv.o(.data) for s_wd_ok
+    ecat_slv.o(.constdata) refers to ecat_slv.o(i.act_to_init) for act_to_init
+    ecat_slv.o(.constdata) refers to ecat_slv.o(i.act_to_preop) for act_to_preop
+    ecat_slv.o(.constdata) refers to ecat_slv.o(i.act_to_safeop) for act_to_safeop
+    ecat_slv.o(.constdata) refers to ecat_slv.o(i.act_to_op) for act_to_op
+    ecat_mb.o(i.ecat_mb_init) refers to esc_hw.o(i.esc_read32) for esc_read32
+    ecat_mb.o(i.ecat_mb_init) refers to app_log.o(i.app_log_write) for app_log_write
+    ecat_mb.o(i.ecat_mb_init) refers to ecat_mb.o(.data) for s_sm0_addr
+    ecat_mb.o(i.ecat_mb_receive) refers to esc_hw.o(i.esc_read_block) for esc_read_block
+    ecat_mb.o(i.ecat_mb_receive) refers to app_log.o(i.app_log_write) for app_log_write
+    ecat_mb.o(i.ecat_mb_receive) refers to ecat_mb.o(i.mb_sdo_handle) for mb_sdo_handle
+    ecat_mb.o(i.ecat_mb_receive) refers to esc_hw.o(i.esc_write_block) for esc_write_block
+    ecat_mb.o(i.ecat_mb_receive) refers to ecat_mb.o(.data) for s_sm0_len
+    ecat_mb.o(i.ecat_mb_receive) refers to ecat_mb.o(.bss) for rx
+    ecat_mb.o(i.mb_sdo_handle) refers to ecat_od.o(i.od_write) for od_write
+    ecat_mb.o(i.mb_sdo_handle) refers to ecat_od.o(i.od_read) for od_read
+    ecat_mb.o(i.mb_sdo_handle) refers to memcpya.o(.text) for __aeabi_memcpy
+    ecat_od.o(i.od_find) refers to ecat_od.o(.constdata) for s_od
+    ecat_od.o(i.od_read) refers to app_param.o(i.param_get) for param_get
+    ecat_od.o(i.od_read) refers to ecat_od.o(i.od_find) for od_find
+    ecat_od.o(i.od_read) refers to ecat_od.o(i.od_sizeof) for od_sizeof
+    ecat_od.o(i.od_read) refers to memcpya.o(.text) for __aeabi_memcpy
+    ecat_od.o(i.od_write) refers to app_param.o(i.param_set) for param_set
+    ecat_od.o(i.od_write) refers to app_param.o(i.param_commit) for param_commit
+    ecat_od.o(i.od_write) refers to ecat_od.o(i.od_find) for od_find
+    ecat_od.o(i.od_write) refers to memcpya.o(.text) for __aeabi_memcpy
+    ecat_od.o(i.rd_status) refers to app_key.o(i.app_key_pressed_raw) for app_key_pressed_raw
+    ecat_od.o(i.rd_status) refers to app_state.o(i.app_state_get) for app_state_get
+    ecat_od.o(i.wr_buzzer) refers to app_buzzer.o(i.app_buzzer_play) for app_buzzer_play
+    ecat_od.o(.constdata) refers to ecat_od.o(.conststring) for .conststring
+    ecat_od.o(.constdata) refers to ecat_od.o(i.rd_identity) for rd_identity
+    ecat_od.o(.constdata) refers to ecat_od.o(i.rd_status) for rd_status
+    ecat_od.o(.constdata) refers to ecat_od.o(i.wr_buzzer) for wr_buzzer
+    app_sched.o(i.app_sched_arm_irq_task) refers to app_sched.o(.data) for s_irq_fn
+    app_sched.o(i.app_sched_init) refers to app_sched.o(.data) for s_cnt
+    app_sched.o(i.app_sched_kick_irq) refers to app_sched.o(.data) for s_irq_pending
+    app_sched.o(i.app_sched_now_ms) refers to sys_glue.o(i.port_time_ms) for port_time_ms
+    app_sched.o(i.app_sched_poll) refers to sys_glue.o(i.port_time_ms) for port_time_ms
+    app_sched.o(i.app_sched_poll) refers to app_sched.o(.data) for s_irq_pending
+    app_sched.o(i.app_sched_poll) refers to app_sched.o(.bss) for s_last
+    app_sched.o(i.app_sched_reg) refers to sys_glue.o(i.port_time_ms) for port_time_ms
+    app_sched.o(i.app_sched_reg) refers to app_sched.o(.data) for s_cnt
+    app_sched.o(i.app_sched_reg) refers to app_sched.o(.bss) for s_tab
+    app_key.o(i.app_key_init) refers to app_sched.o(i.app_sched_reg) for app_sched_reg
+    app_key.o(i.app_key_init) refers to app_key.o(.bss) for s_key
+    app_key.o(i.app_key_init) refers to app_key.o(.data) for s_cb
+    app_key.o(i.app_key_init) refers to app_key.o(.constdata) for task
+    app_key.o(i.app_key_pressed_raw) refers to app_key.o(.bss) for s_key
+    app_key.o(i.key_task) refers to sys_glue.o(i.port_time_ms) for port_time_ms
+    app_key.o(i.key_task) refers to bsp_port.o(i.port_key_pressed) for port_key_pressed
+    app_key.o(i.key_task) refers to app_param.o(i.param_get) for param_get
+    app_key.o(i.key_task) refers to app_key.o(.bss) for s_key
+    app_key.o(i.key_task) refers to app_key.o(.data) for s_cb
+    app_key.o(.constdata) refers to app_key.o(.conststring) for .conststring
+    app_key.o(.constdata) refers to app_key.o(i.key_task) for key_task
+    app_buzzer.o(i.app_buzzer_init) refers to app_buzzer.o(i.buzz_out) for buzz_out
+    app_buzzer.o(i.app_buzzer_init) refers to app_sched.o(i.app_sched_reg) for app_sched_reg
+    app_buzzer.o(i.app_buzzer_init) refers to app_buzzer.o(.constdata) for task
+    app_buzzer.o(i.app_buzzer_play) refers to app_buzzer.o(i.buzz_out) for buzz_out
+    app_buzzer.o(i.app_buzzer_play) refers to app_buzzer.o(.constdata) for s_table
+    app_buzzer.o(i.app_buzzer_play) refers to app_buzzer.o(.data) for s_cur
+    app_buzzer.o(i.app_buzzer_stop) refers to app_buzzer.o(i.buzz_out) for buzz_out
+    app_buzzer.o(i.app_buzzer_stop) refers to app_buzzer.o(.data) for s_cur
+    app_buzzer.o(i.buzz_out) refers to bsp_port.o(i.port_beep_set) for port_beep_set
+    app_buzzer.o(i.buzz_out) refers to app_buzzer.o(.data) for s_on
+    app_buzzer.o(i.buzz_task) refers to app_buzzer.o(i.buzz_out) for buzz_out
+    app_buzzer.o(i.buzz_task) refers to app_buzzer.o(.data) for s_cur
+    app_buzzer.o(.constdata) refers to app_buzzer.o(.conststring) for .conststring
+    app_buzzer.o(.constdata) refers to app_buzzer.o(i.buzz_task) for buzz_task
+    app_ecat.o(i.app_ecat_cycle) refers to ecat_slv.o(i.port_ecat_al_state) for port_ecat_al_state
+    app_ecat.o(i.app_ecat_cycle) refers to ecat_slv.o(i.port_ecat_wd_expired) for port_ecat_wd_expired
+    app_ecat.o(i.app_ecat_cycle) refers to ecat_slv.o(i.port_ecat_get_outputs) for port_ecat_get_outputs
+    app_ecat.o(i.app_ecat_cycle) refers to app_pimg.o(i.pimg_apply_outputs) for pimg_apply_outputs
+    app_ecat.o(i.app_ecat_cycle) refers to app_pimg.o(i.pimg_heartbeat_tick) for pimg_heartbeat_tick
+    app_ecat.o(i.app_ecat_cycle) refers to app_pimg.o(i.pimg_collect_inputs) for pimg_collect_inputs
+    app_ecat.o(i.app_ecat_cycle) refers to ecat_slv.o(i.port_ecat_set_inputs) for port_ecat_set_inputs
+    app_ecat.o(i.app_ecat_init) refers to app_sched.o(i.app_sched_reg) for app_sched_reg
+    app_ecat.o(i.app_ecat_init) refers to app_log.o(i.app_log_write) for app_log_write
+    app_ecat.o(i.app_ecat_init) refers to app_ecat.o(.constdata) for task
+    app_ecat.o(.constdata) refers to app_ecat.o(.conststring) for .conststring
+    app_ecat.o(.constdata) refers to app_ecat.o(i.app_ecat_cycle) for app_ecat_cycle
+    app_main.o(i.app_main_init) refers to app_sched.o(i.app_sched_init) for app_sched_init
+    app_main.o(i.app_main_init) refers to app_param.o(i.param_init) for param_init
+    app_main.o(i.app_main_init) refers to app_log.o(i.app_log_init) for app_log_init
+    app_main.o(i.app_main_init) refers to app_param.o(i.param_get) for param_get
+    app_main.o(i.app_main_init) refers to app_log.o(i.app_log_set_level) for app_log_set_level
+    app_main.o(i.app_main_init) refers to app_log.o(i.app_log_write) for app_log_write
+    app_main.o(i.app_main_init) refers to app_error.o(i.error_init) for error_init
+    app_main.o(i.app_main_init) refers to app_key.o(i.app_key_init) for app_key_init
+    app_main.o(i.app_main_init) refers to app_buzzer.o(i.app_buzzer_init) for app_buzzer_init
+    app_main.o(i.app_main_init) refers to app_ecat.o(i.app_ecat_init) for app_ecat_init
+    app_main.o(i.app_main_init) refers to app_main.o(i.app_selftest) for app_selftest
+    app_main.o(i.app_main_init) refers to app_state.o(i.app_state_dispatch) for app_state_dispatch
+    app_main.o(i.app_main_init) refers to app_main.o(i.on_key_event) for on_key_event
+    app_main.o(i.app_main_poll) refers to app_sched.o(i.app_sched_poll) for app_sched_poll
+    app_main.o(i.app_selftest) refers to app_param.o(i.param_corrupt_on_boot) for param_corrupt_on_boot
+    app_main.o(i.app_selftest) refers to app_error.o(i.error_raise) for error_raise
+    app_main.o(i.on_key_event) refers to app_buzzer.o(i.app_buzzer_play) for app_buzzer_play
+    app_main.o(i.on_key_event) refers to app_error.o(i.error_raise) for error_raise
+    app_main.o(i.on_key_event) refers to app_error.o(i.error_clear_all) for error_clear_all
+    sys_glue.o(i.port_log_out) refers to bsp_uart.o(i.bsp_uart_write) for bsp_uart_write
+    sys_glue.o(i.port_time_ms) refers to sys_glue.o(i.sys_time_ms) for sys_time_ms
+    sys_glue.o(i.sys_tick_inc) refers to sys_glue.o(.data) for s_ms
+    sys_glue.o(i.sys_time_ms) refers to sys_glue.o(.data) for s_ms
+    main.o(i.main) refers to bsp_clock.o(i.bsp_clock_init) for bsp_clock_init
+    main.o(i.main) refers to system_gd32f4xx.o(i.SystemCoreClockUpdate) for SystemCoreClockUpdate
+    main.o(i.main) refers to main.o(i.Error_Handler) for Error_Handler
+    main.o(i.main) refers to bsp_uart.o(i.bsp_uart_init) for bsp_uart_init
+    main.o(i.main) refers to bsp_gpio.o(i.bsp_gpio_init) for bsp_gpio_init
+    main.o(i.main) refers to bsp_wdg.o(i.bsp_wdg_init) for bsp_wdg_init
+    main.o(i.main) refers to bsp_blackbox.o(i.bsp_blackbox_init) for bsp_blackbox_init
+    main.o(i.main) refers to app_error.o(i.error_set_blackbox_hook) for error_set_blackbox_hook
+    main.o(i.main) refers to esc_hw.o(i.esc_hw_init) for esc_hw_init
+    main.o(i.main) refers to ecat_slv.o(i.ecat_slv_init) for ecat_slv_init
+    main.o(i.main) refers to esc_hw.o(i.esc_hw_irq_init) for esc_hw_irq_init
+    main.o(i.main) refers to app_main.o(i.app_main_init) for app_main_init
+    main.o(i.main) refers to app_sched.o(i.app_sched_reg) for app_sched_reg
+    main.o(i.main) refers to app_main.o(i.app_main_poll) for app_main_poll
+    main.o(i.main) refers to bsp_wdg.o(i.bsp_wdg_feed) for bsp_wdg_feed
+    main.o(i.main) refers to system_gd32f4xx.o(.data) for SystemCoreClock
+    main.o(i.main) refers to bsp_blackbox.o(i.bsp_blackbox_write) for bsp_blackbox_write
+    main.o(i.main) refers to main.o(.constdata) for oled
+    main.o(i.oled_task) refers to ecat_slv.o(i.port_ecat_al_state) for port_ecat_al_state
+    main.o(i.oled_task) refers to app_state.o(i.app_state_get) for app_state_get
+    main.o(i.oled_task) refers to app_error.o(i.error_active_mask) for error_active_mask
+    main.o(i.oled_task) refers to bsp_oled.o(i.bsp_oled_show) for bsp_oled_show
+    main.o(.constdata) refers to main.o(.conststring) for .conststring
+    main.o(.constdata) refers to main.o(i.oled_task) for oled_task
+    gd32f4xx_it.o(i.EXTI1_IRQHandler) refers to gd32f4xx_exti.o(i.exti_interrupt_flag_get) for exti_interrupt_flag_get
+    gd32f4xx_it.o(i.EXTI1_IRQHandler) refers to gd32f4xx_exti.o(i.exti_interrupt_flag_clear) for exti_interrupt_flag_clear
+    gd32f4xx_it.o(i.EXTI1_IRQHandler) refers to ecat_slv.o(i.ecat_slv_service) for ecat_slv_service
+    gd32f4xx_it.o(i.EXTI1_IRQHandler) refers to app_sched.o(i.app_sched_kick_irq) for app_sched_kick_irq
+    gd32f4xx_it.o(i.EXTI3_IRQHandler) refers to gd32f4xx_exti.o(i.exti_interrupt_flag_get) for exti_interrupt_flag_get
+    gd32f4xx_it.o(i.EXTI3_IRQHandler) refers to gd32f4xx_exti.o(i.exti_interrupt_flag_clear) for exti_interrupt_flag_clear
+    gd32f4xx_it.o(i.EXTI3_IRQHandler) refers to app_sched.o(i.app_sched_kick_irq) for app_sched_kick_irq
+    gd32f4xx_it.o(i.SysTick_Handler) refers to sys_glue.o(i.sys_tick_inc) for sys_tick_inc
+    gd32f4xx_rcu.o(i.rcu_deinit) refers to gd32f4xx_rcu.o(i.rcu_osci_stab_wait) for rcu_osci_stab_wait
+    gd32f4xx_rcu.o(i.rcu_osci_stab_wait) refers to gd32f4xx_rcu.o(i.rcu_flag_get) for rcu_flag_get
+    gd32f4xx_gpio.o(i.gpio_deinit) refers to gd32f4xx_rcu.o(i.rcu_periph_reset_enable) for rcu_periph_reset_enable
+    gd32f4xx_gpio.o(i.gpio_deinit) refers to gd32f4xx_rcu.o(i.rcu_periph_reset_disable) for rcu_periph_reset_disable
+    gd32f4xx_usart.o(i.usart_baudrate_set) refers to gd32f4xx_rcu.o(i.rcu_clock_freq_get) for rcu_clock_freq_get
+    gd32f4xx_usart.o(i.usart_deinit) refers to gd32f4xx_rcu.o(i.rcu_periph_reset_enable) for rcu_periph_reset_enable
+    gd32f4xx_usart.o(i.usart_deinit) refers to gd32f4xx_rcu.o(i.rcu_periph_reset_disable) for rcu_periph_reset_disable
+    gd32f4xx_spi.o(i.i2s_psc_config) refers to gd32f4xx_rcu.o(i.rcu_osci_on) for rcu_osci_on
+    gd32f4xx_spi.o(i.i2s_psc_config) refers to gd32f4xx_rcu.o(i.rcu_osci_stab_wait) for rcu_osci_stab_wait
+    gd32f4xx_spi.o(i.i2s_psc_config) refers to gd32f4xx_rcu.o(i.rcu_i2s_clock_config) for rcu_i2s_clock_config
+    gd32f4xx_spi.o(i.spi_i2s_deinit) refers to gd32f4xx_rcu.o(i.rcu_periph_reset_enable) for rcu_periph_reset_enable
+    gd32f4xx_spi.o(i.spi_i2s_deinit) refers to gd32f4xx_rcu.o(i.rcu_periph_reset_disable) for rcu_periph_reset_disable
+    gd32f4xx_syscfg.o(i.syscfg_deinit) refers to gd32f4xx_rcu.o(i.rcu_periph_reset_enable) for rcu_periph_reset_enable
+    gd32f4xx_syscfg.o(i.syscfg_deinit) refers to gd32f4xx_rcu.o(i.rcu_periph_reset_disable) for rcu_periph_reset_disable
+    gd32f4xx_fmc.o(i.fmc_bank0_erase) refers to gd32f4xx_fmc.o(i.fmc_ready_wait) for fmc_ready_wait
+    gd32f4xx_fmc.o(i.fmc_bank1_erase) refers to gd32f4xx_fmc.o(i.fmc_ready_wait) for fmc_ready_wait
+    gd32f4xx_fmc.o(i.fmc_byte_program) refers to gd32f4xx_fmc.o(i.fmc_ready_wait) for fmc_ready_wait
+    gd32f4xx_fmc.o(i.fmc_halfword_program) refers to gd32f4xx_fmc.o(i.fmc_ready_wait) for fmc_ready_wait
+    gd32f4xx_fmc.o(i.fmc_mass_erase) refers to gd32f4xx_fmc.o(i.fmc_ready_wait) for fmc_ready_wait
+    gd32f4xx_fmc.o(i.fmc_ready_wait) refers to gd32f4xx_fmc.o(i.fmc_state_get) for fmc_state_get
+    gd32f4xx_fmc.o(i.fmc_sector_erase) refers to gd32f4xx_fmc.o(i.fmc_ready_wait) for fmc_ready_wait
+    gd32f4xx_fmc.o(i.fmc_word_program) refers to gd32f4xx_fmc.o(i.fmc_ready_wait) for fmc_ready_wait
+    gd32f4xx_fmc.o(i.ob_drp_disable) refers to gd32f4xx_fmc.o(i.fmc_ready_wait) for fmc_ready_wait
+    gd32f4xx_fmc.o(i.ob_drp_enable) refers to gd32f4xx_fmc.o(i.fmc_ready_wait) for fmc_ready_wait
+    gd32f4xx_fmc.o(i.ob_erase) refers to gd32f4xx_fmc.o(i.fmc_ready_wait) for fmc_ready_wait
+    gd32f4xx_fmc.o(i.ob_security_protection_config) refers to gd32f4xx_fmc.o(i.fmc_ready_wait) for fmc_ready_wait
+    gd32f4xx_fmc.o(i.ob_user_write) refers to gd32f4xx_fmc.o(i.fmc_ready_wait) for fmc_ready_wait
+    gd32f4xx_fmc.o(i.ob_write_protection_disable) refers to gd32f4xx_fmc.o(i.fmc_ready_wait) for fmc_ready_wait
+    gd32f4xx_fmc.o(i.ob_write_protection_enable) refers to gd32f4xx_fmc.o(i.fmc_ready_wait) for fmc_ready_wait
+    gd32f4xx_i2c.o(i.i2c_clock_config) refers to gd32f4xx_rcu.o(i.rcu_clock_freq_get) for rcu_clock_freq_get
+    gd32f4xx_i2c.o(i.i2c_deinit) refers to gd32f4xx_rcu.o(i.rcu_periph_reset_enable) for rcu_periph_reset_enable
+    gd32f4xx_i2c.o(i.i2c_deinit) refers to gd32f4xx_rcu.o(i.rcu_periph_reset_disable) for rcu_periph_reset_disable
+    gd32f4xx_misc.o(i.nvic_irq_enable) refers to gd32f4xx_misc.o(i.nvic_priority_group_set) for nvic_priority_group_set
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry10a.o(.ARM.Collect$$$$0000000D) for __rt_final_cpp
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry11a.o(.ARM.Collect$$$$0000000F) for __rt_final_exit
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry7b.o(.ARM.Collect$$$$00000008) for _main_clock
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry8b.o(.ARM.Collect$$$$0000000A) for _main_cpp_init
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry9a.o(.ARM.Collect$$$$0000000B) for _main_init
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry5.o(.ARM.Collect$$$$00000004) for _main_scatterload
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry2.o(.ARM.Collect$$$$00000001) for _main_stk
+    printfb.o(i.__0fprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0fprintf$bare) refers to fputc.o(i.fputc) for fputc
+    printfb.o(i.__0printf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0printf$bare) refers to fputc.o(i.fputc) for fputc
+    printfb.o(i.__0printf$bare) refers to stdout.o(.data) for __stdout
+    printfb.o(i.__0snprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0snprintf$bare) refers to printfb.o(i._snputc) for _snputc
+    printfb.o(i.__0sprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0sprintf$bare) refers to printfb.o(i._sputc) for _sputc
+    printfb.o(i.__0vfprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0vfprintf$bare) refers to fputc.o(i.fputc) for fputc
+    printfb.o(i.__0vprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0vprintf$bare) refers to fputc.o(i.fputc) for fputc
+    printfb.o(i.__0vprintf$bare) refers to stdout.o(.data) for __stdout
+    printfb.o(i.__0vsnprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0vsnprintf$bare) refers to printfb.o(i._snputc) for _snputc
+    printfb.o(i.__0vsprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0vsprintf$bare) refers to printfb.o(i._sputc) for _sputc
+    printf0.o(i.__0fprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0fprintf$0) refers to fputc.o(i.fputc) for fputc
+    printf0.o(i.__0printf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0printf$0) refers to fputc.o(i.fputc) for fputc
+    printf0.o(i.__0printf$0) refers to stdout.o(.data) for __stdout
+    printf0.o(i.__0snprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0snprintf$0) refers to printf0.o(i._snputc) for _snputc
+    printf0.o(i.__0sprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0sprintf$0) refers to printf0.o(i._sputc) for _sputc
+    printf0.o(i.__0vfprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0vfprintf$0) refers to fputc.o(i.fputc) for fputc
+    printf0.o(i.__0vprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0vprintf$0) refers to fputc.o(i.fputc) for fputc
+    printf0.o(i.__0vprintf$0) refers to stdout.o(.data) for __stdout
+    printf0.o(i.__0vsnprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0vsnprintf$0) refers to printf0.o(i._snputc) for _snputc
+    printf0.o(i.__0vsprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0vsprintf$0) refers to printf0.o(i._sputc) for _sputc
+    printf1.o(i.__0fprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0fprintf$1) refers to fputc.o(i.fputc) for fputc
+    printf1.o(i.__0printf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0printf$1) refers to fputc.o(i.fputc) for fputc
+    printf1.o(i.__0printf$1) refers to stdout.o(.data) for __stdout
+    printf1.o(i.__0snprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0snprintf$1) refers to printf1.o(i._snputc) for _snputc
+    printf1.o(i.__0sprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0sprintf$1) refers to printf1.o(i._sputc) for _sputc
+    printf1.o(i.__0vfprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0vfprintf$1) refers to fputc.o(i.fputc) for fputc
+    printf1.o(i.__0vprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0vprintf$1) refers to fputc.o(i.fputc) for fputc
+    printf1.o(i.__0vprintf$1) refers to stdout.o(.data) for __stdout
+    printf1.o(i.__0vsnprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0vsnprintf$1) refers to printf1.o(i._snputc) for _snputc
+    printf1.o(i.__0vsprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0vsprintf$1) refers to printf1.o(i._sputc) for _sputc
+    printf1.o(i._printf_core) refers to uidiv.o(.text) for __aeabi_uidivmod
+    printf2.o(i.__0fprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0fprintf$2) refers to fputc.o(i.fputc) for fputc
+    printf2.o(i.__0printf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0printf$2) refers to fputc.o(i.fputc) for fputc
+    printf2.o(i.__0printf$2) refers to stdout.o(.data) for __stdout
+    printf2.o(i.__0snprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0snprintf$2) refers to printf2.o(i._snputc) for _snputc
+    printf2.o(i.__0sprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0sprintf$2) refers to printf2.o(i._sputc) for _sputc
+    printf2.o(i.__0vfprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0vfprintf$2) refers to fputc.o(i.fputc) for fputc
+    printf2.o(i.__0vprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0vprintf$2) refers to fputc.o(i.fputc) for fputc
+    printf2.o(i.__0vprintf$2) refers to stdout.o(.data) for __stdout
+    printf2.o(i.__0vsnprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0vsnprintf$2) refers to printf2.o(i._snputc) for _snputc
+    printf2.o(i.__0vsprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0vsprintf$2) refers to printf2.o(i._sputc) for _sputc
+    printf3.o(i.__0fprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0fprintf$3) refers to fputc.o(i.fputc) for fputc
+    printf3.o(i.__0printf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0printf$3) refers to fputc.o(i.fputc) for fputc
+    printf3.o(i.__0printf$3) refers to stdout.o(.data) for __stdout
+    printf3.o(i.__0snprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0snprintf$3) refers to printf3.o(i._snputc) for _snputc
+    printf3.o(i.__0sprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0sprintf$3) refers to printf3.o(i._sputc) for _sputc
+    printf3.o(i.__0vfprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0vfprintf$3) refers to fputc.o(i.fputc) for fputc
+    printf3.o(i.__0vprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0vprintf$3) refers to fputc.o(i.fputc) for fputc
+    printf3.o(i.__0vprintf$3) refers to stdout.o(.data) for __stdout
+    printf3.o(i.__0vsnprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0vsnprintf$3) refers to printf3.o(i._snputc) for _snputc
+    printf3.o(i.__0vsprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0vsprintf$3) refers to printf3.o(i._sputc) for _sputc
+    printf3.o(i._printf_core) refers to uidiv.o(.text) for __aeabi_uidivmod
+    printf4.o(i.__0fprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0fprintf$4) refers to fputc.o(i.fputc) for fputc
+    printf4.o(i.__0printf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0printf$4) refers to fputc.o(i.fputc) for fputc
+    printf4.o(i.__0printf$4) refers to stdout.o(.data) for __stdout
+    printf4.o(i.__0snprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0snprintf$4) refers to printf4.o(i._snputc) for _snputc
+    printf4.o(i.__0sprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0sprintf$4) refers to printf4.o(i._sputc) for _sputc
+    printf4.o(i.__0vfprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0vfprintf$4) refers to fputc.o(i.fputc) for fputc
+    printf4.o(i.__0vprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0vprintf$4) refers to fputc.o(i.fputc) for fputc
+    printf4.o(i.__0vprintf$4) refers to stdout.o(.data) for __stdout
+    printf4.o(i.__0vsnprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0vsnprintf$4) refers to printf4.o(i._snputc) for _snputc
+    printf4.o(i.__0vsprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0vsprintf$4) refers to printf4.o(i._sputc) for _sputc
+    printf4.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printf5.o(i.__0fprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0fprintf$5) refers to fputc.o(i.fputc) for fputc
+    printf5.o(i.__0printf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0printf$5) refers to fputc.o(i.fputc) for fputc
+    printf5.o(i.__0printf$5) refers to stdout.o(.data) for __stdout
+    printf5.o(i.__0snprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0snprintf$5) refers to printf5.o(i._snputc) for _snputc
+    printf5.o(i.__0sprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0sprintf$5) refers to printf5.o(i._sputc) for _sputc
+    printf5.o(i.__0vfprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0vfprintf$5) refers to fputc.o(i.fputc) for fputc
+    printf5.o(i.__0vprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0vprintf$5) refers to fputc.o(i.fputc) for fputc
+    printf5.o(i.__0vprintf$5) refers to stdout.o(.data) for __stdout
+    printf5.o(i.__0vsnprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0vsnprintf$5) refers to printf5.o(i._snputc) for _snputc
+    printf5.o(i.__0vsprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0vsprintf$5) refers to printf5.o(i._sputc) for _sputc
+    printf5.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printf6.o(i.__0fprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0fprintf$6) refers to fputc.o(i.fputc) for fputc
+    printf6.o(i.__0printf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0printf$6) refers to fputc.o(i.fputc) for fputc
+    printf6.o(i.__0printf$6) refers to stdout.o(.data) for __stdout
+    printf6.o(i.__0snprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0snprintf$6) refers to printf6.o(i._snputc) for _snputc
+    printf6.o(i.__0sprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0sprintf$6) refers to printf6.o(i._sputc) for _sputc
+    printf6.o(i.__0vfprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0vfprintf$6) refers to fputc.o(i.fputc) for fputc
+    printf6.o(i.__0vprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0vprintf$6) refers to fputc.o(i.fputc) for fputc
+    printf6.o(i.__0vprintf$6) refers to stdout.o(.data) for __stdout
+    printf6.o(i.__0vsnprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0vsnprintf$6) refers to printf6.o(i._snputc) for _snputc
+    printf6.o(i.__0vsprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0vsprintf$6) refers to printf6.o(i._sputc) for _sputc
+    printf6.o(i._printf_core) refers to printf6.o(i._printf_pre_padding) for _printf_pre_padding
+    printf6.o(i._printf_core) refers to uidiv.o(.text) for __aeabi_uidivmod
+    printf6.o(i._printf_core) refers to printf6.o(i._printf_post_padding) for _printf_post_padding
+    printf7.o(i.__0fprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0fprintf$7) refers to fputc.o(i.fputc) for fputc
+    printf7.o(i.__0printf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0printf$7) refers to fputc.o(i.fputc) for fputc
+    printf7.o(i.__0printf$7) refers to stdout.o(.data) for __stdout
+    printf7.o(i.__0snprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0snprintf$7) refers to printf7.o(i._snputc) for _snputc
+    printf7.o(i.__0sprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0sprintf$7) refers to printf7.o(i._sputc) for _sputc
+    printf7.o(i.__0vfprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0vfprintf$7) refers to fputc.o(i.fputc) for fputc
+    printf7.o(i.__0vprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0vprintf$7) refers to fputc.o(i.fputc) for fputc
+    printf7.o(i.__0vprintf$7) refers to stdout.o(.data) for __stdout
+    printf7.o(i.__0vsnprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0vsnprintf$7) refers to printf7.o(i._snputc) for _snputc
+    printf7.o(i.__0vsprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0vsprintf$7) refers to printf7.o(i._sputc) for _sputc
+    printf7.o(i._printf_core) refers to printf7.o(i._printf_pre_padding) for _printf_pre_padding
+    printf7.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printf7.o(i._printf_core) refers to printf7.o(i._printf_post_padding) for _printf_post_padding
+    printf8.o(i.__0fprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0fprintf$8) refers to fputc.o(i.fputc) for fputc
+    printf8.o(i.__0printf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0printf$8) refers to fputc.o(i.fputc) for fputc
+    printf8.o(i.__0printf$8) refers to stdout.o(.data) for __stdout
+    printf8.o(i.__0snprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0snprintf$8) refers to printf8.o(i._snputc) for _snputc
+    printf8.o(i.__0sprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0sprintf$8) refers to printf8.o(i._sputc) for _sputc
+    printf8.o(i.__0vfprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0vfprintf$8) refers to fputc.o(i.fputc) for fputc
+    printf8.o(i.__0vprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0vprintf$8) refers to fputc.o(i.fputc) for fputc
+    printf8.o(i.__0vprintf$8) refers to stdout.o(.data) for __stdout
+    printf8.o(i.__0vsnprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0vsnprintf$8) refers to printf8.o(i._snputc) for _snputc
+    printf8.o(i.__0vsprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0vsprintf$8) refers to printf8.o(i._sputc) for _sputc
+    printf8.o(i._printf_core) refers to printf8.o(i._printf_pre_padding) for _printf_pre_padding
+    printf8.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printf8.o(i._printf_core) refers to printf8.o(i._printf_post_padding) for _printf_post_padding
+    printfa.o(i.__0fprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0fprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0fprintf) refers to fputc.o(i.fputc) for fputc
+    printfa.o(i.__0printf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0printf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0printf) refers to fputc.o(i.fputc) for fputc
+    printfa.o(i.__0printf) refers to stdout.o(.data) for __stdout
+    printfa.o(i.__0snprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0snprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0snprintf) refers to printfa.o(i._snputc) for _snputc
+    printfa.o(i.__0sprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0sprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0sprintf) refers to printfa.o(i._sputc) for _sputc
+    printfa.o(i.__0vfprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0vfprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0vfprintf) refers to fputc.o(i.fputc) for fputc
+    printfa.o(i.__0vprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0vprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0vprintf) refers to fputc.o(i.fputc) for fputc
+    printfa.o(i.__0vprintf) refers to stdout.o(.data) for __stdout
+    printfa.o(i.__0vsnprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0vsnprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0vsnprintf) refers to printfa.o(i._snputc) for _snputc
+    printfa.o(i.__0vsprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0vsprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0vsprintf) refers to printfa.o(i._sputc) for _sputc
+    printfa.o(i._fp_digits) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._fp_digits) refers to dmul.o(.text) for __aeabi_dmul
+    printfa.o(i._fp_digits) refers to ddiv.o(.text) for __aeabi_ddiv
+    printfa.o(i._fp_digits) refers to cdrcmple.o(.text) for __aeabi_cdrcmple
+    printfa.o(i._fp_digits) refers to dadd.o(.text) for __aeabi_dadd
+    printfa.o(i._fp_digits) refers to dfixul.o(.text) for __aeabi_d2ulz
+    printfa.o(i._fp_digits) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printfa.o(i._printf_core) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._printf_core) refers to printfa.o(i._printf_pre_padding) for _printf_pre_padding
+    printfa.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printfa.o(i._printf_core) refers to printfa.o(i._printf_post_padding) for _printf_post_padding
+    printfa.o(i._printf_core) refers to printfa.o(i._fp_digits) for _fp_digits
+    printfa.o(i._printf_core) refers to uidiv.o(.text) for __aeabi_uidivmod
+    printfa.o(i._printf_post_padding) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._printf_pre_padding) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._snputc) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._sputc) refers (Special) to iusefp.o(.text) for __I$use$fp
+    entry2.o(.ARM.Collect$$$$00000001) refers to entry2.o(.ARM.Collect$$$$00002712) for __lit__00000000
+    entry2.o(.ARM.Collect$$$$00002712) refers to startup_gd32f407_427.o(STACK) for __initial_sp
+    entry2.o(__vectab_stack_and_reset_area) refers to startup_gd32f407_427.o(STACK) for __initial_sp
+    entry2.o(__vectab_stack_and_reset_area) refers to entry.o(.ARM.Collect$$$$00000000) for __main
+    entry5.o(.ARM.Collect$$$$00000004) refers to init.o(.text) for __scatterload
+    entry9a.o(.ARM.Collect$$$$0000000B) refers to main.o(i.main) for main
+    entry9b.o(.ARM.Collect$$$$0000000C) refers to main.o(i.main) for main
+    fputc.o(i.fputc) refers (Special) to iusesemip.o(.text) for __I$use$semihosting$fputc
+    fputc.o(i.fputc) refers (Special) to semi.o(.text) for __semihosting_library_function
+    uldiv.o(.text) refers to llushr.o(.text) for __aeabi_llsr
+    uldiv.o(.text) refers to llshl.o(.text) for __aeabi_llsl
+    dadd.o(.text) refers to llshl.o(.text) for __aeabi_llsl
+    dadd.o(.text) refers to llsshr.o(.text) for __aeabi_lasr
+    dadd.o(.text) refers to depilogue.o(.text) for _double_epilogue
+    dmul.o(.text) refers to depilogue.o(.text) for _double_epilogue
+    ddiv.o(.text) refers to depilogue.o(.text) for _double_round
+    dfixul.o(.text) refers to llushr.o(.text) for __aeabi_llsr
+    dfixul.o(.text) refers to llshl.o(.text) for __aeabi_llsl
+    init.o(.text) refers to entry5.o(.ARM.Collect$$$$00000004) for __main_after_scatterload
+    depilogue.o(.text) refers to llshl.o(.text) for __aeabi_llsl
+    depilogue.o(.text) refers to llushr.o(.text) for __aeabi_llsr
+
+
+==============================================================================
+
+Removing Unused input sections from the image.
+
+    Removing startup_gd32f407_427.o(HEAP), (1024 bytes).
+    Removing system_gd32f4xx.o(.rev16_text), (4 bytes).
+    Removing system_gd32f4xx.o(.revsh_text), (4 bytes).
+    Removing system_gd32f4xx.o(i.gd32f4xx_firmware_version_get), (8 bytes).
+    Removing bsp_clock.o(.rev16_text), (4 bytes).
+    Removing bsp_clock.o(.revsh_text), (4 bytes).
+    Removing bsp_uart.o(.rev16_text), (4 bytes).
+    Removing bsp_uart.o(.revsh_text), (4 bytes).
+    Removing bsp_uart.o(i.bsp_uart_tx_baud), (6 bytes).
+    Removing bsp_gpio.o(.rev16_text), (4 bytes).
+    Removing bsp_gpio.o(.revsh_text), (4 bytes).
+    Removing bsp_port.o(.rev16_text), (4 bytes).
+    Removing bsp_port.o(.revsh_text), (4 bytes).
+    Removing bsp_flash.o(.rev16_text), (4 bytes).
+    Removing bsp_flash.o(.revsh_text), (4 bytes).
+    Removing bsp_wdg.o(.rev16_text), (4 bytes).
+    Removing bsp_wdg.o(.revsh_text), (4 bytes).
+    Removing bsp_oled.o(.rev16_text), (4 bytes).
+    Removing bsp_oled.o(.revsh_text), (4 bytes).
+    Removing bsp_oled.o(i.bsp_oled_init), (260 bytes).
+    Removing bsp_blackbox.o(.rev16_text), (4 bytes).
+    Removing bsp_blackbox.o(.revsh_text), (4 bytes).
+    Removing bsp_blackbox.o(i.bsp_blackbox_count), (12 bytes).
+    Removing bsp_blackbox.o(i.bsp_blackbox_read), (72 bytes).
+    Removing esc_hw.o(.rev16_text), (4 bytes).
+    Removing esc_hw.o(.revsh_text), (4 bytes).
+    Removing esc_hw.o(i.esc_hw_ready), (12 bytes).
+    Removing esc_hw.o(i.esc_read8), (32 bytes).
+    Removing esc_hw.o(i.esc_write32), (52 bytes).
+    Removing app_param.o(i.param_factory_reset), (40 bytes).
+    Removing app_param.o(i.param_name), (32 bytes).
+    Removing app_error.o(i.error_active), (32 bytes).
+    Removing app_log.o(i.app_log_get_level), (12 bytes).
+    Removing ecat_slv.o(i.ecat_slv_dc_init), (68 bytes).
+    Removing ecat_slv.o(i.ecat_slv_wd_ok), (12 bytes).
+    Removing app_sched.o(i.app_sched_arm_irq_task), (12 bytes).
+    Removing app_sched.o(i.app_sched_now_ms), (8 bytes).
+    Removing app_buzzer.o(i.app_buzzer_stop), (20 bytes).
+    Removing sys_glue.o(.rev16_text), (4 bytes).
+    Removing sys_glue.o(.revsh_text), (4 bytes).
+    Removing main.o(.rev16_text), (4 bytes).
+    Removing main.o(.revsh_text), (4 bytes).
+    Removing gd32f4xx_it.o(.rev16_text), (4 bytes).
+    Removing gd32f4xx_it.o(.revsh_text), (4 bytes).
+    Removing gd32f4xx_rcu.o(.rev16_text), (4 bytes).
+    Removing gd32f4xx_rcu.o(.revsh_text), (4 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_all_reset_flag_clear), (20 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_bkp_reset_disable), (20 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_bkp_reset_enable), (20 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_ck48m_clock_config), (24 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_ckout0_config), (28 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_ckout1_config), (28 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_deepsleep_voltage_set), (16 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_deinit), (140 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_hxtal_clock_monitor_disable), (20 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_hxtal_clock_monitor_enable), (20 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_i2s_clock_config), (24 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_interrupt_disable), (36 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_interrupt_enable), (36 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_interrupt_flag_clear), (36 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_interrupt_flag_get), (40 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_irc16m_adjust_value_set), (28 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_lxtal_drive_capability_config), (24 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_osci_bypass_mode_disable), (116 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_osci_bypass_mode_enable), (116 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_osci_off), (36 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_periph_clock_disable), (36 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_periph_clock_sleep_disable), (36 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_periph_clock_sleep_enable), (36 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_pll48m_clock_config), (24 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_plli2s_config), (44 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_pllsai_config), (72 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_rtc_clock_config), (24 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_rtc_div_config), (24 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_spread_spectrum_config), (32 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_spread_spectrum_disable), (20 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_spread_spectrum_enable), (20 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_timer_clock_prescaler_config), (36 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_tli_clock_div_config), (24 bytes).
+    Removing gd32f4xx_rcu.o(i.rcu_voltage_key_unlock), (16 bytes).
+    Removing gd32f4xx_gpio.o(.rev16_text), (4 bytes).
+    Removing gd32f4xx_gpio.o(.revsh_text), (4 bytes).
+    Removing gd32f4xx_gpio.o(i.gpio_bit_toggle), (4 bytes).
+    Removing gd32f4xx_gpio.o(i.gpio_bit_write), (10 bytes).
+    Removing gd32f4xx_gpio.o(i.gpio_deinit), (206 bytes).
+    Removing gd32f4xx_gpio.o(i.gpio_input_port_get), (8 bytes).
+    Removing gd32f4xx_gpio.o(i.gpio_output_bit_get), (18 bytes).
+    Removing gd32f4xx_gpio.o(i.gpio_output_port_get), (8 bytes).
+    Removing gd32f4xx_gpio.o(i.gpio_pin_lock), (18 bytes).
+    Removing gd32f4xx_gpio.o(i.gpio_port_toggle), (8 bytes).
+    Removing gd32f4xx_gpio.o(i.gpio_port_write), (4 bytes).
+    Removing gd32f4xx_usart.o(.rev16_text), (4 bytes).
+    Removing gd32f4xx_usart.o(.revsh_text), (4 bytes).
+    Removing gd32f4xx_usart.o(i.usart_address_config), (20 bytes).
+    Removing gd32f4xx_usart.o(i.usart_block_length_config), (28 bytes).
+    Removing gd32f4xx_usart.o(i.usart_break_frame_coherence_config), (24 bytes).
+    Removing gd32f4xx_usart.o(i.usart_data_first_config), (20 bytes).
+    Removing gd32f4xx_usart.o(i.usart_data_receive), (10 bytes).
+    Removing gd32f4xx_usart.o(i.usart_disable), (10 bytes).
+    Removing gd32f4xx_usart.o(i.usart_dma_receive_config), (20 bytes).
+    Removing gd32f4xx_usart.o(i.usart_dma_transmit_config), (20 bytes).
+    Removing gd32f4xx_usart.o(i.usart_flag_clear), (52 bytes).
+    Removing gd32f4xx_usart.o(i.usart_guard_time_config), (24 bytes).
+    Removing gd32f4xx_usart.o(i.usart_halfduplex_disable), (10 bytes).
+    Removing gd32f4xx_usart.o(i.usart_halfduplex_enable), (10 bytes).
+    Removing gd32f4xx_usart.o(i.usart_hardware_flow_coherence_config), (24 bytes).
+    Removing gd32f4xx_usart.o(i.usart_hardware_flow_cts_config), (20 bytes).
+    Removing gd32f4xx_usart.o(i.usart_hardware_flow_rts_config), (20 bytes).
+    Removing gd32f4xx_usart.o(i.usart_interrupt_disable), (26 bytes).
+    Removing gd32f4xx_usart.o(i.usart_interrupt_enable), (26 bytes).
+    Removing gd32f4xx_usart.o(i.usart_interrupt_flag_clear), (26 bytes).
+    Removing gd32f4xx_usart.o(i.usart_interrupt_flag_get), (58 bytes).
+    Removing gd32f4xx_usart.o(i.usart_invert_config), (104 bytes).
+    Removing gd32f4xx_usart.o(i.usart_irda_lowpower_config), (20 bytes).
+    Removing gd32f4xx_usart.o(i.usart_irda_mode_disable), (10 bytes).
+    Removing gd32f4xx_usart.o(i.usart_irda_mode_enable), (10 bytes).
+    Removing gd32f4xx_usart.o(i.usart_lin_break_detection_length_config), (20 bytes).
+    Removing gd32f4xx_usart.o(i.usart_lin_mode_disable), (10 bytes).
+    Removing gd32f4xx_usart.o(i.usart_lin_mode_enable), (10 bytes).
+    Removing gd32f4xx_usart.o(i.usart_mute_mode_disable), (10 bytes).
+    Removing gd32f4xx_usart.o(i.usart_mute_mode_enable), (10 bytes).
+    Removing gd32f4xx_usart.o(i.usart_mute_mode_wakeup_config), (16 bytes).
+    Removing gd32f4xx_usart.o(i.usart_oversample_config), (16 bytes).
+    Removing gd32f4xx_usart.o(i.usart_parity_check_coherence_config), (24 bytes).
+    Removing gd32f4xx_usart.o(i.usart_prescaler_config), (16 bytes).
+    Removing gd32f4xx_usart.o(i.usart_receiver_timeout_disable), (14 bytes).
+    Removing gd32f4xx_usart.o(i.usart_receiver_timeout_enable), (14 bytes).
+    Removing gd32f4xx_usart.o(i.usart_receiver_timeout_threshold_config), (20 bytes).
+    Removing gd32f4xx_usart.o(i.usart_sample_bit_config), (16 bytes).
+    Removing gd32f4xx_usart.o(i.usart_send_break), (10 bytes).
+    Removing gd32f4xx_usart.o(i.usart_smartcard_autoretry_config), (26 bytes).
+    Removing gd32f4xx_usart.o(i.usart_smartcard_mode_disable), (10 bytes).
+    Removing gd32f4xx_usart.o(i.usart_smartcard_mode_enable), (10 bytes).
+    Removing gd32f4xx_usart.o(i.usart_smartcard_mode_nack_disable), (10 bytes).
+    Removing gd32f4xx_usart.o(i.usart_smartcard_mode_nack_enable), (10 bytes).
+    Removing gd32f4xx_usart.o(i.usart_synchronous_clock_config), (34 bytes).
+    Removing gd32f4xx_usart.o(i.usart_synchronous_clock_disable), (10 bytes).
+    Removing gd32f4xx_usart.o(i.usart_synchronous_clock_enable), (10 bytes).
+    Removing gd32f4xx_spi.o(.rev16_text), (4 bytes).
+    Removing gd32f4xx_spi.o(.revsh_text), (4 bytes).
+    Removing gd32f4xx_spi.o(i.i2s_disable), (10 bytes).
+    Removing gd32f4xx_spi.o(i.i2s_enable), (10 bytes).
+    Removing gd32f4xx_spi.o(i.i2s_full_duplex_mode_config), (48 bytes).
+    Removing gd32f4xx_spi.o(i.i2s_init), (28 bytes).
+    Removing gd32f4xx_spi.o(i.i2s_psc_config), (292 bytes).
+    Removing gd32f4xx_spi.o(i.spi_bidirectional_transfer_config), (26 bytes).
+    Removing gd32f4xx_spi.o(i.spi_crc_error_clear), (8 bytes).
+    Removing gd32f4xx_spi.o(i.spi_crc_get), (18 bytes).
+    Removing gd32f4xx_spi.o(i.spi_crc_next), (10 bytes).
+    Removing gd32f4xx_spi.o(i.spi_crc_off), (10 bytes).
+    Removing gd32f4xx_spi.o(i.spi_crc_on), (10 bytes).
+    Removing gd32f4xx_spi.o(i.spi_crc_polynomial_get), (8 bytes).
+    Removing gd32f4xx_spi.o(i.spi_crc_polynomial_set), (4 bytes).
+    Removing gd32f4xx_spi.o(i.spi_disable), (10 bytes).
+    Removing gd32f4xx_spi.o(i.spi_dma_disable), (22 bytes).
+    Removing gd32f4xx_spi.o(i.spi_dma_enable), (22 bytes).
+    Removing gd32f4xx_spi.o(i.spi_i2s_data_frame_format_config), (16 bytes).
+    Removing gd32f4xx_spi.o(i.spi_i2s_format_error_clear), (6 bytes).
+    Removing gd32f4xx_spi.o(i.spi_i2s_interrupt_disable), (48 bytes).
+    Removing gd32f4xx_spi.o(i.spi_i2s_interrupt_enable), (48 bytes).
+    Removing gd32f4xx_spi.o(i.spi_i2s_interrupt_flag_get), (114 bytes).
+    Removing gd32f4xx_spi.o(i.spi_nss_internal_high), (10 bytes).
+    Removing gd32f4xx_spi.o(i.spi_nss_internal_low), (10 bytes).
+    Removing gd32f4xx_spi.o(i.spi_nss_output_disable), (10 bytes).
+    Removing gd32f4xx_spi.o(i.spi_nss_output_enable), (10 bytes).
+    Removing gd32f4xx_spi.o(i.spi_quad_disable), (14 bytes).
+    Removing gd32f4xx_spi.o(i.spi_quad_enable), (14 bytes).
+    Removing gd32f4xx_spi.o(i.spi_quad_read_enable), (14 bytes).
+    Removing gd32f4xx_spi.o(i.spi_quad_write_enable), (14 bytes).
+    Removing gd32f4xx_spi.o(i.spi_struct_para_init), (18 bytes).
+    Removing gd32f4xx_spi.o(i.spi_ti_mode_disable), (10 bytes).
+    Removing gd32f4xx_spi.o(i.spi_ti_mode_enable), (10 bytes).
+    Removing gd32f4xx_exti.o(.rev16_text), (4 bytes).
+    Removing gd32f4xx_exti.o(.revsh_text), (4 bytes).
+    Removing gd32f4xx_exti.o(i.exti_deinit), (28 bytes).
+    Removing gd32f4xx_exti.o(i.exti_event_disable), (16 bytes).
+    Removing gd32f4xx_exti.o(i.exti_event_enable), (16 bytes).
+    Removing gd32f4xx_exti.o(i.exti_flag_clear), (12 bytes).
+    Removing gd32f4xx_exti.o(i.exti_flag_get), (24 bytes).
+    Removing gd32f4xx_exti.o(i.exti_interrupt_disable), (16 bytes).
+    Removing gd32f4xx_exti.o(i.exti_interrupt_enable), (16 bytes).
+    Removing gd32f4xx_exti.o(i.exti_software_interrupt_disable), (16 bytes).
+    Removing gd32f4xx_exti.o(i.exti_software_interrupt_enable), (16 bytes).
+    Removing gd32f4xx_syscfg.o(.rev16_text), (4 bytes).
+    Removing gd32f4xx_syscfg.o(.revsh_text), (4 bytes).
+    Removing gd32f4xx_syscfg.o(i.syscfg_bootmode_config), (28 bytes).
+    Removing gd32f4xx_syscfg.o(i.syscfg_compensation_config), (24 bytes).
+    Removing gd32f4xx_syscfg.o(i.syscfg_deinit), (20 bytes).
+    Removing gd32f4xx_syscfg.o(i.syscfg_enet_phy_interface_config), (24 bytes).
+    Removing gd32f4xx_syscfg.o(i.syscfg_exmc_swap_config), (24 bytes).
+    Removing gd32f4xx_syscfg.o(i.syscfg_flag_get), (24 bytes).
+    Removing gd32f4xx_syscfg.o(i.syscfg_fmc_swap_config), (24 bytes).
+    Removing gd32f4xx_fmc.o(.rev16_text), (4 bytes).
+    Removing gd32f4xx_fmc.o(.revsh_text), (4 bytes).
+    Removing gd32f4xx_fmc.o(i.fmc_bank0_erase), (68 bytes).
+    Removing gd32f4xx_fmc.o(i.fmc_bank1_erase), (68 bytes).
+    Removing gd32f4xx_fmc.o(i.fmc_byte_program), (80 bytes).
+    Removing gd32f4xx_fmc.o(i.fmc_flag_get), (20 bytes).
+    Removing gd32f4xx_fmc.o(i.fmc_halfword_program), (84 bytes).
+    Removing gd32f4xx_fmc.o(i.fmc_interrupt_disable), (16 bytes).
+    Removing gd32f4xx_fmc.o(i.fmc_interrupt_enable), (16 bytes).
+    Removing gd32f4xx_fmc.o(i.fmc_interrupt_flag_clear), (12 bytes).
+    Removing gd32f4xx_fmc.o(i.fmc_interrupt_flag_get), (60 bytes).
+    Removing gd32f4xx_fmc.o(i.fmc_mass_erase), (72 bytes).
+    Removing gd32f4xx_fmc.o(i.fmc_wscnt_set), (24 bytes).
+    Removing gd32f4xx_fmc.o(i.ob_boot_mode_config), (24 bytes).
+    Removing gd32f4xx_fmc.o(i.ob_drp0_get), (32 bytes).
+    Removing gd32f4xx_fmc.o(i.ob_drp1_get), (32 bytes).
+    Removing gd32f4xx_fmc.o(i.ob_drp_disable), (96 bytes).
+    Removing gd32f4xx_fmc.o(i.ob_drp_enable), (84 bytes).
+    Removing gd32f4xx_fmc.o(i.ob_erase), (76 bytes).
+    Removing gd32f4xx_fmc.o(i.ob_lock), (20 bytes).
+    Removing gd32f4xx_fmc.o(i.ob_security_protection_config), (40 bytes).
+    Removing gd32f4xx_fmc.o(i.ob_spc_get), (28 bytes).
+    Removing gd32f4xx_fmc.o(i.ob_start), (20 bytes).
+    Removing gd32f4xx_fmc.o(i.ob_unlock), (36 bytes).
+    Removing gd32f4xx_fmc.o(i.ob_user_bor_threshold), (24 bytes).
+    Removing gd32f4xx_fmc.o(i.ob_user_bor_threshold_get), (16 bytes).
+    Removing gd32f4xx_fmc.o(i.ob_user_get), (16 bytes).
+    Removing gd32f4xx_fmc.o(i.ob_user_write), (52 bytes).
+    Removing gd32f4xx_fmc.o(i.ob_write_protection0_get), (16 bytes).
+    Removing gd32f4xx_fmc.o(i.ob_write_protection1_get), (16 bytes).
+    Removing gd32f4xx_fmc.o(i.ob_write_protection_disable), (84 bytes).
+    Removing gd32f4xx_fmc.o(i.ob_write_protection_enable), (84 bytes).
+    Removing gd32f4xx_fwdgt.o(.rev16_text), (4 bytes).
+    Removing gd32f4xx_fwdgt.o(.revsh_text), (4 bytes).
+    Removing gd32f4xx_fwdgt.o(i.fwdgt_flag_get), (20 bytes).
+    Removing gd32f4xx_fwdgt.o(i.fwdgt_prescaler_value_config), (56 bytes).
+    Removing gd32f4xx_fwdgt.o(i.fwdgt_reload_value_config), (56 bytes).
+    Removing gd32f4xx_fwdgt.o(i.fwdgt_write_disable), (12 bytes).
+    Removing gd32f4xx_i2c.o(.rev16_text), (4 bytes).
+    Removing gd32f4xx_i2c.o(.revsh_text), (4 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_ack_config), (16 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_ackpos_config), (16 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_analog_noise_filter_disable), (10 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_analog_noise_filter_enable), (10 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_clock_config), (228 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_data_receive), (8 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_deinit), (88 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_digital_noise_filter_config), (8 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_disable), (10 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_dma_config), (16 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_dma_last_transfer_config), (16 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_dualaddr_disable), (10 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_dualaddr_enable), (12 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_enable), (10 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_interrupt_disable), (26 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_interrupt_enable), (26 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_interrupt_flag_clear), (44 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_interrupt_flag_get), (96 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_mode_addr_config), (28 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_pec_config), (16 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_pec_transfer_config), (16 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_pec_value_get), (10 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_sam_disable), (14 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_sam_enable), (14 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_sam_timeout_disable), (14 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_sam_timeout_enable), (14 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_slave_response_to_gcall_config), (16 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_smbus_alert_config), (16 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_smbus_arp_config), (16 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_smbus_type_config), (24 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_software_reset_config), (16 bytes).
+    Removing gd32f4xx_i2c.o(i.i2c_stretch_scl_low_config), (16 bytes).
+    Removing gd32f4xx_misc.o(.rev16_text), (4 bytes).
+    Removing gd32f4xx_misc.o(.revsh_text), (4 bytes).
+    Removing gd32f4xx_misc.o(i.nvic_irq_disable), (28 bytes).
+    Removing gd32f4xx_misc.o(i.system_lowpower_reset), (16 bytes).
+    Removing gd32f4xx_misc.o(i.system_lowpower_set), (16 bytes).
+    Removing gd32f4xx_misc.o(i.systick_clksource_set), (40 bytes).
+
+270 unused section(s) (total 8042 bytes) removed from the image.
+
+==============================================================================
+
+Image Symbol Table
+
+    Local Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    ../bare/app_buzzer.c                     0x00000000   Number         0  app_buzzer.o ABSOLUTE
+    ../bare/app_ecat.c                       0x00000000   Number         0  app_ecat.o ABSOLUTE
+    ../bare/app_key.c                        0x00000000   Number         0  app_key.o ABSOLUTE
+    ../bare/app_main.c                       0x00000000   Number         0  app_main.o ABSOLUTE
+    ../bare/app_sched.c                      0x00000000   Number         0  app_sched.o ABSOLUTE
+    ../bare/gd32f4xx_it.c                    0x00000000   Number         0  gd32f4xx_it.o ABSOLUTE
+    ../bare/main.c                           0x00000000   Number         0  main.o ABSOLUTE
+    ../bare/sys_glue.c                       0x00000000   Number         0  sys_glue.o ABSOLUTE
+    ../bsp/bsp_blackbox.c                    0x00000000   Number         0  bsp_blackbox.o ABSOLUTE
+    ../bsp/bsp_clock.c                       0x00000000   Number         0  bsp_clock.o ABSOLUTE
+    ../bsp/bsp_flash.c                       0x00000000   Number         0  bsp_flash.o ABSOLUTE
+    ../bsp/bsp_gpio.c                        0x00000000   Number         0  bsp_gpio.o ABSOLUTE
+    ../bsp/bsp_oled.c                        0x00000000   Number         0  bsp_oled.o ABSOLUTE
+    ../bsp/bsp_port.c                        0x00000000   Number         0  bsp_port.o ABSOLUTE
+    ../bsp/bsp_uart.c                        0x00000000   Number         0  bsp_uart.o ABSOLUTE
+    ../bsp/bsp_wdg.c                         0x00000000   Number         0  bsp_wdg.o ABSOLUTE
+    ../bsp/esc/esc_hw.c                      0x00000000   Number         0  esc_hw.o ABSOLUTE
+    ../clib/microlib/division.c              0x00000000   Number         0  uidiv.o ABSOLUTE
+    ../clib/microlib/division.c              0x00000000   Number         0  uldiv.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry2.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry5.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7a.o ABSOLUTE
+    ../clib/microlib/longlong.c              0x00000000   Number         0  llushr.o ABSOLUTE
+    ../clib/microlib/longlong.c              0x00000000   Number         0  llshl.o ABSOLUTE
+    ../clib/microlib/longlong.c              0x00000000   Number         0  llsshr.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf8.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf7.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf5.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf4.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf6.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf3.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf2.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf1.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf0.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printfb.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printfa.o ABSOLUTE
+    ../clib/microlib/printf/stubs.s          0x00000000   Number         0  stubs.o ABSOLUTE
+    ../clib/microlib/stdio/fputc.c           0x00000000   Number         0  fputc.o ABSOLUTE
+    ../clib/microlib/stdio/semi.s            0x00000000   Number         0  semi.o ABSOLUTE
+    ../clib/microlib/stdio/streams.c         0x00000000   Number         0  stdout.o ABSOLUTE
+    ../clib/microlib/string/memcpy.c         0x00000000   Number         0  memcpya.o ABSOLUTE
+    ../clib/microlib/string/memcpy.c         0x00000000   Number         0  memcpyb.o ABSOLUTE
+    ../clib/microlib/string/memset.c         0x00000000   Number         0  memseta.o ABSOLUTE
+    ../clib/microlib/stubs.s                 0x00000000   Number         0  iusefp.o ABSOLUTE
+    ../clib/microlib/stubs.s                 0x00000000   Number         0  iusesemip.o ABSOLUTE
+    ../common/app_error.c                    0x00000000   Number         0  app_error.o ABSOLUTE
+    ../common/app_log.c                      0x00000000   Number         0  app_log.o ABSOLUTE
+    ../common/app_param.c                    0x00000000   Number         0  app_param.o ABSOLUTE
+    ../common/app_pimg.c                     0x00000000   Number         0  app_pimg.o ABSOLUTE
+    ../common/app_state.c                    0x00000000   Number         0  app_state.o ABSOLUTE
+    ../common/ecat_mb.c                      0x00000000   Number         0  ecat_mb.o ABSOLUTE
+    ../common/ecat_od.c                      0x00000000   Number         0  ecat_od.o ABSOLUTE
+    ../common/ecat_slv.c                     0x00000000   Number         0  ecat_slv.o ABSOLUTE
+    ../fplib/microlib/fpadd.c                0x00000000   Number         0  dadd.o ABSOLUTE
+    ../fplib/microlib/fpdiv.c                0x00000000   Number         0  ddiv.o ABSOLUTE
+    ../fplib/microlib/fpepilogue.c           0x00000000   Number         0  depilogue.o ABSOLUTE
+    ../fplib/microlib/fpfix.c                0x00000000   Number         0  dfixul.o ABSOLUTE
+    ../fplib/microlib/fpmul.c                0x00000000   Number         0  dmul.o ABSOLUTE
+    ..\bare\gd32f4xx_it.c                    0x00000000   Number         0  gd32f4xx_it.o ABSOLUTE
+    ..\bare\main.c                           0x00000000   Number         0  main.o ABSOLUTE
+    ..\bare\sys_glue.c                       0x00000000   Number         0  sys_glue.o ABSOLUTE
+    ..\bsp\bsp_blackbox.c                    0x00000000   Number         0  bsp_blackbox.o ABSOLUTE
+    ..\bsp\bsp_clock.c                       0x00000000   Number         0  bsp_clock.o ABSOLUTE
+    ..\bsp\bsp_flash.c                       0x00000000   Number         0  bsp_flash.o ABSOLUTE
+    ..\bsp\bsp_gpio.c                        0x00000000   Number         0  bsp_gpio.o ABSOLUTE
+    ..\bsp\bsp_oled.c                        0x00000000   Number         0  bsp_oled.o ABSOLUTE
+    ..\bsp\bsp_port.c                        0x00000000   Number         0  bsp_port.o ABSOLUTE
+    ..\bsp\bsp_uart.c                        0x00000000   Number         0  bsp_uart.o ABSOLUTE
+    ..\bsp\bsp_wdg.c                         0x00000000   Number         0  bsp_wdg.o ABSOLUTE
+    ..\bsp\esc\esc_hw.c                      0x00000000   Number         0  esc_hw.o ABSOLUTE
+    D:/GD32_DevTools/03_GD32F4xx_FW_Lib/GD32F4xx_Firmware_Library_V3.3.3/Firmware/CMSIS/GD/GD32F4xx/Source/ARM/startup_gd32f407_427.s 0x00000000   Number         0  startup_gd32f407_427.o ABSOLUTE
+    D:/GD32_DevTools/03_GD32F4xx_FW_Lib/GD32F4xx_Firmware_Library_V3.3.3/Firmware/CMSIS/GD/GD32F4xx/Source/system_gd32f4xx.c 0x00000000   Number         0  system_gd32f4xx.o ABSOLUTE
+    D:/GD32_DevTools/03_GD32F4xx_FW_Lib/GD32F4xx_Firmware_Library_V3.3.3/Firmware/GD32F4xx_standard_peripheral/Source/gd32f4xx_exti.c 0x00000000   Number         0  gd32f4xx_exti.o ABSOLUTE
+    D:/GD32_DevTools/03_GD32F4xx_FW_Lib/GD32F4xx_Firmware_Library_V3.3.3/Firmware/GD32F4xx_standard_peripheral/Source/gd32f4xx_fmc.c 0x00000000   Number         0  gd32f4xx_fmc.o ABSOLUTE
+    D:/GD32_DevTools/03_GD32F4xx_FW_Lib/GD32F4xx_Firmware_Library_V3.3.3/Firmware/GD32F4xx_standard_peripheral/Source/gd32f4xx_fwdgt.c 0x00000000   Number         0  gd32f4xx_fwdgt.o ABSOLUTE
+    D:/GD32_DevTools/03_GD32F4xx_FW_Lib/GD32F4xx_Firmware_Library_V3.3.3/Firmware/GD32F4xx_standard_peripheral/Source/gd32f4xx_gpio.c 0x00000000   Number         0  gd32f4xx_gpio.o ABSOLUTE
+    D:/GD32_DevTools/03_GD32F4xx_FW_Lib/GD32F4xx_Firmware_Library_V3.3.3/Firmware/GD32F4xx_standard_peripheral/Source/gd32f4xx_i2c.c 0x00000000   Number         0  gd32f4xx_i2c.o ABSOLUTE
+    D:/GD32_DevTools/03_GD32F4xx_FW_Lib/GD32F4xx_Firmware_Library_V3.3.3/Firmware/GD32F4xx_standard_peripheral/Source/gd32f4xx_misc.c 0x00000000   Number         0  gd32f4xx_misc.o ABSOLUTE
+    D:/GD32_DevTools/03_GD32F4xx_FW_Lib/GD32F4xx_Firmware_Library_V3.3.3/Firmware/GD32F4xx_standard_peripheral/Source/gd32f4xx_rcu.c 0x00000000   Number         0  gd32f4xx_rcu.o ABSOLUTE
+    D:/GD32_DevTools/03_GD32F4xx_FW_Lib/GD32F4xx_Firmware_Library_V3.3.3/Firmware/GD32F4xx_standard_peripheral/Source/gd32f4xx_spi.c 0x00000000   Number         0  gd32f4xx_spi.o ABSOLUTE
+    D:/GD32_DevTools/03_GD32F4xx_FW_Lib/GD32F4xx_Firmware_Library_V3.3.3/Firmware/GD32F4xx_standard_peripheral/Source/gd32f4xx_syscfg.c 0x00000000   Number         0  gd32f4xx_syscfg.o ABSOLUTE
+    D:/GD32_DevTools/03_GD32F4xx_FW_Lib/GD32F4xx_Firmware_Library_V3.3.3/Firmware/GD32F4xx_standard_peripheral/Source/gd32f4xx_usart.c 0x00000000   Number         0  gd32f4xx_usart.o ABSOLUTE
+    D:\GD32_DevTools\03_GD32F4xx_FW_Lib\GD32F4xx_Firmware_Library_V3.3.3\Firmware\CMSIS\GD\GD32F4xx\Source\system_gd32f4xx.c 0x00000000   Number         0  system_gd32f4xx.o ABSOLUTE
+    D:\GD32_DevTools\03_GD32F4xx_FW_Lib\GD32F4xx_Firmware_Library_V3.3.3\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_exti.c 0x00000000   Number         0  gd32f4xx_exti.o ABSOLUTE
+    D:\GD32_DevTools\03_GD32F4xx_FW_Lib\GD32F4xx_Firmware_Library_V3.3.3\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_fmc.c 0x00000000   Number         0  gd32f4xx_fmc.o ABSOLUTE
+    D:\GD32_DevTools\03_GD32F4xx_FW_Lib\GD32F4xx_Firmware_Library_V3.3.3\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_fwdgt.c 0x00000000   Number         0  gd32f4xx_fwdgt.o ABSOLUTE
+    D:\GD32_DevTools\03_GD32F4xx_FW_Lib\GD32F4xx_Firmware_Library_V3.3.3\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_gpio.c 0x00000000   Number         0  gd32f4xx_gpio.o ABSOLUTE
+    D:\GD32_DevTools\03_GD32F4xx_FW_Lib\GD32F4xx_Firmware_Library_V3.3.3\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_i2c.c 0x00000000   Number         0  gd32f4xx_i2c.o ABSOLUTE
+    D:\GD32_DevTools\03_GD32F4xx_FW_Lib\GD32F4xx_Firmware_Library_V3.3.3\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_misc.c 0x00000000   Number         0  gd32f4xx_misc.o ABSOLUTE
+    D:\GD32_DevTools\03_GD32F4xx_FW_Lib\GD32F4xx_Firmware_Library_V3.3.3\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_rcu.c 0x00000000   Number         0  gd32f4xx_rcu.o ABSOLUTE
+    D:\GD32_DevTools\03_GD32F4xx_FW_Lib\GD32F4xx_Firmware_Library_V3.3.3\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_spi.c 0x00000000   Number         0  gd32f4xx_spi.o ABSOLUTE
+    D:\GD32_DevTools\03_GD32F4xx_FW_Lib\GD32F4xx_Firmware_Library_V3.3.3\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_syscfg.c 0x00000000   Number         0  gd32f4xx_syscfg.o ABSOLUTE
+    D:\GD32_DevTools\03_GD32F4xx_FW_Lib\GD32F4xx_Firmware_Library_V3.3.3\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_usart.c 0x00000000   Number         0  gd32f4xx_usart.o ABSOLUTE
+    cdrcmple.s                               0x00000000   Number         0  cdrcmple.o ABSOLUTE
+    dc.s                                     0x00000000   Number         0  dc.o ABSOLUTE
+    handlers.s                               0x00000000   Number         0  handlers.o ABSOLUTE
+    init.s                                   0x00000000   Number         0  init.o ABSOLUTE
+    RESET                                    0x08000000   Section      392  startup_gd32f407_427.o(RESET)
+    .ARM.Collect$$$$00000000                 0x08000188   Section        0  entry.o(.ARM.Collect$$$$00000000)
+    .ARM.Collect$$$$00000001                 0x08000188   Section        4  entry2.o(.ARM.Collect$$$$00000001)
+    .ARM.Collect$$$$00000004                 0x0800018c   Section        4  entry5.o(.ARM.Collect$$$$00000004)
+    .ARM.Collect$$$$00000008                 0x08000190   Section        0  entry7b.o(.ARM.Collect$$$$00000008)
+    .ARM.Collect$$$$0000000A                 0x08000190   Section        0  entry8b.o(.ARM.Collect$$$$0000000A)
+    .ARM.Collect$$$$0000000B                 0x08000190   Section        8  entry9a.o(.ARM.Collect$$$$0000000B)
+    .ARM.Collect$$$$0000000D                 0x08000198   Section        0  entry10a.o(.ARM.Collect$$$$0000000D)
+    .ARM.Collect$$$$0000000F                 0x08000198   Section        0  entry11a.o(.ARM.Collect$$$$0000000F)
+    .ARM.Collect$$$$00002712                 0x08000198   Section        4  entry2.o(.ARM.Collect$$$$00002712)
+    __lit__00000000                          0x08000198   Data           4  entry2.o(.ARM.Collect$$$$00002712)
+    .text                                    0x0800019c   Section       36  startup_gd32f407_427.o(.text)
+    $v0                                      0x0800019c   Number         0  startup_gd32f407_427.o(.text)
+    .text                                    0x080001c0   Section        0  memcpya.o(.text)
+    .text                                    0x080001e4   Section        0  memseta.o(.text)
+    .text                                    0x08000208   Section        0  uidiv.o(.text)
+    .text                                    0x08000234   Section        0  uldiv.o(.text)
+    .text                                    0x08000296   Section        0  dadd.o(.text)
+    .text                                    0x08000296   Section        0  iusefp.o(.text)
+    .text                                    0x080003e4   Section        0  dmul.o(.text)
+    .text                                    0x080004c8   Section        0  ddiv.o(.text)
+    .text                                    0x080005a6   Section        0  dfixul.o(.text)
+    .text                                    0x080005d8   Section       48  cdrcmple.o(.text)
+    .text                                    0x08000608   Section       36  init.o(.text)
+    .text                                    0x0800062c   Section        0  llshl.o(.text)
+    .text                                    0x0800064a   Section        0  llushr.o(.text)
+    .text                                    0x0800066a   Section        0  llsshr.o(.text)
+    .text                                    0x0800068e   Section        0  depilogue.o(.text)
+    i.BusFault_Handler                       0x08000748   Section        0  gd32f4xx_it.o(i.BusFault_Handler)
+    i.DebugMon_Handler                       0x0800074c   Section        0  gd32f4xx_it.o(i.DebugMon_Handler)
+    i.EXTI1_IRQHandler                       0x0800074e   Section        0  gd32f4xx_it.o(i.EXTI1_IRQHandler)
+    i.EXTI3_IRQHandler                       0x08000768   Section        0  gd32f4xx_it.o(i.EXTI3_IRQHandler)
+    i.Error_Handler                          0x0800077e   Section        0  main.o(i.Error_Handler)
+    i.HardFault_Handler                      0x08000784   Section        0  gd32f4xx_it.o(i.HardFault_Handler)
+    i.MemManage_Handler                      0x08000788   Section        0  gd32f4xx_it.o(i.MemManage_Handler)
+    i.NMI_Handler                            0x0800078c   Section        0  gd32f4xx_it.o(i.NMI_Handler)
+    i.PendSV_Handler                         0x08000790   Section        0  gd32f4xx_it.o(i.PendSV_Handler)
+    i.SVC_Handler                            0x08000792   Section        0  gd32f4xx_it.o(i.SVC_Handler)
+    i.SysTick_Handler                        0x08000794   Section        0  gd32f4xx_it.o(i.SysTick_Handler)
+    i.SystemCoreClockUpdate                  0x0800079c   Section        0  system_gd32f4xx.o(i.SystemCoreClockUpdate)
+    i.SystemInit                             0x080008ac   Section        0  system_gd32f4xx.o(i.SystemInit)
+    i.UsageFault_Handler                     0x08000a34   Section        0  gd32f4xx_it.o(i.UsageFault_Handler)
+    i.__0snprintf                            0x08000a38   Section        0  printfa.o(i.__0snprintf)
+    i.__0vsnprintf                           0x08000a68   Section        0  printfa.o(i.__0vsnprintf)
+    i.__scatterload_copy                     0x08000a94   Section       14  handlers.o(i.__scatterload_copy)
+    i.__scatterload_null                     0x08000aa2   Section        2  handlers.o(i.__scatterload_null)
+    i.__scatterload_zeroinit                 0x08000aa4   Section       14  handlers.o(i.__scatterload_zeroinit)
+    i._fp_digits                             0x08000ab4   Section        0  printfa.o(i._fp_digits)
+    _fp_digits                               0x08000ab5   Thumb Code   366  printfa.o(i._fp_digits)
+    i._printf_core                           0x08000c38   Section        0  printfa.o(i._printf_core)
+    _printf_core                             0x08000c39   Thumb Code  1744  printfa.o(i._printf_core)
+    i._printf_post_padding                   0x08001314   Section        0  printfa.o(i._printf_post_padding)
+    _printf_post_padding                     0x08001315   Thumb Code    36  printfa.o(i._printf_post_padding)
+    i._printf_pre_padding                    0x08001338   Section        0  printfa.o(i._printf_pre_padding)
+    _printf_pre_padding                      0x08001339   Thumb Code    46  printfa.o(i._printf_pre_padding)
+    i._snputc                                0x08001366   Section        0  printfa.o(i._snputc)
+    _snputc                                  0x08001367   Thumb Code    22  printfa.o(i._snputc)
+    i._soft_delay_                           0x0800137c   Section        0  system_gd32f4xx.o(i._soft_delay_)
+    _soft_delay_                             0x0800137d   Thumb Code    28  system_gd32f4xx.o(i._soft_delay_)
+    i.act_to_fault                           0x08001398   Section        0  app_state.o(i.act_to_fault)
+    act_to_fault                             0x08001399   Thumb Code    24  app_state.o(i.act_to_fault)
+    i.act_to_init                            0x080013c0   Section        0  ecat_slv.o(i.act_to_init)
+    act_to_init                              0x080013c1   Thumb Code    52  ecat_slv.o(i.act_to_init)
+    i.act_to_op                              0x0800140c   Section        0  ecat_slv.o(i.act_to_op)
+    act_to_op                                0x0800140d   Thumb Code    18  ecat_slv.o(i.act_to_op)
+    i.act_to_preop                           0x0800143c   Section        0  ecat_slv.o(i.act_to_preop)
+    act_to_preop                             0x0800143d   Thumb Code    18  ecat_slv.o(i.act_to_preop)
+    i.act_to_run                             0x08001464   Section        0  app_state.o(i.act_to_run)
+    act_to_run                               0x08001465   Thumb Code    24  app_state.o(i.act_to_run)
+    i.act_to_safeop                          0x0800148c   Section        0  ecat_slv.o(i.act_to_safeop)
+    act_to_safeop                            0x0800148d   Thumb Code    52  ecat_slv.o(i.act_to_safeop)
+    i.al_transition                          0x080014dc   Section        0  ecat_slv.o(i.al_transition)
+    al_transition                            0x080014dd   Thumb Code   106  ecat_slv.o(i.al_transition)
+    i.app_buzzer_init                        0x08001580   Section        0  app_buzzer.o(i.app_buzzer_init)
+    i.app_buzzer_play                        0x08001594   Section        0  app_buzzer.o(i.app_buzzer_play)
+    i.app_ecat_cycle                         0x080015d4   Section        0  app_ecat.o(i.app_ecat_cycle)
+    i.app_ecat_init                          0x0800161c   Section        0  app_ecat.o(i.app_ecat_init)
+    i.app_event_name                         0x08001660   Section        0  app_state.o(i.app_event_name)
+    i.app_key_init                           0x0800167c   Section        0  app_key.o(i.app_key_init)
+    i.app_key_pressed_raw                    0x080016c4   Section        0  app_key.o(i.app_key_pressed_raw)
+    i.app_log_init                           0x080016e8   Section        0  app_log.o(i.app_log_init)
+    i.app_log_set_level                      0x08001704   Section        0  app_log.o(i.app_log_set_level)
+    i.app_log_write                          0x08001710   Section        0  app_log.o(i.app_log_write)
+    i.app_main_init                          0x080017a8   Section        0  app_main.o(i.app_main_init)
+    i.app_main_poll                          0x08001828   Section        0  app_main.o(i.app_main_poll)
+    i.app_sched_init                         0x08001830   Section        0  app_sched.o(i.app_sched_init)
+    i.app_sched_kick_irq                     0x0800184c   Section        0  app_sched.o(i.app_sched_kick_irq)
+    i.app_sched_poll                         0x08001858   Section        0  app_sched.o(i.app_sched_poll)
+    i.app_sched_reg                          0x080018c0   Section        0  app_sched.o(i.app_sched_reg)
+    i.app_selftest                           0x08001904   Section        0  app_main.o(i.app_selftest)
+    app_selftest                             0x08001905   Thumb Code    18  app_main.o(i.app_selftest)
+    i.app_state_dispatch                     0x08001918   Section        0  app_state.o(i.app_state_dispatch)
+    i.app_state_get                          0x080019dc   Section        0  app_state.o(i.app_state_get)
+    i.app_state_name                         0x080019e8   Section        0  app_state.o(i.app_state_name)
+    i.bsp_blackbox_init                      0x08001a04   Section        0  bsp_blackbox.o(i.bsp_blackbox_init)
+    i.bsp_blackbox_write                     0x08001a60   Section        0  bsp_blackbox.o(i.bsp_blackbox_write)
+    i.bsp_clock_init                         0x08001b58   Section        0  bsp_clock.o(i.bsp_clock_init)
+    i.bsp_flash_param_erase_all              0x08001bc6   Section        0  bsp_flash.o(i.bsp_flash_param_erase_all)
+    i.bsp_flash_param_read                   0x08001bec   Section        0  bsp_flash.o(i.bsp_flash_param_read)
+    i.bsp_flash_param_write                  0x08001c14   Section        0  bsp_flash.o(i.bsp_flash_param_write)
+    i.bsp_gpio_init                          0x08001c84   Section        0  bsp_gpio.o(i.bsp_gpio_init)
+    i.bsp_oled_show                          0x08001ce0   Section        0  bsp_oled.o(i.bsp_oled_show)
+    i.bsp_uart_init                          0x08001da4   Section        0  bsp_uart.o(i.bsp_uart_init)
+    i.bsp_uart_write                         0x08001e38   Section        0  bsp_uart.o(i.bsp_uart_write)
+    i.bsp_wdg_feed                           0x08001e7c   Section        0  bsp_wdg.o(i.bsp_wdg_feed)
+    i.bsp_wdg_init                           0x08001e84   Section        0  bsp_wdg.o(i.bsp_wdg_init)
+    i.buzz_out                               0x08001e9c   Section        0  app_buzzer.o(i.buzz_out)
+    buzz_out                                 0x08001e9d   Thumb Code    16  app_buzzer.o(i.buzz_out)
+    i.buzz_task                              0x08001eb0   Section        0  app_buzzer.o(i.buzz_task)
+    buzz_task                                0x08001eb1   Thumb Code   116  app_buzzer.o(i.buzz_task)
+    i.crc16                                  0x08001f34   Section        0  app_param.o(i.crc16)
+    crc16                                    0x08001f35   Thumb Code    68  app_param.o(i.crc16)
+    i.cs_high                                0x08001f78   Section        0  esc_hw.o(i.cs_high)
+    cs_high                                  0x08001f79   Thumb Code    14  esc_hw.o(i.cs_high)
+    i.cs_low                                 0x08001f8c   Section        0  esc_hw.o(i.cs_low)
+    cs_low                                   0x08001f8d   Thumb Code    14  esc_hw.o(i.cs_low)
+    i.ecat_mb_init                           0x08001fa0   Section        0  ecat_mb.o(i.ecat_mb_init)
+    i.ecat_mb_receive                        0x08002024   Section        0  ecat_mb.o(i.ecat_mb_receive)
+    i.ecat_slv_init                          0x08002108   Section        0  ecat_slv.o(i.ecat_slv_init)
+    i.ecat_slv_service                       0x080021e0   Section        0  ecat_slv.o(i.ecat_slv_service)
+    i.error_active_mask                      0x080022a8   Section        0  app_error.o(i.error_active_mask)
+    i.error_clear                            0x080022b4   Section        0  app_error.o(i.error_clear)
+    i.error_clear_all                        0x080022fc   Section        0  app_error.o(i.error_clear_all)
+    i.error_first_fault                      0x0800232c   Section        0  app_error.o(i.error_first_fault)
+    i.error_init                             0x08002360   Section        0  app_error.o(i.error_init)
+    i.error_raise                            0x0800236c   Section        0  app_error.o(i.error_raise)
+    i.error_set_blackbox_hook                0x08002418   Section        0  app_error.o(i.error_set_blackbox_hook)
+    i.esc_cmd_addr                           0x08002424   Section        0  esc_hw.o(i.esc_cmd_addr)
+    esc_cmd_addr                             0x08002425   Thumb Code    26  esc_hw.o(i.esc_cmd_addr)
+    i.esc_hw_init                            0x08002440   Section        0  esc_hw.o(i.esc_hw_init)
+    i.esc_hw_irq_init                        0x080025d8   Section        0  esc_hw.o(i.esc_hw_irq_init)
+    i.esc_hw_reset                           0x0800263c   Section        0  esc_hw.o(i.esc_hw_reset)
+    i.esc_read16                             0x08002688   Section        0  esc_hw.o(i.esc_read16)
+    i.esc_read32                             0x080026b0   Section        0  esc_hw.o(i.esc_read32)
+    i.esc_read_block                         0x080026ec   Section        0  esc_hw.o(i.esc_read_block)
+    i.esc_write16                            0x08002724   Section        0  esc_hw.o(i.esc_write16)
+    i.esc_write_block                        0x08002748   Section        0  esc_hw.o(i.esc_write_block)
+    i.exti_init                              0x08002780   Section        0  gd32f4xx_exti.o(i.exti_init)
+    i.exti_interrupt_flag_clear              0x0800283c   Section        0  gd32f4xx_exti.o(i.exti_interrupt_flag_clear)
+    i.exti_interrupt_flag_get                0x08002848   Section        0  gd32f4xx_exti.o(i.exti_interrupt_flag_get)
+    i.fmc_flag_clear                         0x08002860   Section        0  gd32f4xx_fmc.o(i.fmc_flag_clear)
+    i.fmc_lock                               0x0800286c   Section        0  gd32f4xx_fmc.o(i.fmc_lock)
+    i.fmc_ready_wait                         0x08002880   Section        0  gd32f4xx_fmc.o(i.fmc_ready_wait)
+    i.fmc_sector_erase                       0x080028a0   Section        0  gd32f4xx_fmc.o(i.fmc_sector_erase)
+    i.fmc_state_get                          0x08002900   Section        0  gd32f4xx_fmc.o(i.fmc_state_get)
+    i.fmc_unlock                             0x0800294c   Section        0  gd32f4xx_fmc.o(i.fmc_unlock)
+    i.fmc_word_program                       0x08002970   Section        0  gd32f4xx_fmc.o(i.fmc_word_program)
+    i.fwdgt_config                           0x080029c4   Section        0  gd32f4xx_fwdgt.o(i.fwdgt_config)
+    i.fwdgt_counter_reload                   0x08002a34   Section        0  gd32f4xx_fwdgt.o(i.fwdgt_counter_reload)
+    i.fwdgt_enable                           0x08002a44   Section        0  gd32f4xx_fwdgt.o(i.fwdgt_enable)
+    i.fwdgt_write_enable                     0x08002a54   Section        0  gd32f4xx_fwdgt.o(i.fwdgt_write_enable)
+    i.gpio_af_set                            0x08002a64   Section        0  gd32f4xx_gpio.o(i.gpio_af_set)
+    i.gpio_bit_reset                         0x08002ac2   Section        0  gd32f4xx_gpio.o(i.gpio_bit_reset)
+    i.gpio_bit_set                           0x08002ac6   Section        0  gd32f4xx_gpio.o(i.gpio_bit_set)
+    i.gpio_input_bit_get                     0x08002aca   Section        0  gd32f4xx_gpio.o(i.gpio_input_bit_get)
+    i.gpio_mode_set                          0x08002adc   Section        0  gd32f4xx_gpio.o(i.gpio_mode_set)
+    i.gpio_output_options_set                0x08002b2a   Section        0  gd32f4xx_gpio.o(i.gpio_output_options_set)
+    i.i2c_data_transmit                      0x08002b6c   Section        0  gd32f4xx_i2c.o(i.i2c_data_transmit)
+    i.i2c_flag_clear                         0x08002b72   Section        0  gd32f4xx_i2c.o(i.i2c_flag_clear)
+    i.i2c_flag_get                           0x08002b9a   Section        0  gd32f4xx_i2c.o(i.i2c_flag_get)
+    i.i2c_master_addressing                  0x08002bb8   Section        0  gd32f4xx_i2c.o(i.i2c_master_addressing)
+    i.i2c_start_on_bus                       0x08002bcc   Section        0  gd32f4xx_i2c.o(i.i2c_start_on_bus)
+    i.i2c_stop_on_bus                        0x08002bd6   Section        0  gd32f4xx_i2c.o(i.i2c_stop_on_bus)
+    i.i2c_write                              0x08002be0   Section        0  bsp_oled.o(i.i2c_write)
+    i2c_write                                0x08002be1   Thumb Code   158  bsp_oled.o(i.i2c_write)
+    i.key_task                               0x08002c84   Section        0  app_key.o(i.key_task)
+    key_task                                 0x08002c85   Thumb Code   198  app_key.o(i.key_task)
+    i.main                                   0x08002d54   Section        0  main.o(i.main)
+    i.mb_sdo_handle                          0x08002e00   Section        0  ecat_mb.o(i.mb_sdo_handle)
+    mb_sdo_handle                            0x08002e01   Thumb Code   222  ecat_mb.o(i.mb_sdo_handle)
+    i.nvic_irq_enable                        0x08002ee8   Section        0  gd32f4xx_misc.o(i.nvic_irq_enable)
+    i.nvic_priority_group_set                0x08002ff0   Section        0  gd32f4xx_misc.o(i.nvic_priority_group_set)
+    i.nvic_vector_table_set                  0x08003004   Section        0  gd32f4xx_misc.o(i.nvic_vector_table_set)
+    i.od_find                                0x0800301c   Section        0  ecat_od.o(i.od_find)
+    od_find                                  0x0800301d   Thumb Code    78  ecat_od.o(i.od_find)
+    i.od_read                                0x08003070   Section        0  ecat_od.o(i.od_read)
+    i.od_sizeof                              0x08003104   Section        0  ecat_od.o(i.od_sizeof)
+    od_sizeof                                0x08003105   Thumb Code    20  ecat_od.o(i.od_sizeof)
+    i.od_write                               0x08003118   Section        0  ecat_od.o(i.od_write)
+    i.oled_cmd                               0x080031ec   Section        0  bsp_oled.o(i.oled_cmd)
+    oled_cmd                                 0x080031ed   Thumb Code    22  bsp_oled.o(i.oled_cmd)
+    i.oled_data                              0x08003204   Section        0  bsp_oled.o(i.oled_data)
+    oled_data                                0x08003205   Thumb Code    66  bsp_oled.o(i.oled_data)
+    i.oled_line                              0x08003250   Section        0  bsp_oled.o(i.oled_line)
+    oled_line                                0x08003251   Thumb Code   128  bsp_oled.o(i.oled_line)
+    i.oled_task                              0x080032d4   Section        0  main.o(i.oled_task)
+    oled_task                                0x080032d5   Thumb Code    58  main.o(i.oled_task)
+    i.on_key_event                           0x0800330e   Section        0  app_main.o(i.on_key_event)
+    on_key_event                             0x0800330f   Thumb Code    44  app_main.o(i.on_key_event)
+    i.param_commit                           0x0800333c   Section        0  app_param.o(i.param_commit)
+    i.param_corrupt_on_boot                  0x0800341c   Section        0  app_param.o(i.param_corrupt_on_boot)
+    i.param_get                              0x08003428   Section        0  app_param.o(i.param_get)
+    i.param_init                             0x08003440   Section        0  app_param.o(i.param_init)
+    i.param_set                              0x08003590   Section        0  app_param.o(i.param_set)
+    i.pimg_apply_outputs                     0x080035cc   Section        0  app_pimg.o(i.pimg_apply_outputs)
+    i.pimg_collect_inputs                    0x0800363c   Section        0  app_pimg.o(i.pimg_collect_inputs)
+    i.pimg_heartbeat_tick                    0x08003688   Section        0  app_pimg.o(i.pimg_heartbeat_tick)
+    i.port_beep_set                          0x08003698   Section        0  bsp_port.o(i.port_beep_set)
+    i.port_crit_enter                        0x080036bc   Section        0  sys_glue.o(i.port_crit_enter)
+    i.port_crit_exit                         0x080036c0   Section        0  sys_glue.o(i.port_crit_exit)
+    i.port_ecat_al_state                     0x080036c4   Section        0  ecat_slv.o(i.port_ecat_al_state)
+    i.port_ecat_get_outputs                  0x08003700   Section        0  ecat_slv.o(i.port_ecat_get_outputs)
+    i.port_ecat_set_inputs                   0x0800372c   Section        0  ecat_slv.o(i.port_ecat_set_inputs)
+    i.port_ecat_wd_expired                   0x08003758   Section        0  ecat_slv.o(i.port_ecat_wd_expired)
+    i.port_key_pressed                       0x08003768   Section        0  bsp_port.o(i.port_key_pressed)
+    i.port_log_out                           0x080037a0   Section        0  sys_glue.o(i.port_log_out)
+    i.port_param_read_slot                   0x080037b0   Section        0  bsp_port.o(i.port_param_read_slot)
+    i.port_param_write_slot                  0x080037d4   Section        0  bsp_port.o(i.port_param_write_slot)
+    i.port_time_ms                           0x0800382c   Section        0  sys_glue.o(i.port_time_ms)
+    i.rcu_ahb_clock_config                   0x08003834   Section        0  gd32f4xx_rcu.o(i.rcu_ahb_clock_config)
+    i.rcu_apb1_clock_config                  0x0800384c   Section        0  gd32f4xx_rcu.o(i.rcu_apb1_clock_config)
+    i.rcu_apb2_clock_config                  0x08003864   Section        0  gd32f4xx_rcu.o(i.rcu_apb2_clock_config)
+    i.rcu_clock_freq_get                     0x0800387c   Section        0  gd32f4xx_rcu.o(i.rcu_clock_freq_get)
+    i.rcu_flag_get                           0x080039a0   Section        0  gd32f4xx_rcu.o(i.rcu_flag_get)
+    i.rcu_osci_on                            0x080039c8   Section        0  gd32f4xx_rcu.o(i.rcu_osci_on)
+    i.rcu_osci_stab_wait                     0x080039ec   Section        0  gd32f4xx_rcu.o(i.rcu_osci_stab_wait)
+    i.rcu_periph_clock_enable                0x08003b48   Section        0  gd32f4xx_rcu.o(i.rcu_periph_clock_enable)
+    i.rcu_periph_reset_disable               0x08003b6c   Section        0  gd32f4xx_rcu.o(i.rcu_periph_reset_disable)
+    i.rcu_periph_reset_enable                0x08003b90   Section        0  gd32f4xx_rcu.o(i.rcu_periph_reset_enable)
+    i.rcu_pll_config                         0x08003bb4   Section        0  gd32f4xx_rcu.o(i.rcu_pll_config)
+    i.rcu_system_clock_source_config         0x08003c40   Section        0  gd32f4xx_rcu.o(i.rcu_system_clock_source_config)
+    i.rcu_system_clock_source_get            0x08003c58   Section        0  gd32f4xx_rcu.o(i.rcu_system_clock_source_get)
+    i.rd_identity                            0x08003c68   Section        0  ecat_od.o(i.rd_identity)
+    rd_identity                              0x08003c69   Thumb Code    40  ecat_od.o(i.rd_identity)
+    i.rd_status                              0x08003c90   Section        0  ecat_od.o(i.rd_status)
+    rd_status                                0x08003c91   Thumb Code    66  ecat_od.o(i.rd_status)
+    i.seq_newer                              0x08003cd2   Section        0  app_param.o(i.seq_newer)
+    seq_newer                                0x08003cd3   Thumb Code    24  app_param.o(i.seq_newer)
+    i.slot_valid                             0x08003cec   Section        0  app_param.o(i.slot_valid)
+    slot_valid                               0x08003ced   Thumb Code    80  app_param.o(i.slot_valid)
+    i.spi_enable                             0x08003d40   Section        0  gd32f4xx_spi.o(i.spi_enable)
+    i.spi_i2s_data_receive                   0x08003d4a   Section        0  gd32f4xx_spi.o(i.spi_i2s_data_receive)
+    i.spi_i2s_data_transmit                  0x08003d52   Section        0  gd32f4xx_spi.o(i.spi_i2s_data_transmit)
+    i.spi_i2s_deinit                         0x08003d58   Section        0  gd32f4xx_spi.o(i.spi_i2s_deinit)
+    i.spi_i2s_flag_get                       0x08003e04   Section        0  gd32f4xx_spi.o(i.spi_i2s_flag_get)
+    i.spi_init                               0x08003e16   Section        0  gd32f4xx_spi.o(i.spi_init)
+    i.spi_xfer                               0x08003e48   Section        0  esc_hw.o(i.spi_xfer)
+    spi_xfer                                 0x08003e49   Thumb Code    50  esc_hw.o(i.spi_xfer)
+    i.sys_tick_inc                           0x08003e80   Section        0  sys_glue.o(i.sys_tick_inc)
+    i.sys_time_ms                            0x08003e90   Section        0  sys_glue.o(i.sys_time_ms)
+    i.syscfg_exti_line_config                0x08003e9c   Section        0  gd32f4xx_syscfg.o(i.syscfg_exti_line_config)
+    i.system_clock_168m_25m_hxtal            0x08003f48   Section        0  system_gd32f4xx.o(i.system_clock_168m_25m_hxtal)
+    system_clock_168m_25m_hxtal              0x08003f49   Thumb Code   258  system_gd32f4xx.o(i.system_clock_168m_25m_hxtal)
+    i.system_clock_config                    0x08004058   Section        0  system_gd32f4xx.o(i.system_clock_config)
+    system_clock_config                      0x08004059   Thumb Code     8  system_gd32f4xx.o(i.system_clock_config)
+    i.usart_baudrate_set                     0x08004060   Section        0  gd32f4xx_usart.o(i.usart_baudrate_set)
+    i.usart_data_transmit                    0x08004148   Section        0  gd32f4xx_usart.o(i.usart_data_transmit)
+    i.usart_deinit                           0x08004150   Section        0  gd32f4xx_usart.o(i.usart_deinit)
+    i.usart_enable                           0x0800422c   Section        0  gd32f4xx_usart.o(i.usart_enable)
+    i.usart_flag_get                         0x08004236   Section        0  gd32f4xx_usart.o(i.usart_flag_get)
+    i.usart_parity_config                    0x08004256   Section        0  gd32f4xx_usart.o(i.usart_parity_config)
+    i.usart_receive_config                   0x08004266   Section        0  gd32f4xx_usart.o(i.usart_receive_config)
+    i.usart_stop_bit_set                     0x08004276   Section        0  gd32f4xx_usart.o(i.usart_stop_bit_set)
+    i.usart_transmit_config                  0x08004286   Section        0  gd32f4xx_usart.o(i.usart_transmit_config)
+    i.usart_word_length_set                  0x08004296   Section        0  gd32f4xx_usart.o(i.usart_word_length_set)
+    i.wr_buzzer                              0x080042a6   Section        0  ecat_od.o(i.wr_buzzer)
+    wr_buzzer                                0x080042a7   Thumb Code    20  ecat_od.o(i.wr_buzzer)
+    .constdata                               0x080042ba   Section      475  bsp_oled.o(.constdata)
+    s_font5x7                                0x080042ba   Data         475  bsp_oled.o(.constdata)
+    .constdata                               0x08004498   Section       16  bsp_blackbox.o(.constdata)
+    .constdata                               0x080044a8   Section       32  app_state.o(.constdata)
+    s_trans                                  0x080044a8   Data          32  app_state.o(.constdata)
+    .constdata                               0x080044c8   Section       48  app_param.o(.constdata)
+    s_desc                                   0x080044c8   Data          48  app_param.o(.constdata)
+    .constdata                               0x080044f8   Section       32  app_error.o(.constdata)
+    s_desc                                   0x080044f8   Data          32  app_error.o(.constdata)
+    .constdata                               0x08004518   Section        4  app_log.o(.constdata)
+    s_lv_ch                                  0x08004518   Data           4  app_log.o(.constdata)
+    .constdata                               0x0800451c   Section       32  ecat_slv.o(.constdata)
+    s_trans                                  0x0800451c   Data          32  ecat_slv.o(.constdata)
+    .constdata                               0x0800453c   Section      216  ecat_od.o(.constdata)
+    s_od                                     0x0800453c   Data         216  ecat_od.o(.constdata)
+    .constdata                               0x08004614   Section       12  app_key.o(.constdata)
+    task                                     0x08004614   Data          12  app_key.o(.constdata)
+    .constdata                               0x08004620   Section       48  app_buzzer.o(.constdata)
+    s_table                                  0x08004620   Data          36  app_buzzer.o(.constdata)
+    task                                     0x08004644   Data          12  app_buzzer.o(.constdata)
+    .constdata                               0x08004650   Section       12  app_ecat.o(.constdata)
+    task                                     0x08004650   Data          12  app_ecat.o(.constdata)
+    .constdata                               0x0800465c   Section       12  main.o(.constdata)
+    oled                                     0x0800465c   Data          12  main.o(.constdata)
+    .conststring                             0x08004668   Section       29  bsp_oled.o(.conststring)
+    .conststring                             0x08004688   Section       66  app_state.o(.conststring)
+    .conststring                             0x080046cc   Section       53  app_param.o(.conststring)
+    .conststring                             0x08004704   Section       34  app_error.o(.conststring)
+    .conststring                             0x08004728   Section      106  ecat_od.o(.conststring)
+    .conststring                             0x08004794   Section        4  app_key.o(.conststring)
+    .conststring                             0x08004798   Section        7  app_buzzer.o(.conststring)
+    .conststring                             0x080047a0   Section        5  app_ecat.o(.conststring)
+    .conststring                             0x080047a8   Section        5  main.o(.conststring)
+    .data                                    0x20000000   Section        4  system_gd32f4xx.o(.data)
+    .data                                    0x20000004   Section       36  bsp_oled.o(.data)
+    al_names                                 0x20000004   Data          36  bsp_oled.o(.data)
+    .data                                    0x20000028   Section        2  bsp_blackbox.o(.data)
+    s_count                                  0x20000028   Data           1  bsp_blackbox.o(.data)
+    s_head                                   0x20000029   Data           1  bsp_blackbox.o(.data)
+    .data                                    0x2000002a   Section        1  esc_hw.o(.data)
+    s_esc_ok                                 0x2000002a   Data           1  esc_hw.o(.data)
+    .data                                    0x2000002c   Section       32  app_state.o(.data)
+    s_state                                  0x2000002c   Data           1  app_state.o(.data)
+    names                                    0x20000030   Data          12  app_state.o(.data)
+    names                                    0x2000003c   Data          16  app_state.o(.data)
+    .data                                    0x2000004c   Section       12  app_param.o(.data)
+    s_val                                    0x2000004c   Data           8  app_param.o(.data)
+    s_corrupt                                0x20000054   Data           1  app_param.o(.data)
+    s_slot_flip                              0x20000055   Data           1  app_param.o(.data)
+    s_last_seq                               0x20000056   Data           2  app_param.o(.data)
+    .data                                    0x20000058   Section        8  app_error.o(.data)
+    s_active                                 0x20000058   Data           1  app_error.o(.data)
+    s_bb_hook                                0x2000005c   Data           4  app_error.o(.data)
+    .data                                    0x20000060   Section        2  app_pimg.o(.data)
+    s_buzz_req_prev                          0x20000060   Data           1  app_pimg.o(.data)
+    s_heartbeat                              0x20000061   Data           1  app_pimg.o(.data)
+    .data                                    0x20000062   Section        1  app_log.o(.data)
+    s_level                                  0x20000062   Data           1  app_log.o(.data)
+    .data                                    0x20000064   Section       10  ecat_slv.o(.data)
+    s_sm2_addr                               0x20000064   Data           2  ecat_slv.o(.data)
+    s_sm2_len                                0x20000066   Data           2  ecat_slv.o(.data)
+    s_sm3_addr                               0x20000068   Data           2  ecat_slv.o(.data)
+    s_sm3_len                                0x2000006a   Data           2  ecat_slv.o(.data)
+    s_wd_ok                                  0x2000006c   Data           1  ecat_slv.o(.data)
+    s_al_state                               0x2000006d   Data           1  ecat_slv.o(.data)
+    .data                                    0x2000006e   Section        8  ecat_mb.o(.data)
+    s_sm0_addr                               0x2000006e   Data           2  ecat_mb.o(.data)
+    s_sm0_len                                0x20000070   Data           2  ecat_mb.o(.data)
+    s_sm1_addr                               0x20000072   Data           2  ecat_mb.o(.data)
+    s_sm1_len                                0x20000074   Data           2  ecat_mb.o(.data)
+    .data                                    0x20000078   Section       12  app_sched.o(.data)
+    s_cnt                                    0x20000078   Data           4  app_sched.o(.data)
+    s_irq_pending                            0x2000007c   Data           1  app_sched.o(.data)
+    s_irq_fn                                 0x20000080   Data           4  app_sched.o(.data)
+    .data                                    0x20000084   Section        4  app_key.o(.data)
+    s_cb                                     0x20000084   Data           4  app_key.o(.data)
+    .data                                    0x20000088   Section       12  app_buzzer.o(.data)
+    s_cur                                    0x20000088   Data           4  app_buzzer.o(.data)
+    s_left                                   0x2000008c   Data           1  app_buzzer.o(.data)
+    s_on                                     0x2000008d   Data           1  app_buzzer.o(.data)
+    s_seg                                    0x20000090   Data           4  app_buzzer.o(.data)
+    .data                                    0x20000094   Section        4  sys_glue.o(.data)
+    s_ms                                     0x20000094   Data           4  sys_glue.o(.data)
+    .bss                                     0x20000098   Section      256  bsp_port.o(.bss)
+    keep                                     0x20000098   Data         256  bsp_port.o(.bss)
+    .bss                                     0x20000198   Section       64  bsp_oled.o(.bss)
+    tmp                                      0x20000198   Data          64  bsp_oled.o(.bss)
+    .bss                                     0x200001d8   Section      516  bsp_blackbox.o(.bss)
+    img                                      0x200001d8   Data         516  bsp_blackbox.o(.bss)
+    .bss                                     0x200003dc   Section       28  app_param.o(.bss)
+    blob                                     0x200003dc   Data          14  app_param.o(.bss)
+    blob                                     0x200003ea   Data          14  app_param.o(.bss)
+    .bss                                     0x200003f8   Section      128  ecat_mb.o(.bss)
+    rx                                       0x200003f8   Data          64  ecat_mb.o(.bss)
+    tx                                       0x20000438   Data          64  ecat_mb.o(.bss)
+    .bss                                     0x20000478   Section      128  app_sched.o(.bss)
+    s_tab                                    0x20000478   Data          64  app_sched.o(.bss)
+    s_last                                   0x200004b8   Data          64  app_sched.o(.bss)
+    .bss                                     0x200004f8   Section       24  app_key.o(.bss)
+    s_key                                    0x200004f8   Data          24  app_key.o(.bss)
+    STACK                                    0x20000510   Section     1024  startup_gd32f407_427.o(STACK)
+
+    Global Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    BuildAttributes$$THM_ISAv4$E$P$D$K$B$S$7EM$VFPi3$EXTD16$VFPS$VFMA$PE$A:L22UL41UL21$X:L11$S22US41US21$IEEE1$IW$USESV6$~STKCKD$USESV7$~SHL$OSPACE$ROPI$EBA8$MICROLIB$REQ8$PRES8$EABIv2 0x00000000   Number         0  anon$$obj.o ABSOLUTE
+    __ARM_use_no_argv                        0x00000000   Number         0  main.o ABSOLUTE
+    _printf_a                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_c                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_charcount                        0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_d                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_e                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_f                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_flags                            0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_fp_dec                           0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_fp_hex                           0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_g                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_i                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_int_dec                          0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_l                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_lc                               0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_ll                               0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_lld                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_lli                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_llo                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_llu                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_llx                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_longlong_dec                     0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_longlong_hex                     0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_longlong_oct                     0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_ls                               0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_mbtowc                           0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_n                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_o                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_p                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_percent                          0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_pre_padding                      0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_return_value                     0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_s                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_sizespec                         0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_str                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_truncate_signed                  0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_truncate_unsigned                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_u                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_wc                               0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_wctomb                           0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_widthprec                        0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_x                                0x00000000   Number         0  stubs.o ABSOLUTE
+    __cpp_initialize__aeabi_                  - Undefined Weak Reference
+    __cxa_finalize                            - Undefined Weak Reference
+    __decompress                              - Undefined Weak Reference
+    _clock_init                               - Undefined Weak Reference
+    _microlib_exit                            - Undefined Weak Reference
+    __Vectors_Size                           0x00000188   Number         0  startup_gd32f407_427.o ABSOLUTE
+    __Vectors                                0x08000000   Data           4  startup_gd32f407_427.o(RESET)
+    __Vectors_End                            0x08000188   Data           0  startup_gd32f407_427.o(RESET)
+    __main                                   0x08000189   Thumb Code     0  entry.o(.ARM.Collect$$$$00000000)
+    _main_stk                                0x08000189   Thumb Code     0  entry2.o(.ARM.Collect$$$$00000001)
+    _main_scatterload                        0x0800018d   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    __main_after_scatterload                 0x08000191   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    _main_clock                              0x08000191   Thumb Code     0  entry7b.o(.ARM.Collect$$$$00000008)
+    _main_cpp_init                           0x08000191   Thumb Code     0  entry8b.o(.ARM.Collect$$$$0000000A)
+    _main_init                               0x08000191   Thumb Code     0  entry9a.o(.ARM.Collect$$$$0000000B)
+    __rt_final_cpp                           0x08000199   Thumb Code     0  entry10a.o(.ARM.Collect$$$$0000000D)
+    __rt_final_exit                          0x08000199   Thumb Code     0  entry11a.o(.ARM.Collect$$$$0000000F)
+    Reset_Handler                            0x0800019d   Thumb Code     8  startup_gd32f407_427.o(.text)
+    ADC_IRQHandler                           0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    CAN0_EWMC_IRQHandler                     0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    CAN0_RX0_IRQHandler                      0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    CAN0_RX1_IRQHandler                      0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    CAN0_TX_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    CAN1_EWMC_IRQHandler                     0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    CAN1_RX0_IRQHandler                      0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    CAN1_RX1_IRQHandler                      0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    CAN1_TX_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DCI_IRQHandler                           0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA0_Channel0_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA0_Channel1_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA0_Channel2_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA0_Channel3_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA0_Channel4_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA0_Channel5_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA0_Channel6_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA0_Channel7_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA1_Channel0_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA1_Channel1_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA1_Channel2_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA1_Channel3_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA1_Channel4_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA1_Channel5_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA1_Channel6_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA1_Channel7_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    ENET_IRQHandler                          0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    ENET_WKUP_IRQHandler                     0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    EXMC_IRQHandler                          0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    EXTI0_IRQHandler                         0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    EXTI10_15_IRQHandler                     0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    EXTI2_IRQHandler                         0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    EXTI4_IRQHandler                         0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    EXTI5_9_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    FMC_IRQHandler                           0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    FPU_IRQHandler                           0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    I2C0_ER_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    I2C0_EV_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    I2C1_ER_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    I2C1_EV_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    I2C2_ER_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    I2C2_EV_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    LVD_IRQHandler                           0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    RCU_CTC_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    RTC_Alarm_IRQHandler                     0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    RTC_WKUP_IRQHandler                      0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    SDIO_IRQHandler                          0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    SPI0_IRQHandler                          0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    SPI1_IRQHandler                          0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    SPI2_IRQHandler                          0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TAMPER_STAMP_IRQHandler                  0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER0_BRK_TIMER8_IRQHandler             0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER0_Channel_IRQHandler                0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER0_TRG_CMT_TIMER10_IRQHandler        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER0_UP_TIMER9_IRQHandler              0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER1_IRQHandler                        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER2_IRQHandler                        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER3_IRQHandler                        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER4_IRQHandler                        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER5_DAC_IRQHandler                    0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER6_IRQHandler                        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER7_BRK_TIMER11_IRQHandler            0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER7_Channel_IRQHandler                0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER7_TRG_CMT_TIMER13_IRQHandler        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER7_UP_TIMER12_IRQHandler             0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TRNG_IRQHandler                          0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    UART3_IRQHandler                         0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    UART4_IRQHandler                         0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USART0_IRQHandler                        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USART1_IRQHandler                        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USART2_IRQHandler                        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USART5_IRQHandler                        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USBFS_IRQHandler                         0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USBFS_WKUP_IRQHandler                    0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USBHS_EP1_In_IRQHandler                  0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USBHS_EP1_Out_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USBHS_IRQHandler                         0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USBHS_WKUP_IRQHandler                    0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    WWDGT_IRQHandler                         0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    __aeabi_memcpy                           0x080001c1   Thumb Code    36  memcpya.o(.text)
+    __aeabi_memcpy4                          0x080001c1   Thumb Code     0  memcpya.o(.text)
+    __aeabi_memcpy8                          0x080001c1   Thumb Code     0  memcpya.o(.text)
+    __aeabi_memset                           0x080001e5   Thumb Code    14  memseta.o(.text)
+    __aeabi_memset4                          0x080001e5   Thumb Code     0  memseta.o(.text)
+    __aeabi_memset8                          0x080001e5   Thumb Code     0  memseta.o(.text)
+    __aeabi_memclr                           0x080001f3   Thumb Code     4  memseta.o(.text)
+    __aeabi_memclr4                          0x080001f3   Thumb Code     0  memseta.o(.text)
+    __aeabi_memclr8                          0x080001f3   Thumb Code     0  memseta.o(.text)
+    _memset$wrapper                          0x080001f7   Thumb Code    18  memseta.o(.text)
+    __aeabi_uidiv                            0x08000209   Thumb Code     0  uidiv.o(.text)
+    __aeabi_uidivmod                         0x08000209   Thumb Code    44  uidiv.o(.text)
+    __aeabi_uldivmod                         0x08000235   Thumb Code    98  uldiv.o(.text)
+    __I$use$fp                               0x08000297   Thumb Code     0  iusefp.o(.text)
+    __aeabi_dadd                             0x08000297   Thumb Code   322  dadd.o(.text)
+    __aeabi_dsub                             0x080003d9   Thumb Code     6  dadd.o(.text)
+    __aeabi_drsub                            0x080003df   Thumb Code     6  dadd.o(.text)
+    __aeabi_dmul                             0x080003e5   Thumb Code   228  dmul.o(.text)
+    __aeabi_ddiv                             0x080004c9   Thumb Code   222  ddiv.o(.text)
+    __aeabi_d2ulz                            0x080005a7   Thumb Code    48  dfixul.o(.text)
+    __aeabi_cdrcmple                         0x080005d9   Thumb Code    48  cdrcmple.o(.text)
+    __scatterload                            0x08000609   Thumb Code    28  init.o(.text)
+    __scatterload_rt2                        0x08000609   Thumb Code     0  init.o(.text)
+    __aeabi_llsl                             0x0800062d   Thumb Code    30  llshl.o(.text)
+    _ll_shift_l                              0x0800062d   Thumb Code     0  llshl.o(.text)
+    __aeabi_llsr                             0x0800064b   Thumb Code    32  llushr.o(.text)
+    _ll_ushift_r                             0x0800064b   Thumb Code     0  llushr.o(.text)
+    __aeabi_lasr                             0x0800066b   Thumb Code    36  llsshr.o(.text)
+    _ll_sshift_r                             0x0800066b   Thumb Code     0  llsshr.o(.text)
+    _double_round                            0x0800068f   Thumb Code    30  depilogue.o(.text)
+    _double_epilogue                         0x080006ad   Thumb Code   156  depilogue.o(.text)
+    BusFault_Handler                         0x08000749   Thumb Code     4  gd32f4xx_it.o(i.BusFault_Handler)
+    DebugMon_Handler                         0x0800074d   Thumb Code     2  gd32f4xx_it.o(i.DebugMon_Handler)
+    EXTI1_IRQHandler                         0x0800074f   Thumb Code    26  gd32f4xx_it.o(i.EXTI1_IRQHandler)
+    EXTI3_IRQHandler                         0x08000769   Thumb Code    22  gd32f4xx_it.o(i.EXTI3_IRQHandler)
+    Error_Handler                            0x0800077f   Thumb Code     6  main.o(i.Error_Handler)
+    HardFault_Handler                        0x08000785   Thumb Code     4  gd32f4xx_it.o(i.HardFault_Handler)
+    MemManage_Handler                        0x08000789   Thumb Code     4  gd32f4xx_it.o(i.MemManage_Handler)
+    NMI_Handler                              0x0800078d   Thumb Code     4  gd32f4xx_it.o(i.NMI_Handler)
+    PendSV_Handler                           0x08000791   Thumb Code     2  gd32f4xx_it.o(i.PendSV_Handler)
+    SVC_Handler                              0x08000793   Thumb Code     2  gd32f4xx_it.o(i.SVC_Handler)
+    SysTick_Handler                          0x08000795   Thumb Code     8  gd32f4xx_it.o(i.SysTick_Handler)
+    SystemCoreClockUpdate                    0x0800079d   Thumb Code   238  system_gd32f4xx.o(i.SystemCoreClockUpdate)
+    SystemInit                               0x080008ad   Thumb Code   374  system_gd32f4xx.o(i.SystemInit)
+    UsageFault_Handler                       0x08000a35   Thumb Code     4  gd32f4xx_it.o(i.UsageFault_Handler)
+    __0snprintf                              0x08000a39   Thumb Code    44  printfa.o(i.__0snprintf)
+    __1snprintf                              0x08000a39   Thumb Code     0  printfa.o(i.__0snprintf)
+    __2snprintf                              0x08000a39   Thumb Code     0  printfa.o(i.__0snprintf)
+    __c89snprintf                            0x08000a39   Thumb Code     0  printfa.o(i.__0snprintf)
+    snprintf                                 0x08000a39   Thumb Code     0  printfa.o(i.__0snprintf)
+    __0vsnprintf                             0x08000a69   Thumb Code    40  printfa.o(i.__0vsnprintf)
+    __1vsnprintf                             0x08000a69   Thumb Code     0  printfa.o(i.__0vsnprintf)
+    __2vsnprintf                             0x08000a69   Thumb Code     0  printfa.o(i.__0vsnprintf)
+    __c89vsnprintf                           0x08000a69   Thumb Code     0  printfa.o(i.__0vsnprintf)
+    vsnprintf                                0x08000a69   Thumb Code     0  printfa.o(i.__0vsnprintf)
+    __scatterload_copy                       0x08000a95   Thumb Code    14  handlers.o(i.__scatterload_copy)
+    __scatterload_null                       0x08000aa3   Thumb Code     2  handlers.o(i.__scatterload_null)
+    __scatterload_zeroinit                   0x08000aa5   Thumb Code    14  handlers.o(i.__scatterload_zeroinit)
+    app_buzzer_init                          0x08001581   Thumb Code    16  app_buzzer.o(i.app_buzzer_init)
+    app_buzzer_play                          0x08001595   Thumb Code    48  app_buzzer.o(i.app_buzzer_play)
+    app_ecat_cycle                           0x080015d5   Thumb Code    72  app_ecat.o(i.app_ecat_cycle)
+    app_ecat_init                            0x0800161d   Thumb Code    20  app_ecat.o(i.app_ecat_init)
+    app_event_name                           0x08001661   Thumb Code    18  app_state.o(i.app_event_name)
+    app_key_init                             0x0800167d   Thumb Code    58  app_key.o(i.app_key_init)
+    app_key_pressed_raw                      0x080016c5   Thumb Code    32  app_key.o(i.app_key_pressed_raw)
+    app_log_init                             0x080016e9   Thumb Code    14  app_log.o(i.app_log_init)
+    app_log_set_level                        0x08001705   Thumb Code     6  app_log.o(i.app_log_set_level)
+    app_log_write                            0x08001711   Thumb Code   128  app_log.o(i.app_log_write)
+    app_main_init                            0x080017a9   Thumb Code    78  app_main.o(i.app_main_init)
+    app_main_poll                            0x08001829   Thumb Code     8  app_main.o(i.app_main_poll)
+    app_sched_init                           0x08001831   Thumb Code    16  app_sched.o(i.app_sched_init)
+    app_sched_kick_irq                       0x0800184d   Thumb Code     8  app_sched.o(i.app_sched_kick_irq)
+    app_sched_poll                           0x08001859   Thumb Code    84  app_sched.o(i.app_sched_poll)
+    app_sched_reg                            0x080018c1   Thumb Code    54  app_sched.o(i.app_sched_reg)
+    app_state_dispatch                       0x08001919   Thumb Code   140  app_state.o(i.app_state_dispatch)
+    app_state_get                            0x080019dd   Thumb Code     6  app_state.o(i.app_state_get)
+    app_state_name                           0x080019e9   Thumb Code    18  app_state.o(i.app_state_name)
+    bsp_blackbox_init                        0x08001a05   Thumb Code    74  bsp_blackbox.o(i.bsp_blackbox_init)
+    bsp_blackbox_write                       0x08001a61   Thumb Code   204  bsp_blackbox.o(i.bsp_blackbox_write)
+    bsp_clock_init                           0x08001b59   Thumb Code   110  bsp_clock.o(i.bsp_clock_init)
+    bsp_flash_param_erase_all                0x08001bc7   Thumb Code    38  bsp_flash.o(i.bsp_flash_param_erase_all)
+    bsp_flash_param_read                     0x08001bed   Thumb Code    34  bsp_flash.o(i.bsp_flash_param_read)
+    bsp_flash_param_write                    0x08001c15   Thumb Code   108  bsp_flash.o(i.bsp_flash_param_write)
+    bsp_gpio_init                            0x08001c85   Thumb Code    82  bsp_gpio.o(i.bsp_gpio_init)
+    bsp_oled_show                            0x08001ce1   Thumb Code   120  bsp_oled.o(i.bsp_oled_show)
+    bsp_uart_init                            0x08001da5   Thumb Code   138  bsp_uart.o(i.bsp_uart_init)
+    bsp_uart_write                           0x08001e39   Thumb Code    64  bsp_uart.o(i.bsp_uart_write)
+    bsp_wdg_feed                             0x08001e7d   Thumb Code     8  bsp_wdg.o(i.bsp_wdg_feed)
+    bsp_wdg_init                             0x08001e85   Thumb Code    22  bsp_wdg.o(i.bsp_wdg_init)
+    ecat_mb_init                             0x08001fa1   Thumb Code    88  ecat_mb.o(i.ecat_mb_init)
+    ecat_mb_receive                          0x08002025   Thumb Code   168  ecat_mb.o(i.ecat_mb_receive)
+    ecat_slv_init                            0x08002109   Thumb Code   142  ecat_slv.o(i.ecat_slv_init)
+    ecat_slv_service                         0x080021e1   Thumb Code   146  ecat_slv.o(i.ecat_slv_service)
+    error_active_mask                        0x080022a9   Thumb Code     6  app_error.o(i.error_active_mask)
+    error_clear                              0x080022b5   Thumb Code    48  app_error.o(i.error_clear)
+    error_clear_all                          0x080022fd   Thumb Code    48  app_error.o(i.error_clear_all)
+    error_first_fault                        0x0800232d   Thumb Code    42  app_error.o(i.error_first_fault)
+    error_init                               0x08002361   Thumb Code     8  app_error.o(i.error_init)
+    error_raise                              0x0800236d   Thumb Code   118  app_error.o(i.error_raise)
+    error_set_blackbox_hook                  0x08002419   Thumb Code     6  app_error.o(i.error_set_blackbox_hook)
+    esc_hw_init                              0x08002441   Thumb Code   294  esc_hw.o(i.esc_hw_init)
+    esc_hw_irq_init                          0x080025d9   Thumb Code    92  esc_hw.o(i.esc_hw_irq_init)
+    esc_hw_reset                             0x0800263d   Thumb Code    64  esc_hw.o(i.esc_hw_reset)
+    esc_read16                               0x08002689   Thumb Code    40  esc_hw.o(i.esc_read16)
+    esc_read32                               0x080026b1   Thumb Code    60  esc_hw.o(i.esc_read32)
+    esc_read_block                           0x080026ed   Thumb Code    56  esc_hw.o(i.esc_read_block)
+    esc_write16                              0x08002725   Thumb Code    36  esc_hw.o(i.esc_write16)
+    esc_write_block                          0x08002749   Thumb Code    54  esc_hw.o(i.esc_write_block)
+    exti_init                                0x08002781   Thumb Code   184  gd32f4xx_exti.o(i.exti_init)
+    exti_interrupt_flag_clear                0x0800283d   Thumb Code     6  gd32f4xx_exti.o(i.exti_interrupt_flag_clear)
+    exti_interrupt_flag_get                  0x08002849   Thumb Code    18  gd32f4xx_exti.o(i.exti_interrupt_flag_get)
+    fmc_flag_clear                           0x08002861   Thumb Code     6  gd32f4xx_fmc.o(i.fmc_flag_clear)
+    fmc_lock                                 0x0800286d   Thumb Code    14  gd32f4xx_fmc.o(i.fmc_lock)
+    fmc_ready_wait                           0x08002881   Thumb Code    32  gd32f4xx_fmc.o(i.fmc_ready_wait)
+    fmc_sector_erase                         0x080028a1   Thumb Code    90  gd32f4xx_fmc.o(i.fmc_sector_erase)
+    fmc_state_get                            0x08002901   Thumb Code    70  gd32f4xx_fmc.o(i.fmc_state_get)
+    fmc_unlock                               0x0800294d   Thumb Code    24  gd32f4xx_fmc.o(i.fmc_unlock)
+    fmc_word_program                         0x08002971   Thumb Code    80  gd32f4xx_fmc.o(i.fmc_word_program)
+    fwdgt_config                             0x080029c5   Thumb Code   104  gd32f4xx_fwdgt.o(i.fwdgt_config)
+    fwdgt_counter_reload                     0x08002a35   Thumb Code    10  gd32f4xx_fwdgt.o(i.fwdgt_counter_reload)
+    fwdgt_enable                             0x08002a45   Thumb Code    10  gd32f4xx_fwdgt.o(i.fwdgt_enable)
+    fwdgt_write_enable                       0x08002a55   Thumb Code    10  gd32f4xx_fwdgt.o(i.fwdgt_write_enable)
+    gpio_af_set                              0x08002a65   Thumb Code    94  gd32f4xx_gpio.o(i.gpio_af_set)
+    gpio_bit_reset                           0x08002ac3   Thumb Code     4  gd32f4xx_gpio.o(i.gpio_bit_reset)
+    gpio_bit_set                             0x08002ac7   Thumb Code     4  gd32f4xx_gpio.o(i.gpio_bit_set)
+    gpio_input_bit_get                       0x08002acb   Thumb Code    18  gd32f4xx_gpio.o(i.gpio_input_bit_get)
+    gpio_mode_set                            0x08002add   Thumb Code    78  gd32f4xx_gpio.o(i.gpio_mode_set)
+    gpio_output_options_set                  0x08002b2b   Thumb Code    66  gd32f4xx_gpio.o(i.gpio_output_options_set)
+    i2c_data_transmit                        0x08002b6d   Thumb Code     6  gd32f4xx_i2c.o(i.i2c_data_transmit)
+    i2c_flag_clear                           0x08002b73   Thumb Code    40  gd32f4xx_i2c.o(i.i2c_flag_clear)
+    i2c_flag_get                             0x08002b9b   Thumb Code    30  gd32f4xx_i2c.o(i.i2c_flag_get)
+    i2c_master_addressing                    0x08002bb9   Thumb Code    20  gd32f4xx_i2c.o(i.i2c_master_addressing)
+    i2c_start_on_bus                         0x08002bcd   Thumb Code    10  gd32f4xx_i2c.o(i.i2c_start_on_bus)
+    i2c_stop_on_bus                          0x08002bd7   Thumb Code    10  gd32f4xx_i2c.o(i.i2c_stop_on_bus)
+    main                                     0x08002d55   Thumb Code   150  main.o(i.main)
+    nvic_irq_enable                          0x08002ee9   Thumb Code   254  gd32f4xx_misc.o(i.nvic_irq_enable)
+    nvic_priority_group_set                  0x08002ff1   Thumb Code    10  gd32f4xx_misc.o(i.nvic_priority_group_set)
+    nvic_vector_table_set                    0x08003005   Thumb Code    16  gd32f4xx_misc.o(i.nvic_vector_table_set)
+    od_read                                  0x08003071   Thumb Code   144  ecat_od.o(i.od_read)
+    od_write                                 0x08003119   Thumb Code   198  ecat_od.o(i.od_write)
+    param_commit                             0x0800333d   Thumb Code   168  app_param.o(i.param_commit)
+    param_corrupt_on_boot                    0x0800341d   Thumb Code     6  app_param.o(i.param_corrupt_on_boot)
+    param_get                                0x08003429   Thumb Code    18  app_param.o(i.param_get)
+    param_init                               0x08003441   Thumb Code   240  app_param.o(i.param_init)
+    param_set                                0x08003591   Thumb Code    50  app_param.o(i.param_set)
+    pimg_apply_outputs                       0x080035cd   Thumb Code    64  app_pimg.o(i.pimg_apply_outputs)
+    pimg_collect_inputs                      0x0800363d   Thumb Code    72  app_pimg.o(i.pimg_collect_inputs)
+    pimg_heartbeat_tick                      0x08003689   Thumb Code    12  app_pimg.o(i.pimg_heartbeat_tick)
+    port_beep_set                            0x08003699   Thumb Code    30  bsp_port.o(i.port_beep_set)
+    port_crit_enter                          0x080036bd   Thumb Code     4  sys_glue.o(i.port_crit_enter)
+    port_crit_exit                           0x080036c1   Thumb Code     4  sys_glue.o(i.port_crit_exit)
+    port_ecat_al_state                       0x080036c5   Thumb Code    52  ecat_slv.o(i.port_ecat_al_state)
+    port_ecat_get_outputs                    0x08003701   Thumb Code    36  ecat_slv.o(i.port_ecat_get_outputs)
+    port_ecat_set_inputs                     0x0800372d   Thumb Code    36  ecat_slv.o(i.port_ecat_set_inputs)
+    port_ecat_wd_expired                     0x08003759   Thumb Code    10  ecat_slv.o(i.port_ecat_wd_expired)
+    port_key_pressed                         0x08003769   Thumb Code    50  bsp_port.o(i.port_key_pressed)
+    port_log_out                             0x080037a1   Thumb Code    16  sys_glue.o(i.port_log_out)
+    port_param_read_slot                     0x080037b1   Thumb Code    36  bsp_port.o(i.port_param_read_slot)
+    port_param_write_slot                    0x080037d5   Thumb Code    82  bsp_port.o(i.port_param_write_slot)
+    port_time_ms                             0x0800382d   Thumb Code     8  sys_glue.o(i.port_time_ms)
+    rcu_ahb_clock_config                     0x08003835   Thumb Code    18  gd32f4xx_rcu.o(i.rcu_ahb_clock_config)
+    rcu_apb1_clock_config                    0x0800384d   Thumb Code    18  gd32f4xx_rcu.o(i.rcu_apb1_clock_config)
+    rcu_apb2_clock_config                    0x08003865   Thumb Code    18  gd32f4xx_rcu.o(i.rcu_apb2_clock_config)
+    rcu_clock_freq_get                       0x0800387d   Thumb Code   264  gd32f4xx_rcu.o(i.rcu_clock_freq_get)
+    rcu_flag_get                             0x080039a1   Thumb Code    36  gd32f4xx_rcu.o(i.rcu_flag_get)
+    rcu_osci_on                              0x080039c9   Thumb Code    32  gd32f4xx_rcu.o(i.rcu_osci_on)
+    rcu_osci_stab_wait                       0x080039ed   Thumb Code   342  gd32f4xx_rcu.o(i.rcu_osci_stab_wait)
+    rcu_periph_clock_enable                  0x08003b49   Thumb Code    32  gd32f4xx_rcu.o(i.rcu_periph_clock_enable)
+    rcu_periph_reset_disable                 0x08003b6d   Thumb Code    32  gd32f4xx_rcu.o(i.rcu_periph_reset_disable)
+    rcu_periph_reset_enable                  0x08003b91   Thumb Code    32  gd32f4xx_rcu.o(i.rcu_periph_reset_enable)
+    rcu_pll_config                           0x08003bb5   Thumb Code   136  gd32f4xx_rcu.o(i.rcu_pll_config)
+    rcu_system_clock_source_config           0x08003c41   Thumb Code    18  gd32f4xx_rcu.o(i.rcu_system_clock_source_config)
+    rcu_system_clock_source_get              0x08003c59   Thumb Code    10  gd32f4xx_rcu.o(i.rcu_system_clock_source_get)
+    spi_enable                               0x08003d41   Thumb Code    10  gd32f4xx_spi.o(i.spi_enable)
+    spi_i2s_data_receive                     0x08003d4b   Thumb Code     8  gd32f4xx_spi.o(i.spi_i2s_data_receive)
+    spi_i2s_data_transmit                    0x08003d53   Thumb Code     4  gd32f4xx_spi.o(i.spi_i2s_data_transmit)
+    spi_i2s_deinit                           0x08003d59   Thumb Code   162  gd32f4xx_spi.o(i.spi_i2s_deinit)
+    spi_i2s_flag_get                         0x08003e05   Thumb Code    18  gd32f4xx_spi.o(i.spi_i2s_flag_get)
+    spi_init                                 0x08003e17   Thumb Code    50  gd32f4xx_spi.o(i.spi_init)
+    sys_tick_inc                             0x08003e81   Thumb Code    12  sys_glue.o(i.sys_tick_inc)
+    sys_time_ms                              0x08003e91   Thumb Code     6  sys_glue.o(i.sys_time_ms)
+    syscfg_exti_line_config                  0x08003e9d   Thumb Code   166  gd32f4xx_syscfg.o(i.syscfg_exti_line_config)
+    usart_baudrate_set                       0x08004061   Thumb Code   224  gd32f4xx_usart.o(i.usart_baudrate_set)
+    usart_data_transmit                      0x08004149   Thumb Code     8  gd32f4xx_usart.o(i.usart_data_transmit)
+    usart_deinit                             0x08004151   Thumb Code   210  gd32f4xx_usart.o(i.usart_deinit)
+    usart_enable                             0x0800422d   Thumb Code    10  gd32f4xx_usart.o(i.usart_enable)
+    usart_flag_get                           0x08004237   Thumb Code    32  gd32f4xx_usart.o(i.usart_flag_get)
+    usart_parity_config                      0x08004257   Thumb Code    16  gd32f4xx_usart.o(i.usart_parity_config)
+    usart_receive_config                     0x08004267   Thumb Code    16  gd32f4xx_usart.o(i.usart_receive_config)
+    usart_stop_bit_set                       0x08004277   Thumb Code    16  gd32f4xx_usart.o(i.usart_stop_bit_set)
+    usart_transmit_config                    0x08004287   Thumb Code    16  gd32f4xx_usart.o(i.usart_transmit_config)
+    usart_word_length_set                    0x08004297   Thumb Code    16  gd32f4xx_usart.o(i.usart_word_length_set)
+    Region$$Table$$Base                      0x080047b0   Number         0  anon$$obj.o(Region$$Table)
+    Region$$Table$$Limit                     0x080047d0   Number         0  anon$$obj.o(Region$$Table)
+    SystemCoreClock                          0x20000000   Data           4  system_gd32f4xx.o(.data)
+    __initial_sp                             0x20000910   Data           0  startup_gd32f407_427.o(STACK)
+
+
+
+==============================================================================
+
+Memory Map of the image
+
+  Image Entry point : 0x08000189
+
+  Load Region LR_IROM1 (Base: 0x08000000, Size: 0x00004868, Max: 0x00300000, ABSOLUTE)
+
+    Execution Region ER_IROM1 (Exec base: 0x08000000, Load base: 0x08000000, Size: 0x000047d0, Max: 0x00300000, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x08000000   0x08000000   0x00000188   Data   RO            3    RESET               startup_gd32f407_427.o
+    0x08000188   0x08000188   0x00000000   Code   RO         3108  * .ARM.Collect$$$$00000000  mc_w.l(entry.o)
+    0x08000188   0x08000188   0x00000004   Code   RO         3378    .ARM.Collect$$$$00000001  mc_w.l(entry2.o)
+    0x0800018c   0x0800018c   0x00000004   Code   RO         3381    .ARM.Collect$$$$00000004  mc_w.l(entry5.o)
+    0x08000190   0x08000190   0x00000000   Code   RO         3383    .ARM.Collect$$$$00000008  mc_w.l(entry7b.o)
+    0x08000190   0x08000190   0x00000000   Code   RO         3385    .ARM.Collect$$$$0000000A  mc_w.l(entry8b.o)
+    0x08000190   0x08000190   0x00000008   Code   RO         3386    .ARM.Collect$$$$0000000B  mc_w.l(entry9a.o)
+    0x08000198   0x08000198   0x00000000   Code   RO         3388    .ARM.Collect$$$$0000000D  mc_w.l(entry10a.o)
+    0x08000198   0x08000198   0x00000000   Code   RO         3390    .ARM.Collect$$$$0000000F  mc_w.l(entry11a.o)
+    0x08000198   0x08000198   0x00000004   Code   RO         3379    .ARM.Collect$$$$00002712  mc_w.l(entry2.o)
+    0x0800019c   0x0800019c   0x00000024   Code   RO            4    .text               startup_gd32f407_427.o
+    0x080001c0   0x080001c0   0x00000024   Code   RO         3111    .text               mc_w.l(memcpya.o)
+    0x080001e4   0x080001e4   0x00000024   Code   RO         3113    .text               mc_w.l(memseta.o)
+    0x08000208   0x08000208   0x0000002c   Code   RO         3395    .text               mc_w.l(uidiv.o)
+    0x08000234   0x08000234   0x00000062   Code   RO         3397    .text               mc_w.l(uldiv.o)
+    0x08000296   0x08000296   0x00000000   Code   RO         3399    .text               mc_w.l(iusefp.o)
+    0x08000296   0x08000296   0x0000014e   Code   RO         3400    .text               mf_w.l(dadd.o)
+    0x080003e4   0x080003e4   0x000000e4   Code   RO         3402    .text               mf_w.l(dmul.o)
+    0x080004c8   0x080004c8   0x000000de   Code   RO         3404    .text               mf_w.l(ddiv.o)
+    0x080005a6   0x080005a6   0x00000030   Code   RO         3406    .text               mf_w.l(dfixul.o)
+    0x080005d6   0x080005d6   0x00000002   PAD
+    0x080005d8   0x080005d8   0x00000030   Code   RO         3408    .text               mf_w.l(cdrcmple.o)
+    0x08000608   0x08000608   0x00000024   Code   RO         3410    .text               mc_w.l(init.o)
+    0x0800062c   0x0800062c   0x0000001e   Code   RO         3413    .text               mc_w.l(llshl.o)
+    0x0800064a   0x0800064a   0x00000020   Code   RO         3415    .text               mc_w.l(llushr.o)
+    0x0800066a   0x0800066a   0x00000024   Code   RO         3417    .text               mc_w.l(llsshr.o)
+    0x0800068e   0x0800068e   0x000000ba   Code   RO         3420    .text               mf_w.l(depilogue.o)
+    0x08000748   0x08000748   0x00000004   Code   RO         1293    i.BusFault_Handler  gd32f4xx_it.o
+    0x0800074c   0x0800074c   0x00000002   Code   RO         1294    i.DebugMon_Handler  gd32f4xx_it.o
+    0x0800074e   0x0800074e   0x0000001a   Code   RO         1295    i.EXTI1_IRQHandler  gd32f4xx_it.o
+    0x08000768   0x08000768   0x00000016   Code   RO         1296    i.EXTI3_IRQHandler  gd32f4xx_it.o
+    0x0800077e   0x0800077e   0x00000006   Code   RO         1250    i.Error_Handler     main.o
+    0x08000784   0x08000784   0x00000004   Code   RO         1297    i.HardFault_Handler  gd32f4xx_it.o
+    0x08000788   0x08000788   0x00000004   Code   RO         1298    i.MemManage_Handler  gd32f4xx_it.o
+    0x0800078c   0x0800078c   0x00000004   Code   RO         1299    i.NMI_Handler       gd32f4xx_it.o
+    0x08000790   0x08000790   0x00000002   Code   RO         1300    i.PendSV_Handler    gd32f4xx_it.o
+    0x08000792   0x08000792   0x00000002   Code   RO         1301    i.SVC_Handler       gd32f4xx_it.o
+    0x08000794   0x08000794   0x00000008   Code   RO         1302    i.SysTick_Handler   gd32f4xx_it.o
+    0x0800079c   0x0800079c   0x00000110   Code   RO           12    i.SystemCoreClockUpdate  system_gd32f4xx.o
+    0x080008ac   0x080008ac   0x00000188   Code   RO           13    i.SystemInit        system_gd32f4xx.o
+    0x08000a34   0x08000a34   0x00000004   Code   RO         1303    i.UsageFault_Handler  gd32f4xx_it.o
+    0x08000a38   0x08000a38   0x00000030   Code   RO         3351    i.__0snprintf       mc_w.l(printfa.o)
+    0x08000a68   0x08000a68   0x0000002c   Code   RO         3355    i.__0vsnprintf      mc_w.l(printfa.o)
+    0x08000a94   0x08000a94   0x0000000e   Code   RO         3424    i.__scatterload_copy  mc_w.l(handlers.o)
+    0x08000aa2   0x08000aa2   0x00000002   Code   RO         3425    i.__scatterload_null  mc_w.l(handlers.o)
+    0x08000aa4   0x08000aa4   0x0000000e   Code   RO         3426    i.__scatterload_zeroinit  mc_w.l(handlers.o)
+    0x08000ab2   0x08000ab2   0x00000002   PAD
+    0x08000ab4   0x08000ab4   0x00000184   Code   RO         3357    i._fp_digits        mc_w.l(printfa.o)
+    0x08000c38   0x08000c38   0x000006dc   Code   RO         3358    i._printf_core      mc_w.l(printfa.o)
+    0x08001314   0x08001314   0x00000024   Code   RO         3359    i._printf_post_padding  mc_w.l(printfa.o)
+    0x08001338   0x08001338   0x0000002e   Code   RO         3360    i._printf_pre_padding  mc_w.l(printfa.o)
+    0x08001366   0x08001366   0x00000016   Code   RO         3361    i._snputc           mc_w.l(printfa.o)
+    0x0800137c   0x0800137c   0x0000001c   Code   RO           14    i._soft_delay_      system_gd32f4xx.o
+    0x08001398   0x08001398   0x00000028   Code   RO          599    i.act_to_fault      app_state.o
+    0x080013c0   0x080013c0   0x0000004c   Code   RO          862    i.act_to_init       ecat_slv.o
+    0x0800140c   0x0800140c   0x00000030   Code   RO          863    i.act_to_op         ecat_slv.o
+    0x0800143c   0x0800143c   0x00000028   Code   RO          864    i.act_to_preop      ecat_slv.o
+    0x08001464   0x08001464   0x00000028   Code   RO          600    i.act_to_run        app_state.o
+    0x0800148c   0x0800148c   0x00000050   Code   RO          865    i.act_to_safeop     ecat_slv.o
+    0x080014dc   0x080014dc   0x000000a4   Code   RO          866    i.al_transition     ecat_slv.o
+    0x08001580   0x08001580   0x00000014   Code   RO         1101    i.app_buzzer_init   app_buzzer.o
+    0x08001594   0x08001594   0x00000040   Code   RO         1102    i.app_buzzer_play   app_buzzer.o
+    0x080015d4   0x080015d4   0x00000048   Code   RO         1139    i.app_ecat_cycle    app_ecat.o
+    0x0800161c   0x0800161c   0x00000044   Code   RO         1140    i.app_ecat_init     app_ecat.o
+    0x08001660   0x08001660   0x0000001c   Code   RO          601    i.app_event_name    app_state.o
+    0x0800167c   0x0800167c   0x00000048   Code   RO         1073    i.app_key_init      app_key.o
+    0x080016c4   0x080016c4   0x00000024   Code   RO         1074    i.app_key_pressed_raw  app_key.o
+    0x080016e8   0x080016e8   0x0000001c   Code   RO          820    i.app_log_init      app_log.o
+    0x08001704   0x08001704   0x0000000c   Code   RO          821    i.app_log_set_level  app_log.o
+    0x08001710   0x08001710   0x00000098   Code   RO          822    i.app_log_write     app_log.o
+    0x080017a8   0x080017a8   0x00000080   Code   RO         1162    i.app_main_init     app_main.o
+    0x08001828   0x08001828   0x00000008   Code   RO         1163    i.app_main_poll     app_main.o
+    0x08001830   0x08001830   0x0000001c   Code   RO         1026    i.app_sched_init    app_sched.o
+    0x0800184c   0x0800184c   0x0000000c   Code   RO         1027    i.app_sched_kick_irq  app_sched.o
+    0x08001858   0x08001858   0x00000068   Code   RO         1029    i.app_sched_poll    app_sched.o
+    0x080018c0   0x080018c0   0x00000044   Code   RO         1030    i.app_sched_reg     app_sched.o
+    0x08001904   0x08001904   0x00000012   Code   RO         1164    i.app_selftest      app_main.o
+    0x08001916   0x08001916   0x00000002   PAD
+    0x08001918   0x08001918   0x000000c4   Code   RO          602    i.app_state_dispatch  app_state.o
+    0x080019dc   0x080019dc   0x0000000c   Code   RO          603    i.app_state_get     app_state.o
+    0x080019e8   0x080019e8   0x0000001c   Code   RO          604    i.app_state_name    app_state.o
+    0x08001a04   0x08001a04   0x0000005c   Code   RO          449    i.bsp_blackbox_init  bsp_blackbox.o
+    0x08001a60   0x08001a60   0x000000f8   Code   RO          451    i.bsp_blackbox_write  bsp_blackbox.o
+    0x08001b58   0x08001b58   0x0000006e   Code   RO          172    i.bsp_clock_init    bsp_clock.o
+    0x08001bc6   0x08001bc6   0x00000026   Code   RO          320    i.bsp_flash_param_erase_all  bsp_flash.o
+    0x08001bec   0x08001bec   0x00000028   Code   RO          321    i.bsp_flash_param_read  bsp_flash.o
+    0x08001c14   0x08001c14   0x00000070   Code   RO          322    i.bsp_flash_param_write  bsp_flash.o
+    0x08001c84   0x08001c84   0x0000005c   Code   RO          237    i.bsp_gpio_init     bsp_gpio.o
+    0x08001ce0   0x08001ce0   0x000000c4   Code   RO          385    i.bsp_oled_show     bsp_oled.o
+    0x08001da4   0x08001da4   0x00000094   Code   RO          202    i.bsp_uart_init     bsp_uart.o
+    0x08001e38   0x08001e38   0x00000044   Code   RO          204    i.bsp_uart_write    bsp_uart.o
+    0x08001e7c   0x08001e7c   0x00000008   Code   RO          355    i.bsp_wdg_feed      bsp_wdg.o
+    0x08001e84   0x08001e84   0x00000016   Code   RO          356    i.bsp_wdg_init      bsp_wdg.o
+    0x08001e9a   0x08001e9a   0x00000002   PAD
+    0x08001e9c   0x08001e9c   0x00000014   Code   RO         1104    i.buzz_out          app_buzzer.o
+    0x08001eb0   0x08001eb0   0x00000084   Code   RO         1105    i.buzz_task         app_buzzer.o
+    0x08001f34   0x08001f34   0x00000044   Code   RO          652    i.crc16             app_param.o
+    0x08001f78   0x08001f78   0x00000014   Code   RO          493    i.cs_high           esc_hw.o
+    0x08001f8c   0x08001f8c   0x00000014   Code   RO          494    i.cs_low            esc_hw.o
+    0x08001fa0   0x08001fa0   0x00000084   Code   RO          950    i.ecat_mb_init      ecat_mb.o
+    0x08002024   0x08002024   0x000000e4   Code   RO          951    i.ecat_mb_receive   ecat_mb.o
+    0x08002108   0x08002108   0x000000d8   Code   RO          868    i.ecat_slv_init     ecat_slv.o
+    0x080021e0   0x080021e0   0x000000c8   Code   RO          869    i.ecat_slv_service  ecat_slv.o
+    0x080022a8   0x080022a8   0x0000000c   Code   RO          727    i.error_active_mask  app_error.o
+    0x080022b4   0x080022b4   0x00000048   Code   RO          728    i.error_clear       app_error.o
+    0x080022fc   0x080022fc   0x00000030   Code   RO          729    i.error_clear_all   app_error.o
+    0x0800232c   0x0800232c   0x00000034   Code   RO          730    i.error_first_fault  app_error.o
+    0x08002360   0x08002360   0x0000000c   Code   RO          731    i.error_init        app_error.o
+    0x0800236c   0x0800236c   0x000000ac   Code   RO          732    i.error_raise       app_error.o
+    0x08002418   0x08002418   0x0000000c   Code   RO          733    i.error_set_blackbox_hook  app_error.o
+    0x08002424   0x08002424   0x0000001a   Code   RO          495    i.esc_cmd_addr      esc_hw.o
+    0x0800243e   0x0800243e   0x00000002   PAD
+    0x08002440   0x08002440   0x00000198   Code   RO          496    i.esc_hw_init       esc_hw.o
+    0x080025d8   0x080025d8   0x00000064   Code   RO          497    i.esc_hw_irq_init   esc_hw.o
+    0x0800263c   0x0800263c   0x0000004c   Code   RO          499    i.esc_hw_reset      esc_hw.o
+    0x08002688   0x08002688   0x00000028   Code   RO          500    i.esc_read16        esc_hw.o
+    0x080026b0   0x080026b0   0x0000003c   Code   RO          501    i.esc_read32        esc_hw.o
+    0x080026ec   0x080026ec   0x00000038   Code   RO          503    i.esc_read_block    esc_hw.o
+    0x08002724   0x08002724   0x00000024   Code   RO          504    i.esc_write16       esc_hw.o
+    0x08002748   0x08002748   0x00000036   Code   RO          506    i.esc_write_block   esc_hw.o
+    0x0800277e   0x0800277e   0x00000002   PAD
+    0x08002780   0x08002780   0x000000bc   Code   RO         2367    i.exti_init         gd32f4xx_exti.o
+    0x0800283c   0x0800283c   0x0000000c   Code   RO         2370    i.exti_interrupt_flag_clear  gd32f4xx_exti.o
+    0x08002848   0x08002848   0x00000018   Code   RO         2371    i.exti_interrupt_flag_get  gd32f4xx_exti.o
+    0x08002860   0x08002860   0x0000000c   Code   RO         2513    i.fmc_flag_clear    gd32f4xx_fmc.o
+    0x0800286c   0x0800286c   0x00000014   Code   RO         2520    i.fmc_lock          gd32f4xx_fmc.o
+    0x08002880   0x08002880   0x00000020   Code   RO         2522    i.fmc_ready_wait    gd32f4xx_fmc.o
+    0x080028a0   0x080028a0   0x00000060   Code   RO         2523    i.fmc_sector_erase  gd32f4xx_fmc.o
+    0x08002900   0x08002900   0x0000004c   Code   RO         2524    i.fmc_state_get     gd32f4xx_fmc.o
+    0x0800294c   0x0800294c   0x00000024   Code   RO         2525    i.fmc_unlock        gd32f4xx_fmc.o
+    0x08002970   0x08002970   0x00000054   Code   RO         2526    i.fmc_word_program  gd32f4xx_fmc.o
+    0x080029c4   0x080029c4   0x00000070   Code   RO         2746    i.fwdgt_config      gd32f4xx_fwdgt.o
+    0x08002a34   0x08002a34   0x00000010   Code   RO         2747    i.fwdgt_counter_reload  gd32f4xx_fwdgt.o
+    0x08002a44   0x08002a44   0x00000010   Code   RO         2748    i.fwdgt_enable      gd32f4xx_fwdgt.o
+    0x08002a54   0x08002a54   0x00000010   Code   RO         2753    i.fwdgt_write_enable  gd32f4xx_fwdgt.o
+    0x08002a64   0x08002a64   0x0000005e   Code   RO         1672    i.gpio_af_set       gd32f4xx_gpio.o
+    0x08002ac2   0x08002ac2   0x00000004   Code   RO         1673    i.gpio_bit_reset    gd32f4xx_gpio.o
+    0x08002ac6   0x08002ac6   0x00000004   Code   RO         1674    i.gpio_bit_set      gd32f4xx_gpio.o
+    0x08002aca   0x08002aca   0x00000012   Code   RO         1678    i.gpio_input_bit_get  gd32f4xx_gpio.o
+    0x08002adc   0x08002adc   0x0000004e   Code   RO         1680    i.gpio_mode_set     gd32f4xx_gpio.o
+    0x08002b2a   0x08002b2a   0x00000042   Code   RO         1682    i.gpio_output_options_set  gd32f4xx_gpio.o
+    0x08002b6c   0x08002b6c   0x00000006   Code   RO         2814    i.i2c_data_transmit  gd32f4xx_i2c.o
+    0x08002b72   0x08002b72   0x00000028   Code   RO         2823    i.i2c_flag_clear    gd32f4xx_i2c.o
+    0x08002b9a   0x08002b9a   0x0000001e   Code   RO         2824    i.i2c_flag_get      gd32f4xx_i2c.o
+    0x08002bb8   0x08002bb8   0x00000014   Code   RO         2829    i.i2c_master_addressing  gd32f4xx_i2c.o
+    0x08002bcc   0x08002bcc   0x0000000a   Code   RO         2843    i.i2c_start_on_bus  gd32f4xx_i2c.o
+    0x08002bd6   0x08002bd6   0x0000000a   Code   RO         2844    i.i2c_stop_on_bus   gd32f4xx_i2c.o
+    0x08002be0   0x08002be0   0x000000a4   Code   RO          386    i.i2c_write         bsp_oled.o
+    0x08002c84   0x08002c84   0x000000d0   Code   RO         1075    i.key_task          app_key.o
+    0x08002d54   0x08002d54   0x000000ac   Code   RO         1251    i.main              main.o
+    0x08002e00   0x08002e00   0x000000e8   Code   RO          952    i.mb_sdo_handle     ecat_mb.o
+    0x08002ee8   0x08002ee8   0x00000108   Code   RO         3051    i.nvic_irq_enable   gd32f4xx_misc.o
+    0x08002ff0   0x08002ff0   0x00000014   Code   RO         3052    i.nvic_priority_group_set  gd32f4xx_misc.o
+    0x08003004   0x08003004   0x00000018   Code   RO         3053    i.nvic_vector_table_set  gd32f4xx_misc.o
+    0x0800301c   0x0800301c   0x00000054   Code   RO          979    i.od_find           ecat_od.o
+    0x08003070   0x08003070   0x00000094   Code   RO          980    i.od_read           ecat_od.o
+    0x08003104   0x08003104   0x00000014   Code   RO          981    i.od_sizeof         ecat_od.o
+    0x08003118   0x08003118   0x000000d4   Code   RO          982    i.od_write          ecat_od.o
+    0x080031ec   0x080031ec   0x00000016   Code   RO          387    i.oled_cmd          bsp_oled.o
+    0x08003202   0x08003202   0x00000002   PAD
+    0x08003204   0x08003204   0x0000004c   Code   RO          388    i.oled_data         bsp_oled.o
+    0x08003250   0x08003250   0x00000084   Code   RO          389    i.oled_line         bsp_oled.o
+    0x080032d4   0x080032d4   0x0000003a   Code   RO         1252    i.oled_task         main.o
+    0x0800330e   0x0800330e   0x0000002c   Code   RO         1165    i.on_key_event      app_main.o
+    0x0800333a   0x0800333a   0x00000002   PAD
+    0x0800333c   0x0800333c   0x000000e0   Code   RO          653    i.param_commit      app_param.o
+    0x0800341c   0x0800341c   0x0000000c   Code   RO          654    i.param_corrupt_on_boot  app_param.o
+    0x08003428   0x08003428   0x00000018   Code   RO          656    i.param_get         app_param.o
+    0x08003440   0x08003440   0x00000150   Code   RO          657    i.param_init        app_param.o
+    0x08003590   0x08003590   0x0000003c   Code   RO          659    i.param_set         app_param.o
+    0x080035cc   0x080035cc   0x00000070   Code   RO          787    i.pimg_apply_outputs  app_pimg.o
+    0x0800363c   0x0800363c   0x0000004c   Code   RO          788    i.pimg_collect_inputs  app_pimg.o
+    0x08003688   0x08003688   0x00000010   Code   RO          789    i.pimg_heartbeat_tick  app_pimg.o
+    0x08003698   0x08003698   0x00000024   Code   RO          260    i.port_beep_set     bsp_port.o
+    0x080036bc   0x080036bc   0x00000004   Code   RO         1195    i.port_crit_enter   sys_glue.o
+    0x080036c0   0x080036c0   0x00000004   Code   RO         1196    i.port_crit_exit    sys_glue.o
+    0x080036c4   0x080036c4   0x0000003c   Code   RO          871    i.port_ecat_al_state  ecat_slv.o
+    0x08003700   0x08003700   0x0000002c   Code   RO          872    i.port_ecat_get_outputs  ecat_slv.o
+    0x0800372c   0x0800372c   0x0000002c   Code   RO          873    i.port_ecat_set_inputs  ecat_slv.o
+    0x08003758   0x08003758   0x00000010   Code   RO          874    i.port_ecat_wd_expired  ecat_slv.o
+    0x08003768   0x08003768   0x00000038   Code   RO          261    i.port_key_pressed  bsp_port.o
+    0x080037a0   0x080037a0   0x00000010   Code   RO         1197    i.port_log_out      sys_glue.o
+    0x080037b0   0x080037b0   0x00000024   Code   RO          262    i.port_param_read_slot  bsp_port.o
+    0x080037d4   0x080037d4   0x00000058   Code   RO          263    i.port_param_write_slot  bsp_port.o
+    0x0800382c   0x0800382c   0x00000008   Code   RO         1198    i.port_time_ms      sys_glue.o
+    0x08003834   0x08003834   0x00000018   Code   RO         1376    i.rcu_ahb_clock_config  gd32f4xx_rcu.o
+    0x0800384c   0x0800384c   0x00000018   Code   RO         1378    i.rcu_apb1_clock_config  gd32f4xx_rcu.o
+    0x08003864   0x08003864   0x00000018   Code   RO         1379    i.rcu_apb2_clock_config  gd32f4xx_rcu.o
+    0x0800387c   0x0800387c   0x00000124   Code   RO         1385    i.rcu_clock_freq_get  gd32f4xx_rcu.o
+    0x080039a0   0x080039a0   0x00000028   Code   RO         1388    i.rcu_flag_get      gd32f4xx_rcu.o
+    0x080039c8   0x080039c8   0x00000024   Code   RO         1401    i.rcu_osci_on       gd32f4xx_rcu.o
+    0x080039ec   0x080039ec   0x0000015c   Code   RO         1402    i.rcu_osci_stab_wait  gd32f4xx_rcu.o
+    0x08003b48   0x08003b48   0x00000024   Code   RO         1404    i.rcu_periph_clock_enable  gd32f4xx_rcu.o
+    0x08003b6c   0x08003b6c   0x00000024   Code   RO         1407    i.rcu_periph_reset_disable  gd32f4xx_rcu.o
+    0x08003b90   0x08003b90   0x00000024   Code   RO         1408    i.rcu_periph_reset_enable  gd32f4xx_rcu.o
+    0x08003bb4   0x08003bb4   0x0000008c   Code   RO         1410    i.rcu_pll_config    gd32f4xx_rcu.o
+    0x08003c40   0x08003c40   0x00000018   Code   RO         1418    i.rcu_system_clock_source_config  gd32f4xx_rcu.o
+    0x08003c58   0x08003c58   0x00000010   Code   RO         1419    i.rcu_system_clock_source_get  gd32f4xx_rcu.o
+    0x08003c68   0x08003c68   0x00000028   Code   RO          983    i.rd_identity       ecat_od.o
+    0x08003c90   0x08003c90   0x00000042   Code   RO          984    i.rd_status         ecat_od.o
+    0x08003cd2   0x08003cd2   0x00000018   Code   RO          660    i.seq_newer         app_param.o
+    0x08003cea   0x08003cea   0x00000002   PAD
+    0x08003cec   0x08003cec   0x00000054   Code   RO          661    i.slot_valid        app_param.o
+    0x08003d40   0x08003d40   0x0000000a   Code   RO         2136    i.spi_enable        gd32f4xx_spi.o
+    0x08003d4a   0x08003d4a   0x00000008   Code   RO         2138    i.spi_i2s_data_receive  gd32f4xx_spi.o
+    0x08003d52   0x08003d52   0x00000004   Code   RO         2139    i.spi_i2s_data_transmit  gd32f4xx_spi.o
+    0x08003d56   0x08003d56   0x00000002   PAD
+    0x08003d58   0x08003d58   0x000000ac   Code   RO         2140    i.spi_i2s_deinit    gd32f4xx_spi.o
+    0x08003e04   0x08003e04   0x00000012   Code   RO         2141    i.spi_i2s_flag_get  gd32f4xx_spi.o
+    0x08003e16   0x08003e16   0x00000032   Code   RO         2146    i.spi_init          gd32f4xx_spi.o
+    0x08003e48   0x08003e48   0x00000038   Code   RO          507    i.spi_xfer          esc_hw.o
+    0x08003e80   0x08003e80   0x00000010   Code   RO         1199    i.sys_tick_inc      sys_glue.o
+    0x08003e90   0x08003e90   0x0000000c   Code   RO         1200    i.sys_time_ms       sys_glue.o
+    0x08003e9c   0x08003e9c   0x000000ac   Code   RO         2453    i.syscfg_exti_line_config  gd32f4xx_syscfg.o
+    0x08003f48   0x08003f48   0x00000110   Code   RO           16    i.system_clock_168m_25m_hxtal  system_gd32f4xx.o
+    0x08004058   0x08004058   0x00000008   Code   RO           17    i.system_clock_config  system_gd32f4xx.o
+    0x08004060   0x08004060   0x000000e8   Code   RO         1777    i.usart_baudrate_set  gd32f4xx_usart.o
+    0x08004148   0x08004148   0x00000008   Code   RO         1782    i.usart_data_transmit  gd32f4xx_usart.o
+    0x08004150   0x08004150   0x000000dc   Code   RO         1783    i.usart_deinit      gd32f4xx_usart.o
+    0x0800422c   0x0800422c   0x0000000a   Code   RO         1787    i.usart_enable      gd32f4xx_usart.o
+    0x08004236   0x08004236   0x00000020   Code   RO         1789    i.usart_flag_get    gd32f4xx_usart.o
+    0x08004256   0x08004256   0x00000010   Code   RO         1812    i.usart_parity_config  gd32f4xx_usart.o
+    0x08004266   0x08004266   0x00000010   Code   RO         1814    i.usart_receive_config  gd32f4xx_usart.o
+    0x08004276   0x08004276   0x00000010   Code   RO         1825    i.usart_stop_bit_set  gd32f4xx_usart.o
+    0x08004286   0x08004286   0x00000010   Code   RO         1829    i.usart_transmit_config  gd32f4xx_usart.o
+    0x08004296   0x08004296   0x00000010   Code   RO         1830    i.usart_word_length_set  gd32f4xx_usart.o
+    0x080042a6   0x080042a6   0x00000014   Code   RO          985    i.wr_buzzer         ecat_od.o
+    0x080042ba   0x080042ba   0x000001db   Data   RO          391    .constdata          bsp_oled.o
+    0x08004495   0x08004495   0x00000003   PAD
+    0x08004498   0x08004498   0x00000010   Data   RO          453    .constdata          bsp_blackbox.o
+    0x080044a8   0x080044a8   0x00000020   Data   RO          605    .constdata          app_state.o
+    0x080044c8   0x080044c8   0x00000030   Data   RO          663    .constdata          app_param.o
+    0x080044f8   0x080044f8   0x00000020   Data   RO          734    .constdata          app_error.o
+    0x08004518   0x08004518   0x00000004   Data   RO          823    .constdata          app_log.o
+    0x0800451c   0x0800451c   0x00000020   Data   RO          875    .constdata          ecat_slv.o
+    0x0800453c   0x0800453c   0x000000d8   Data   RO          986    .constdata          ecat_od.o
+    0x08004614   0x08004614   0x0000000c   Data   RO         1077    .constdata          app_key.o
+    0x08004620   0x08004620   0x00000030   Data   RO         1106    .constdata          app_buzzer.o
+    0x08004650   0x08004650   0x0000000c   Data   RO         1141    .constdata          app_ecat.o
+    0x0800465c   0x0800465c   0x0000000c   Data   RO         1253    .constdata          main.o
+    0x08004668   0x08004668   0x0000001d   Data   RO          392    .conststring        bsp_oled.o
+    0x08004685   0x08004685   0x00000003   PAD
+    0x08004688   0x08004688   0x00000042   Data   RO          606    .conststring        app_state.o
+    0x080046ca   0x080046ca   0x00000002   PAD
+    0x080046cc   0x080046cc   0x00000035   Data   RO          664    .conststring        app_param.o
+    0x08004701   0x08004701   0x00000003   PAD
+    0x08004704   0x08004704   0x00000022   Data   RO          735    .conststring        app_error.o
+    0x08004726   0x08004726   0x00000002   PAD
+    0x08004728   0x08004728   0x0000006a   Data   RO          987    .conststring        ecat_od.o
+    0x08004792   0x08004792   0x00000002   PAD
+    0x08004794   0x08004794   0x00000004   Data   RO         1078    .conststring        app_key.o
+    0x08004798   0x08004798   0x00000007   Data   RO         1107    .conststring        app_buzzer.o
+    0x0800479f   0x0800479f   0x00000001   PAD
+    0x080047a0   0x080047a0   0x00000005   Data   RO         1142    .conststring        app_ecat.o
+    0x080047a5   0x080047a5   0x00000003   PAD
+    0x080047a8   0x080047a8   0x00000005   Data   RO         1254    .conststring        main.o
+    0x080047ad   0x080047ad   0x00000003   PAD
+    0x080047b0   0x080047b0   0x00000020   Data   RO         3422    Region$$Table       anon$$obj.o
+
+
+    Execution Region RW_IRAM1 (Exec base: 0x20000000, Load base: 0x080047d0, Size: 0x00000910, Max: 0x00030000, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x20000000   0x080047d0   0x00000004   Data   RW           18    .data               system_gd32f4xx.o
+    0x20000004   0x080047d4   0x00000024   Data   RW          393    .data               bsp_oled.o
+    0x20000028   0x080047f8   0x00000002   Data   RW          454    .data               bsp_blackbox.o
+    0x2000002a   0x080047fa   0x00000001   Data   RW          508    .data               esc_hw.o
+    0x2000002b   0x080047fb   0x00000001   PAD
+    0x2000002c   0x080047fc   0x00000020   Data   RW          607    .data               app_state.o
+    0x2000004c   0x0800481c   0x0000000c   Data   RW          665    .data               app_param.o
+    0x20000058   0x08004828   0x00000008   Data   RW          736    .data               app_error.o
+    0x20000060   0x08004830   0x00000002   Data   RW          790    .data               app_pimg.o
+    0x20000062   0x08004832   0x00000001   Data   RW          824    .data               app_log.o
+    0x20000063   0x08004833   0x00000001   PAD
+    0x20000064   0x08004834   0x0000000a   Data   RW          876    .data               ecat_slv.o
+    0x2000006e   0x0800483e   0x00000008   Data   RW          954    .data               ecat_mb.o
+    0x20000076   0x08004846   0x00000002   PAD
+    0x20000078   0x08004848   0x0000000c   Data   RW         1032    .data               app_sched.o
+    0x20000084   0x08004854   0x00000004   Data   RW         1079    .data               app_key.o
+    0x20000088   0x08004858   0x0000000c   Data   RW         1108    .data               app_buzzer.o
+    0x20000094   0x08004864   0x00000004   Data   RW         1201    .data               sys_glue.o
+    0x20000098        -       0x00000100   Zero   RW          264    .bss                bsp_port.o
+    0x20000198        -       0x00000040   Zero   RW          390    .bss                bsp_oled.o
+    0x200001d8        -       0x00000204   Zero   RW          452    .bss                bsp_blackbox.o
+    0x200003dc        -       0x0000001c   Zero   RW          662    .bss                app_param.o
+    0x200003f8        -       0x00000080   Zero   RW          953    .bss                ecat_mb.o
+    0x20000478        -       0x00000080   Zero   RW         1031    .bss                app_sched.o
+    0x200004f8        -       0x00000018   Zero   RW         1076    .bss                app_key.o
+    0x20000510        -       0x00000400   Zero   RW            1    STACK               startup_gd32f407_427.o
+
+
+==============================================================================
+
+Image component sizes
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
+
+       236         40         55         12          0       2708   app_buzzer.o
+       140         48         17          0          0       1441   app_ecat.o
+       380        104         66          8          0       4901   app_error.o
+       316         28         16          4         24       2577   app_key.o
+       192         44          4          1          0       2843   app_log.o
+       198         50          0          0          0       1956   app_main.o
+       832        178        101         12         28       6348   app_param.o
+       204         56          0          2          0       2793   app_pimg.o
+       212         50          0         12        128       2999   app_sched.o
+       344        114         98         32          0       4815   app_state.o
+       340         62         16          2        516       2165   bsp_blackbox.o
+       110          0          0          0          0        529   bsp_clock.o
+       190         10          0          0          0       2531   bsp_flash.o
+        92         10          0          0          0        480   bsp_gpio.o
+       590         96        504         36         64       5104   bsp_oled.o
+       216         18          0          0        256       3590   bsp_port.o
+       216         14          0          0          0       1425   bsp_uart.o
+        30          0          0          0          0        918   bsp_wdg.o
+       592        114          0          8        128       3033   ecat_mb.o
+       590         24        322          0          0       5797   ecat_od.o
+       988        320         32         10          0       7178   ecat_slv.o
+       952        152          0          1          0       7422   esc_hw.o
+       224         16          0          0          0       2262   gd32f4xx_exti.o
+       356         40          0          0          0       5056   gd32f4xx_fmc.o
+       160         26          0          0          0       2830   gd32f4xx_fwdgt.o
+       264          0          0          0          0       4937   gd32f4xx_gpio.o
+       116          0          0          0          0       4341   gd32f4xx_i2c.o
+        82          0          0          0          0       4964   gd32f4xx_it.o
+       308         28          0          0          0      29387   gd32f4xx_misc.o
+      1076         88          0          0          0      11113   gd32f4xx_rcu.o
+       262         10          0          0          0       5123   gd32f4xx_spi.o
+       172          6          0          0          0        878   gd32f4xx_syscfg.o
+       582         18          0          0          0       7676   gd32f4xx_usart.o
+       236         22         17          0          0      28842   main.o
+        36          8        392          0       1024       1044   startup_gd32f407_427.o
+        60         10          0          4          0       3382   sys_glue.o
+       972         66          0          4          0      72267   system_gd32f4xx.o
+
+    ----------------------------------------------------------------------
+     12882       1870       1694        152       2168     257655   Object Totals
+         0          0         32          0          0          0   (incl. Generated)
+        16          0         22          4          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Member Name
+
+         0          0          0          0          0          0   entry.o
+         0          0          0          0          0          0   entry10a.o
+         0          0          0          0          0          0   entry11a.o
+         8          4          0          0          0          0   entry2.o
+         4          0          0          0          0          0   entry5.o
+         0          0          0          0          0          0   entry7b.o
+         0          0          0          0          0          0   entry8b.o
+         8          4          0          0          0          0   entry9a.o
+        30          0          0          0          0          0   handlers.o
+        36          8          0          0          0         68   init.o
+         0          0          0          0          0          0   iusefp.o
+        30          0          0          0          0         68   llshl.o
+        36          0          0          0          0         68   llsshr.o
+        32          0          0          0          0         68   llushr.o
+        36          0          0          0          0         68   memcpya.o
+        36          0          0          0          0        108   memseta.o
+      2340         88          0          0          0        600   printfa.o
+        44          0          0          0          0         80   uidiv.o
+        98          0          0          0          0         92   uldiv.o
+        48          0          0          0          0         68   cdrcmple.o
+       334          0          0          0          0        148   dadd.o
+       222          0          0          0          0        100   ddiv.o
+       186          0          0          0          0        176   depilogue.o
+        48          0          0          0          0         68   dfixul.o
+       228          0          0          0          0         96   dmul.o
+
+    ----------------------------------------------------------------------
+      3808        104          0          0          0       1876   Library Totals
+         4          0          0          0          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Name
+
+      2738        104          0          0          0       1220   mc_w.l
+      1066          0          0          0          0        656   mf_w.l
+
+    ----------------------------------------------------------------------
+      3808        104          0          0          0       1876   Library Totals
+
+    ----------------------------------------------------------------------
+
+==============================================================================
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
+
+     16690       1974       1694        152       2168     241247   Grand Totals
+     16690       1974       1694        152       2168     241247   ELF Image Totals
+     16690       1974       1694        152          0          0   ROM Totals
+
+==============================================================================
+
+    Total RO  Size (Code + RO Data)                18384 (  17.95kB)
+    Total RW  Size (RW Data + ZI Data)              2320 (   2.27kB)
+    Total ROM Size (Code + RO Data + RW Data)      18536 (  18.10kB)
+
+==============================================================================
+

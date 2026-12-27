@@ -1,0 +1,206 @@
+!SESSION 2026-11-14 00:08:43.585 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -application org.eclipse.cdt.managedbuilder.core.headlessbuild -import D:\GD32_ECAT_Slave\gd32\eb\ethercat_gd32_bare
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -application org.eclipse.cdt.managedbuilder.core.headlessbuild -data D:\GD32_ECAT_Slave\gd32\eb\workspace -import D:\GD32_ECAT_Slave\gd32\eb\ethercat_gd32_bare
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:09:19.323
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-11-14 00:09:20.680
+!MESSAGE Indexed 'ethercat_gd32_bare' (16 sources, 28 headers) in 1.1 sec: 1,306 declarations; 2,044 references; 57 unresolved inclusions; 17 syntax errors; 1,188 unresolved names (26%)
+!SESSION 2026-11-14 00:09:30.905 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -application org.eclipse.cdt.managedbuilder.core.headlessbuild -build ethercat_gd32_bare
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -application org.eclipse.cdt.managedbuilder.core.headlessbuild -data D:\GD32_ECAT_Slave\gd32\eb\workspace -build ethercat_gd32_bare
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:09:32.349
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+!SESSION 2026-11-14 00:09:46.703 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -application org.eclipse.cdt.managedbuilder.core.headlessbuild -build ethercat_gd32_bare
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -application org.eclipse.cdt.managedbuilder.core.headlessbuild -data D:\GD32_ECAT_Slave\gd32\eb\workspace -build ethercat_gd32_bare
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:09:48.186
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+
+!ENTRY org.eclipse.core.jobs 2 2 2026-11-14 00:09:49.198
+!MESSAGE Job found still running after platform shutdown.  Jobs should be canceled by the plugin that scheduled them during shutdown: org.eclipse.m2e.core.internal.repository.RepositoryRegistryUpdateJob
+!SESSION 2026-11-14 00:10:24.023 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -application org.eclipse.cdt.managedbuilder.core.headlessbuild -build ethercat_gd32_bare
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -application org.eclipse.cdt.managedbuilder.core.headlessbuild -data D:\GD32_ECAT_Slave\gd32\eb\workspace -build ethercat_gd32_bare
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:10:25.556
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+!SESSION 2026-11-14 00:11:05.713 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -application org.eclipse.cdt.managedbuilder.core.headlessbuild -cleanBuild ethercat_gd32_bare
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -application org.eclipse.cdt.managedbuilder.core.headlessbuild -data D:\GD32_ECAT_Slave\gd32\eb\workspace -cleanBuild ethercat_gd32_bare
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:11:07.006
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+!SESSION 2026-11-14 00:11:19.603 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -application org.eclipse.cdt.managedbuilder.core.headlessbuild -build ethercat_gd32_bare
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -application org.eclipse.cdt.managedbuilder.core.headlessbuild -data D:\GD32_ECAT_Slave\gd32\eb\workspace -build ethercat_gd32_bare
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:11:21.050
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+!SESSION 2026-11-14 00:12:43.553 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -application org.eclipse.cdt.managedbuilder.core.headlessbuild -build ethercat_gd32_bare
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -application org.eclipse.cdt.managedbuilder.core.headlessbuild -data D:\GD32_ECAT_Slave\gd32\eb\workspace -build ethercat_gd32_bare
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:12:44.817
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+!SESSION 2026-11-14 00:15:35.912 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -application org.eclipse.cdt.managedbuilder.core.headlessbuild -cleanBuild ethercat_gd32_bare
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -application org.eclipse.cdt.managedbuilder.core.headlessbuild -data D:\GD32_ECAT_Slave\gd32\eb\workspace -cleanBuild ethercat_gd32_bare
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:15:37.352
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+!SESSION 2026-11-14 00:15:56.089 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -application org.eclipse.cdt.managedbuilder.core.headlessbuild -build ethercat_gd32_bare
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -application org.eclipse.cdt.managedbuilder.core.headlessbuild -data D:\GD32_ECAT_Slave\gd32\eb\workspace -build ethercat_gd32_bare
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:15:57.488
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+!SESSION 2026-11-14 00:16:11.689 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -application org.eclipse.cdt.managedbuilder.core.headlessbuild -import D:\GD32_ECAT_Slave\gd32\eb\ethercat_gd32_rtos
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -application org.eclipse.cdt.managedbuilder.core.headlessbuild -data D:\GD32_ECAT_Slave\gd32\eb\workspace -import D:\GD32_ECAT_Slave\gd32\eb\ethercat_gd32_rtos
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:16:13.083
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:16:14.169
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-11-14 00:16:15.823
+!MESSAGE Indexed 'ethercat_gd32_rtos' (43 sources, 110 headers) in 1.62 sec: 7,999 declarations; 23,519 references; 25 unresolved inclusions; 30 syntax errors; 3,160 unresolved names (9.1%)
+!SESSION 2026-11-14 00:16:16.857 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -application org.eclipse.cdt.managedbuilder.core.headlessbuild -build ethercat_gd32_rtos
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -application org.eclipse.cdt.managedbuilder.core.headlessbuild -data D:\GD32_ECAT_Slave\gd32\eb\workspace -build ethercat_gd32_rtos
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:16:18.225
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:16:20.799
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+!SESSION 2026-11-14 00:18:31.936 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -application org.eclipse.cdt.managedbuilder.core.headlessbuild -cleanBuild ethercat_gd32_rtos
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -application org.eclipse.cdt.managedbuilder.core.headlessbuild -data D:\GD32_ECAT_Slave\gd32\eb\workspace -cleanBuild ethercat_gd32_rtos
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:18:33.233
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:18:34.104
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:18:34.149
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+!SESSION 2026-11-14 00:19:00.861 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -application org.eclipse.cdt.managedbuilder.core.headlessbuild -build ethercat_gd32_rtos
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -application org.eclipse.cdt.managedbuilder.core.headlessbuild -data D:\GD32_ECAT_Slave\gd32\eb\workspace -build ethercat_gd32_rtos
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:19:02.103
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:19:02.844
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+!SESSION 2026-11-14 00:19:45.081 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -application org.eclipse.cdt.managedbuilder.core.headlessbuild -build ethercat_gd32_rtos
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -application org.eclipse.cdt.managedbuilder.core.headlessbuild -data D:\GD32_ECAT_Slave\gd32\eb\workspace -build ethercat_gd32_rtos
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:19:46.674
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:19:47.398
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+!SESSION 2026-11-14 00:20:17.853 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -application org.eclipse.cdt.managedbuilder.core.headlessbuild -cleanBuild ethercat_gd32_rtos
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -application org.eclipse.cdt.managedbuilder.core.headlessbuild -data D:\GD32_ECAT_Slave\gd32\eb\workspace -cleanBuild ethercat_gd32_rtos
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:20:19.261
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:20:19.699
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+!SESSION 2026-11-14 00:20:32.818 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -application org.eclipse.cdt.managedbuilder.core.headlessbuild -build ethercat_gd32_rtos
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -application org.eclipse.cdt.managedbuilder.core.headlessbuild -data D:\GD32_ECAT_Slave\gd32\eb\workspace -build ethercat_gd32_rtos
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:20:34.179
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+
+!ENTRY org.eclipse.cdt.managedbuilder.core 4 0 2026-11-14 00:20:34.762
+!MESSAGE Missing superclass "com.gigadevice.mbs.arm.option.outputFile.map" for "com.gigadevice.mbs.arm.option.outputFile.map.156131161"
+
+!ENTRY org.eclipse.core.jobs 4 2 2026-11-14 00:20:35.726
+!MESSAGE An internal error occurred during: "Repository registry initialization".
+!STACK 0
+java.lang.IllegalStateException: m2e is shut down!
+	at org.eclipse.m2e.core.embedder.IMavenConfiguration.getWorkspaceConfiguration(IMavenConfiguration.java:136)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.newExecutionRequest(MavenExecutionContext.java:152)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:241)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:214)
+	at org.eclipse.m2e.core.internal.embedder.MavenImpl.getMirror(MavenImpl.java:954)
+	at org.eclipse.m2e.core.internal.repository.RepositoryRegistry.updateRegistry(RepositoryRegistry.java:263)
+	at org.eclipse.m2e.core.internal.repository.RepositoryRegistryUpdateJob.run(RepositoryRegistryUpdateJob.java:50)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
